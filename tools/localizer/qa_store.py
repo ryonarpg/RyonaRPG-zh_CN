@@ -37,6 +37,7 @@ ISSUE_LABELS = {
     'layout_merge_bracket': '方括号标题与正文合并',
     'layout_merge_talent': '选人天赋标题与说明合并',
     'layout_merge_colon': '多行冒号字段被合并',
+    'layout_space_art': '特殊空格/ExFont 排版偏移',
     'layout_talent_width': '选人天赋说明行过宽',
 }
 

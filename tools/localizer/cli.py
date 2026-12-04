@@ -242,7 +242,8 @@ def build_parser():
                                       'bullet_lines', 'field_lines',
                                       'colon_fields', 'control_lines',
                                       'speaker_lines', 'bracket_title',
-                                      'talent_merge', 'talent_width'),
+                                      'space_art', 'talent_merge',
+                                      'talent_width'),
                    default='all')
     p.add_argument('--limit', type=int, default=0)
     p.add_argument('--json', action='store_true')
