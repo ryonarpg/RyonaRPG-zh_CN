@@ -775,13 +775,17 @@ msgstr "\\>台词瞬间显示"
 msgid ""
 "表示後のウェイト\n"
 "　短い 0←　→6 長い"
-msgstr "显示后等待　短 0←　→6 长"
+msgstr ""
+"显示后等待\n"
+"　短 0←　→6 长"
 
 #. ID 20, Page 2, Line 91, Pos (4,5)
 msgid ""
 "表示速度\n"
 "　早い 0←　→9 遅い"
-msgstr "显示速度　快 0←　→9 慢"
+msgstr ""
+"显示速度\n"
+"　快 0←　→9 慢"
 
 #. ID 20, Page 2, Line 99, Pos (4,5)
 msgid ""
