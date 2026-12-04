@@ -40,6 +40,7 @@ function renderIssues(issues, metrics) {
 
 async function loadList() {
   const params = new URLSearchParams({
+    report: el('reviewReport').value,
     category: el('reviewCategory').value,
     face: el('reviewFace').value,
     q: el('reviewSearch').value.trim(),
@@ -52,14 +53,28 @@ async function loadList() {
     el('reviewStatus').textContent = `共 ${data.total_all} 条变更 · 带头像 ${data.face_count} 条`;
     el('reviewTotal').textContent = `${data.total} 条匹配`;
 
+    const repSel = el('reviewReport');
+    if (repSel.options.length === 0 && data.reports) {
+      data.reports.forEach((r) => {
+        const opt = document.createElement('option');
+        opt.value = r;
+        opt.textContent = r;
+        repSel.appendChild(opt);
+      });
+      if (data.report) repSel.value = data.report;
+    }
+
     const sel = el('reviewCategory');
-    if (sel.options.length === 1 && data.categories) {
+    const prevCat = sel.value;
+    sel.innerHTML = '<option value="">全部类别</option>';
+    if (data.categories) {
       data.categories.forEach((c) => {
         const opt = document.createElement('option');
         opt.value = c.code;
         opt.textContent = `${c.code} (${c.count})`;
         sel.appendChild(opt);
       });
+      sel.value = prevCat;
     }
 
     const list = el('reviewList');
@@ -96,7 +111,11 @@ async function selectItem(id) {
     node.classList.toggle('active', node.querySelector('strong').textContent === id);
   });
   try {
-    const data = await api(`/api/review/item?id=${encodeURIComponent(id)}`);
+    const params = new URLSearchParams({
+      id,
+      report: el('reviewReport').value,
+    });
+    const data = await api(`/api/review/item?${params}`);
     state.currentItem = data;
     el('reviewEmpty').classList.add('hidden');
     el('reviewMain').classList.remove('hidden');
@@ -126,6 +145,11 @@ async function selectItem(id) {
     el('beforeText').textContent = data.before;
     el('afterEditor').value = data.current_msgstr;
     el('saveMsg').textContent = '';
+
+    const srcCells = (data.source_metrics || []).map((m) => `L${m.line}:${m.cells}`).join(' · ');
+    el('sourceMetrics').textContent = srcCells ? `（${srcCells}）` : '';
+    const bCells = (bm.line_cells || []).map((c, idx) => `L${idx + 1}:${c}`).join(' · ');
+    el('beforeMetrics').textContent = bCells ? `（${bCells}）` : '';
 
     renderPreviewStack(el('sourcePreview'), data.source_preview);
     renderPreviewStack(el('beforePreview'), data.before_preview);
@@ -177,6 +201,11 @@ async function saveCurrent(msgstr) {
   }
 }
 
+el('reviewReport').addEventListener('change', () => {
+  state.offset = 0;
+  el('reviewCategory').value = '';
+  loadList();
+});
 el('reviewCategory').addEventListener('change', () => {
   state.offset = 0;
   loadList();

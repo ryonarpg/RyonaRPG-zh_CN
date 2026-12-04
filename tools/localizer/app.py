@@ -284,15 +284,25 @@ def update_page():
     return render_template('update.html')
 
 
-DEFAULT_REVIEW_REPORT = TOOLS_DIR / 'qa' / 'recovery_changes.json'
+QA_DIR = TOOLS_DIR / 'qa'
+DEFAULT_REVIEW_REPORT = 'recovery_changes.json'
 
 
-def _load_review_report(path=None):
-    target = Path(path) if path else DEFAULT_REVIEW_REPORT
+def _available_review_reports():
+    if not QA_DIR.is_dir():
+        return []
+    return sorted(p.name for p in QA_DIR.glob('*changes*.json') if p.is_file())
+
+
+def _load_review_report(name=None):
+    report_name = (name or DEFAULT_REVIEW_REPORT).strip()
+    if os.path.basename(report_name) != report_name or not report_name.endswith('.json'):
+        raise ValueError('invalid report name')
+    target = QA_DIR / report_name
     if not target.is_file():
         raise FileNotFoundError(f'未找到变更报告：{target}')
     with open(target, encoding='utf-8') as f:
-        return json.load(f)
+        return report_name, json.load(f)
 
 
 @app.get('/review')
@@ -303,11 +313,11 @@ def review_page():
 @app.get('/api/review/list')
 def api_review_list():
     try:
-        report = _load_review_report(request.args.get('path', '').strip() or None)
+        report_name, report = _load_review_report(request.args.get('report', '').strip() or None)
     except FileNotFoundError as exc:
         return jsonify({'error': str(exc)}), 404
     except Exception as exc:
-        return jsonify({'error': str(exc)}), 500
+        return jsonify({'error': str(exc)}), 400
 
     changes = report.get('changes', [])
     cat_counts = {}
@@ -355,6 +365,8 @@ def api_review_list():
         })
 
     return jsonify({
+        'report': report_name,
+        'reports': _available_review_reports(),
         'summary': report.get('summary', {}),
         'generated_at': report.get('generated_at', ''),
         'total_all': len(changes),
@@ -373,7 +385,7 @@ def api_review_item():
     if not item_id:
         return jsonify({'error': 'missing id'}), 400
     try:
-        report = _load_review_report(request.args.get('path', '').strip() or None)
+        _, report = _load_review_report(request.args.get('report', '').strip() or None)
     except Exception as exc:
         return jsonify({'error': str(exc)}), 404
 
@@ -391,11 +403,13 @@ def api_review_item():
         ctx = item.get('ctx', '')
 
     check = validators.validate(item['msgid'], current_msgstr, ctx, has_face=bool(face))
+    src_check = validators.validate(item['msgid'], item['msgid'], ctx, has_face=bool(face))
     issues = check['issues'] + layout.check_entry(item['msgid'], current_msgstr)
     return jsonify({
         **item,
         'current_msgstr': current_msgstr,
         'issues': issues,
+        'source_metrics': src_check['metrics'],
         'metrics': check['metrics'],
         'pages': check['pages'],
         'before_preview': preview.render(item['before'], face=face),

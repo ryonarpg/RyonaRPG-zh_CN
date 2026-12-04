@@ -28,6 +28,7 @@
       <span id="reviewTotal" class="muted small"></span>
     </div>
     <div class="review-filters">
+      <select id="reviewReport" title="变更报告"></select>
       <input id="reviewSearch" type="search" autocomplete="off"
              placeholder="搜索文件名、原文、译文或头像名">
       <div class="filter-row">
@@ -63,11 +64,6 @@
         <div id="detailBadges" class="detail-badges"></div>
       </div>
 
-      <div class="source-box">
-        <div class="box-label">日文原文 (msgid)</div>
-        <pre id="detailSource" class="mono-pre"></pre>
-      </div>
-
       <div class="preview-compare">
         <div class="preview-col">
           <div class="box-label">日文原版游戏内预览 (msgid)</div>
@@ -85,7 +81,17 @@
 
       <div class="text-compare">
         <div class="text-col">
-          <div class="box-label">修改前文本 (before)</div>
+          <div class="box-label">
+            日文原文 (msgid)
+            <span id="sourceMetrics" class="muted small"></span>
+          </div>
+          <pre id="detailSource" class="mono-pre"></pre>
+        </div>
+        <div class="text-col">
+          <div class="box-label">
+            修改前文本 (before)
+            <span id="beforeMetrics" class="muted small"></span>
+          </div>
           <pre id="beforeText" class="mono-pre"></pre>
         </div>
         <div class="text-col">
