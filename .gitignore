@@ -7,3 +7,4 @@ dist/
 backups/
 tools/localizer/data/
 tools/localizer/backups/
+build/
