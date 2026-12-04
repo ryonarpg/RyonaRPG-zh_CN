@@ -2,6 +2,7 @@ const state = {
   offset: 0,
   limit: 50,
   total: 0,
+  items: [],
   selectedId: '',
   currentItem: null,
   timer: null,
@@ -43,6 +44,7 @@ async function loadList() {
     report: el('reviewReport').value,
     category: el('reviewCategory').value,
     face: el('reviewFace').value,
+    status: el('reviewDoneFilter').value,
     q: el('reviewSearch').value.trim(),
     offset: String(state.offset),
     limit: String(state.limit),
@@ -50,7 +52,9 @@ async function loadList() {
   try {
     const data = await api(`/api/review/list?${params}`);
     state.total = data.total;
-    el('reviewStatus').textContent = `共 ${data.total_all} 条变更 · 带头像 ${data.face_count} 条`;
+    state.items = data.items || [];
+    el('reviewStatus').textContent =
+      `待审阅 ${data.pending_count ?? 0} · 已完成 ${data.done_count ?? 0} · 共 ${data.total_all} 条`;
     el('reviewTotal').textContent = `${data.total} 条匹配`;
 
     const repSel = el('reviewReport');
@@ -86,7 +90,7 @@ async function loadList() {
       btn.innerHTML = `
         <div class="review-item-head">
           <strong>${it.id}</strong>
-          <span>${it.face ? `<span class="badge face">头像</span> ` : ''}${it.before_max}→${it.after_max}</span>
+          <span>${it.status === 'done' ? '<span class="badge done">已完成</span> ' : ''}${it.face ? `<span class="badge face">头像</span> ` : ''}${it.before_max}→${it.after_max}</span>
         </div>
         <div class="review-item-snippet"></div>
       `;
@@ -128,6 +132,13 @@ async function selectItem(id) {
 
     const badges = el('detailBadges');
     badges.innerHTML = '';
+    if (data.status === 'done') {
+      const b = document.createElement('span');
+      b.className = 'badge done';
+      b.textContent = '已完成';
+      badges.appendChild(b);
+    }
+    el('reopenBtn').classList.toggle('hidden', data.status !== 'done');
     if (data.face) {
       const b = document.createElement('span');
       b.className = 'badge face';
@@ -179,7 +190,26 @@ async function liveCheck() {
   } catch (_) {}
 }
 
-async function saveCurrent(msgstr) {
+async function advanceAfterComplete(completedId) {
+  const idx = state.items.findIndex((x) => x.id === completedId);
+  const nextCandidate = state.items[idx + 1] || state.items[idx - 1] || null;
+  await loadList();
+  if (el('reviewDoneFilter').value === 'pending') {
+    const target = state.items.find((x) => nextCandidate && x.id === nextCandidate.id) || state.items[0];
+    if (target) {
+      await selectItem(target.id);
+    } else {
+      state.selectedId = '';
+      state.currentItem = null;
+      el('reviewMain').classList.add('hidden');
+      el('reviewEmpty').classList.remove('hidden');
+    }
+  } else {
+    await selectItem(completedId);
+  }
+}
+
+async function saveCurrent(msgstr, markDone = true) {
   if (!state.currentItem) return;
   el('saveMsg').textContent = '保存中…';
   try {
@@ -187,15 +217,37 @@ async function saveCurrent(msgstr) {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
+        report: el('reviewReport').value,
         file: state.currentItem.file,
         block: state.currentItem.block,
         msgstr,
+        mark_done: markDone,
       }),
     });
     el('afterEditor').value = data.current_msgstr;
     renderPreviewStack(el('afterPreview'), data.after_preview);
     renderIssues(data.issues, data.metrics);
-    el('saveMsg').textContent = '已保存到 PO 并更新索引';
+    el('saveMsg').textContent = markDone ? '已保存并标记完成' : '已回退并重新打开';
+    await advanceAfterComplete(state.currentItem.id);
+  } catch (err) {
+    el('saveMsg').textContent = err.message;
+  }
+}
+
+async function setStatus(status) {
+  if (!state.currentItem) return;
+  try {
+    await api('/api/review/status', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        report: el('reviewReport').value,
+        id: state.currentItem.id,
+        status,
+      }),
+    });
+    el('saveMsg').textContent = status === 'done' ? '已标记通过' : '已重新打开';
+    await advanceAfterComplete(state.currentItem.id);
   } catch (err) {
     el('saveMsg').textContent = err.message;
   }
@@ -211,6 +263,10 @@ el('reviewCategory').addEventListener('change', () => {
   loadList();
 });
 el('reviewFace').addEventListener('change', () => {
+  state.offset = 0;
+  loadList();
+});
+el('reviewDoneFilter').addEventListener('change', () => {
   state.offset = 0;
   loadList();
 });
@@ -235,9 +291,11 @@ el('afterEditor').addEventListener('input', () => {
   clearTimeout(state.timer);
   state.timer = setTimeout(liveCheck, 180);
 });
-el('saveReviewBtn').addEventListener('click', () => saveCurrent(el('afterEditor').value));
+el('saveReviewBtn').addEventListener('click', () => saveCurrent(el('afterEditor').value, true));
+el('approveBtn').addEventListener('click', () => setStatus('done'));
+el('reopenBtn').addEventListener('click', () => setStatus('pending'));
 el('revertBtn').addEventListener('click', () => {
-  if (state.currentItem) saveCurrent(state.currentItem.before);
+  if (state.currentItem) saveCurrent(state.currentItem.before, false);
 });
 
 loadList();

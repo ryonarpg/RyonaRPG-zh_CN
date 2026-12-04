@@ -286,6 +286,34 @@ def update_page():
 
 QA_DIR = TOOLS_DIR / 'qa'
 DEFAULT_REVIEW_REPORT = 'recovery_changes.json'
+REVIEW_STATE_PATH = Path(po_store.DB_PATH).parent / 'review_state.json'
+
+
+def _load_review_state():
+    if not REVIEW_STATE_PATH.is_file():
+        return {}
+    try:
+        with open(REVIEW_STATE_PATH, encoding='utf-8') as f:
+            data = json.load(f)
+        return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
+
+
+def _save_review_state(state):
+    REVIEW_STATE_PATH.parent.mkdir(parents=True, exist_ok=True)
+    with open(REVIEW_STATE_PATH, 'w', encoding='utf-8', newline='\n') as f:
+        json.dump(state, f, ensure_ascii=False, indent=2)
+
+
+def _set_review_done(report_name, item_id, status='done'):
+    state = _load_review_state()
+    bucket = state.setdefault(report_name or DEFAULT_REVIEW_REPORT, {})
+    if status == 'done':
+        bucket[item_id] = 'done'
+    else:
+        bucket.pop(item_id, None)
+    _save_review_state(state)
 
 
 def _available_review_reports():
@@ -320,9 +348,13 @@ def api_review_list():
         return jsonify({'error': str(exc)}), 400
 
     changes = report.get('changes', [])
+    done_map = _load_review_state().get(report_name, {})
     cat_counts = {}
     face_count = 0
+    done_count = 0
     for ch in changes:
+        if done_map.get(ch['id']) == 'done':
+            done_count += 1
         if ch.get('face'):
             face_count += 1
         for c in ch.get('categories', []):
@@ -330,6 +362,7 @@ def api_review_list():
 
     category = request.args.get('category', '').strip()
     face_mode = request.args.get('face', 'all').strip()
+    status_filter = request.args.get('status', 'pending').strip()
     q = request.args.get('q', '').strip().lower()
     try:
         offset = max(0, int(request.args.get('offset', '0')))
@@ -339,6 +372,9 @@ def api_review_list():
 
     filtered = []
     for ch in changes:
+        st = 'done' if done_map.get(ch['id']) == 'done' else 'pending'
+        if status_filter in ('pending', 'done') and st != status_filter:
+            continue
         if category and category not in ch.get('categories', []):
             continue
         if face_mode == 'face' and not ch.get('face'):
@@ -358,6 +394,7 @@ def api_review_list():
             'file': ch['file'],
             'block': ch['block'],
             'face': ch.get('face', ''),
+            'status': st,
             'categories': ch.get('categories', []),
             'before_max': ch.get('before_metrics', {}).get('max_cells', 0),
             'after_max': ch.get('after_metrics', {}).get('max_cells', 0),
@@ -370,6 +407,8 @@ def api_review_list():
         'summary': report.get('summary', {}),
         'generated_at': report.get('generated_at', ''),
         'total_all': len(changes),
+        'done_count': done_count,
+        'pending_count': len(changes) - done_count,
         'face_count': face_count,
         'categories': [{'code': k, 'count': v} for k, v in sorted(cat_counts.items(), key=lambda x: -x[1])],
         'total': len(filtered),
@@ -385,7 +424,7 @@ def api_review_item():
     if not item_id:
         return jsonify({'error': 'missing id'}), 400
     try:
-        _, report = _load_review_report(request.args.get('report', '').strip() or None)
+        report_name, report = _load_review_report(request.args.get('report', '').strip() or None)
     except Exception as exc:
         return jsonify({'error': str(exc)}), 404
 
@@ -393,6 +432,8 @@ def api_review_item():
     if not item:
         return jsonify({'error': f'未找到条目：{item_id}'}), 404
 
+    done_map = _load_review_state().get(report_name, {})
+    st = 'done' if done_map.get(item_id) == 'done' else 'pending'
     face = item.get('face', '')
     try:
         live = po_store.get_entry(item['file'], item['block'])
@@ -407,6 +448,7 @@ def api_review_item():
     issues = check['issues'] + layout.check_entry(item['msgid'], current_msgstr)
     return jsonify({
         **item,
+        'status': st,
         'current_msgstr': current_msgstr,
         'issues': issues,
         'source_metrics': src_check['metrics'],
@@ -436,9 +478,13 @@ def api_review_save():
     try:
         po_store.save_entry(file_name, block, tr)
         qa_store.refresh_entry(file_name, block)
+        report_name = (data.get('report') or DEFAULT_REVIEW_REPORT).strip()
+        if data.get('mark_done', True):
+            _set_review_done(report_name, f'{file_name}#{block}', 'done')
         issues = check['issues'] + layout.check_entry(entry['msgid'], tr)
         return jsonify({
             'ok': True,
+            'status': 'done' if data.get('mark_done', True) else 'pending',
             'current_msgstr': tr,
             'issues': issues,
             'metrics': check['metrics'],
@@ -447,6 +493,18 @@ def api_review_save():
         })
     except Exception as exc:
         return jsonify({'error': str(exc)}), 500
+
+
+@app.post('/api/review/status')
+def api_review_status():
+    data = request.get_json(force=True)
+    report_name = (data.get('report') or DEFAULT_REVIEW_REPORT).strip()
+    item_id = (data.get('id') or '').strip()
+    status = (data.get('status') or 'done').strip()
+    if not item_id or status not in ('done', 'pending'):
+        return jsonify({'error': 'invalid id or status'}), 400
+    _set_review_done(report_name, item_id, status)
+    return jsonify({'ok': True, 'id': item_id, 'status': status})
 
 
 @app.post('/api/deploy')
