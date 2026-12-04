@@ -5,8 +5,9 @@ import validators
 
 BRACKET_TITLE = re.compile(r'^[\[［].*[\]］]$')
 DANGER_LABEL = re.compile(r'^危険度')
-BULLET_LINE = re.compile(r'^[・※](?!・)')
+BULLET_LINE = re.compile(r'^(?:[・※](?!・)|[0-9]+[.)．、]|[①-⑳]|[○◆◇■□●★☆▲▼])')
 FIELD_LINE = re.compile(r'^[A-Za-z][A-Za-z0-9 _-]*\s*:')
+COLON_FIELD = re.compile(r'^[^\s\u3000]{1,12}\s*[：:]')
 SPEAKER_TAG = re.compile(r'【.*?】')
 TALENT = re.compile(r'タレント\s*「')
 
@@ -16,7 +17,7 @@ def _lines(text):
 
 
 def _is_speaker_lines(src, dst):
-    if len(src) <= len(dst):
+    if not src or not dst:
         return False
     m = SPEAKER_TAG.search(src[0])
     if not m:
@@ -50,6 +51,19 @@ def _is_class_fields(src):
     )
 
 
+def _talent_merged(mid, src, dst):
+    if not TALENT.search(mid) or len(src) < 2 or not dst:
+        return False
+    d0 = dst[0].strip()
+    return '「' in d0 and not d0.endswith('」') and not d0.endswith('）')
+
+
+def _is_colon_fields(src, dst):
+    sf = sum(bool(COLON_FIELD.match(line.strip())) for line in src)
+    df = sum(bool(COLON_FIELD.match(line.strip())) for line in dst)
+    return sf >= 2 and df < sf
+
+
 def _talent_overwide(mid, tr):
     if not TALENT.search(mid):
         return False
@@ -65,6 +79,8 @@ def _is_control_lines(src, dst):
 def _classify(mid, tr):
     src = _lines(mid)
     dst = _lines(tr)
+    if _talent_merged(mid, src, dst):
+        return 'talent_merge'
     if _talent_overwide(mid, tr):
         return 'talent_width'
     if len(src) > len(dst) and _is_class_fields(src):
@@ -73,13 +89,15 @@ def _classify(mid, tr):
         return 'bullet_lines'
     if len(src) > len(dst) and _is_field_lines(src, dst):
         return 'field_lines'
-    if len(src) > len(dst) and _is_control_lines(src, dst):
+    if _is_colon_fields(src, dst):
+        return 'colon_fields'
+    if _is_control_lines(src, dst):
         return 'control_lines'
     if _is_speaker_lines(src, dst):
         return 'speaker_lines'
     if len(src) <= len(dst):
         return None
-    if not BRACKET_TITLE.match(src[0].strip()):
+    if not BRACKET_TITLE.match(src[0].strip()) or BRACKET_TITLE.match(dst[0].strip()):
         return None
     if len(src) > 1 and DANGER_LABEL.match(src[1].strip()):
         return 'danger_label'
@@ -123,6 +141,13 @@ def check_entry(mid, tr):
             'message': '原文的 \\> 控制行被合并，译文行首结构可能与原版不同',
             'line': 0,
         }]
+    if kind == 'talent_merge':
+        return [{
+            'severity': 'warning',
+            'code': 'layout_merge_talent',
+            'message': '选人天赋的标题行与说明行被合并为一行',
+            'line': 0,
+        }]
     if kind == 'talent_width':
         return [{
             'severity': 'warning',
@@ -130,11 +155,25 @@ def check_entry(mid, tr):
             'message': '选人天赋说明的译文行超过 40 半角单元，可能在头像旁的消息窗被裁切',
             'line': 0,
         }]
+    if kind == 'colon_fields':
+        return [{
+            'severity': 'warning',
+            'code': 'layout_merge_colon',
+            'message': '原文的多行冒号字段（标签：值）被合并',
+            'line': 0,
+        }]
     if kind == 'speaker_lines':
         return [{
             'severity': 'warning',
             'code': 'layout_merge_speaker',
             'message': '原文的【说话人】标签独立成行，译文将其与台词合并',
+            'line': 0,
+        }]
+    if kind == 'bracket_title':
+        return [{
+            'severity': 'warning',
+            'code': 'layout_merge_bracket',
+            'message': '原文的方括号标题独立成行，译文将其与正文合并',
             'line': 0,
         }]
     return []

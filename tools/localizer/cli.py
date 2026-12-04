@@ -22,10 +22,12 @@ def _short(text, limit=160):
 
 def _entry_json(file_name, block):
     entry = po_store.get_entry(file_name, block)
-    check = validators.validate(entry['msgid'], entry['msgstr'], entry['ctx'])
+    face = validators.entry_face(file_name, block)
+    check = validators.validate(entry['msgid'], entry['msgstr'], entry['ctx'], has_face=bool(face))
     issues = check['issues'] + layout.check_entry(entry['msgid'], entry['msgstr'])
     return {
         **entry,
+        'face': face,
         'issues': issues,
         'metrics': check['metrics'],
         'pages': check['pages'],
@@ -238,8 +240,9 @@ def build_parser():
     p = sub.add_parser('layout', help='检查源文换行结构与译文不一致的候选条目')
     p.add_argument('--kind', choices=('all', 'danger_label', 'class_fields',
                                       'bullet_lines', 'field_lines',
-                                      'control_lines', 'speaker_lines',
-                                      'bracket_title', 'talent_width'),
+                                      'colon_fields', 'control_lines',
+                                      'speaker_lines', 'bracket_title',
+                                      'talent_merge', 'talent_width'),
                    default='all')
     p.add_argument('--limit', type=int, default=0)
     p.add_argument('--json', action='store_true')

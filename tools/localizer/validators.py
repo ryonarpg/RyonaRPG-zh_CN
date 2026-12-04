@@ -1,5 +1,34 @@
+from collections import Counter
+import gzip
+import json
+from pathlib import Path
 import re
 import unicodedata
+
+DEFAULT_FACE_MAP = Path(__file__).resolve().parents[1] / 'qa' / 'face_messages.json.gz'
+_FACE_CACHE = None
+
+
+def load_face_map(path=None):
+    """Load the cached 10130 face-graphic message map keyed by file -> block."""
+    global _FACE_CACHE
+    if path is None and _FACE_CACHE is not None:
+        return _FACE_CACHE
+    target = Path(path or DEFAULT_FACE_MAP)
+    if not target.is_file():
+        data = {}
+    else:
+        with gzip.open(target, 'rt', encoding='utf-8') as f:
+            raw = json.load(f)
+        data = raw.get('entries', {}) if isinstance(raw, dict) else {}
+    if path is None:
+        _FACE_CACHE = data
+    return data
+
+
+def entry_face(file_name, block):
+    """Return the active 10130 face graphic name for (file_name, block), if any."""
+    return load_face_map().get(file_name, {}).get(str(block), '')
 
 TOKEN = re.compile(
     r'\\[nN]\[\\[vV]\[\d+\]\]|\\[nN]\[\d+\]|\[\\[vV]\[\d+\]\]|'
@@ -63,7 +92,7 @@ def code_tokens(s):
     return TOKEN.findall(s)
 
 
-def validate(mid, tr, ctx=''):
+def validate(mid, tr, ctx='', has_face=False):
     issues = []
     metrics = []
 
@@ -88,9 +117,11 @@ def validate(mid, tr, ctx=''):
             continue
         if c > 50:
             add('error', 'width_error', '第 %d 行 %d 单元，超过 50 上限' % (i, c), i)
+        elif has_face and c > 38:
+            add('warning', 'face_width_warn', '带头像消息第 %d 行 %d 单元，超过 38 单元上限' % (i, c), i)
         elif c > 46:
             add('warning', 'width_warn', '第 %d 行 %d 单元，超过 46 建议值（仍在 50 内）' % (i, c), i)
-        if len(st) > 1 and st[0] in BAD_START:
+        if st and st[0] in BAD_START:
             if st[0] == '…':
                 add('info', 'line_start_ellipsis', '第 %d 行以省略号开头' % i, i)
             elif not (ctx == 'actors.name' and st[0] == '、'):
@@ -117,11 +148,24 @@ def validate(mid, tr, ctx=''):
     src_codes = code_tokens(mid)
     dst_codes = code_tokens(tr)
     src_set = set(src_codes)
-    for code in sorted(set(dst_codes) - src_set):
+    dst_set = set(dst_codes)
+    for code in sorted(dst_set - src_set):
         add('warning', 'extra_code', '译文出现源文没有的控制符：%s' % code, 0)
-    if any(code.startswith('\\n[') for code in src_codes) and not any(
-            code.startswith('\\n[') for code in dst_codes):
-        add('warning', 'missing_actor_code', '源文含角色名控制符 \\n[...]，译文未保留', 0)
+    if any(code.lower().startswith('\\n[') for code in src_codes) and not any(
+            code.lower().startswith('\\n[') for code in dst_codes):
+        add('warning', 'missing_actor_code', '源文含角色名控制符 \\n[...] / \\N[...]，译文未保留', 0)
+    missing_counts = Counter(src_codes) - Counter(dst_codes)
+    critical_missing = []
+    for code, count in sorted(missing_counts.items()):
+        low = code.lower()
+        if not (low.startswith('\\n[') or low.startswith('\\v[') or code.startswith('$')):
+            continue
+        # Skip cases where a broken source code (e.g. \n[\v[6]) was fixed into \n[\v[6]]
+        if any(code in extra and extra != code for extra in (dst_set - src_set)):
+            continue
+        critical_missing.append(f'{code}×{count}' if count > 1 else code)
+    if critical_missing:
+        add('warning', 'missing_code', '译文缺失关键控制符：%s' % ', '.join(critical_missing), 0)
     src_literals = set(literal_actor_ids(mid))
     for literal in sorted(set(literal_actor_ids(tr)) - src_literals):
         add('warning', 'actor_code_literal', '译文含未转义的角色名/文字列编号：%s' % literal, 0)
