@@ -1,3 +1,4 @@
+import json
 import os
 import sys
 from pathlib import Path
@@ -23,16 +24,18 @@ app.json.ensure_ascii = False
 
 def entry_payload(file_name, block):
     entry = po_store.get_entry(file_name, block)
-    check = validators.validate(entry['msgid'], entry['msgstr'], entry['ctx'])
+    face = validators.entry_face(file_name, block)
+    check = validators.validate(entry['msgid'], entry['msgstr'], entry['ctx'], has_face=bool(face))
     issues = check['issues'] + layout.check_entry(entry['msgid'], entry['msgstr'])
     return {
         **entry,
+        'face': face,
         'issues': issues,
         'metrics': check['metrics'],
         'pages': check['pages'],
         'display_msgstr': po_store.clean_for_display(entry['msgstr']),
-        'source_preview': preview.render(entry['msgid']),
-        'preview': preview.render(entry['msgstr']),
+        'source_preview': preview.render(entry['msgid'], face=face),
+        'preview': preview.render(entry['msgstr'], face=face),
     }
 
 
@@ -135,9 +138,12 @@ def api_check():
     mid = data.get('msgid', '')
     tr = data.get('msgstr', '')
     ctx = data.get('ctx', '')
-    check = validators.validate(mid, tr, ctx)
+    file_name = data.get('file', '')
+    block = data.get('block', 0)
+    face = validators.entry_face(file_name, block) if file_name else ''
+    check = validators.validate(mid, tr, ctx, has_face=bool(face))
     issues = check['issues'] + layout.check_entry(mid, tr)
-    return jsonify({**check, 'issues': issues, 'preview': preview.render(tr)})
+    return jsonify({**check, 'issues': issues, 'face': face, 'preview': preview.render(tr, face=face)})
 
 
 @app.post('/api/save')
@@ -151,7 +157,8 @@ def api_save():
         ctx = po_store.get_entry(file_name, block)['ctx']
     except Exception:
         ctx = ''
-    check = validators.validate(mid, tr, ctx)
+    face = validators.entry_face(file_name, block)
+    check = validators.validate(mid, tr, ctx, has_face=bool(face))
     errors = [x for x in check['issues'] if x['severity'] == 'error']
     if errors:
         return jsonify({'error': '存在错误，未保存', 'issues': check['issues']}), 400
@@ -275,6 +282,157 @@ def api_image_job(job_id):
 @app.get('/update')
 def update_page():
     return render_template('update.html')
+
+
+DEFAULT_REVIEW_REPORT = TOOLS_DIR / 'qa' / 'recovery_changes.json'
+
+
+def _load_review_report(path=None):
+    target = Path(path) if path else DEFAULT_REVIEW_REPORT
+    if not target.is_file():
+        raise FileNotFoundError(f'未找到变更报告：{target}')
+    with open(target, encoding='utf-8') as f:
+        return json.load(f)
+
+
+@app.get('/review')
+def review_page():
+    return render_template('review.html')
+
+
+@app.get('/api/review/list')
+def api_review_list():
+    try:
+        report = _load_review_report(request.args.get('path', '').strip() or None)
+    except FileNotFoundError as exc:
+        return jsonify({'error': str(exc)}), 404
+    except Exception as exc:
+        return jsonify({'error': str(exc)}), 500
+
+    changes = report.get('changes', [])
+    cat_counts = {}
+    face_count = 0
+    for ch in changes:
+        if ch.get('face'):
+            face_count += 1
+        for c in ch.get('categories', []):
+            cat_counts[c] = cat_counts.get(c, 0) + 1
+
+    category = request.args.get('category', '').strip()
+    face_mode = request.args.get('face', 'all').strip()
+    q = request.args.get('q', '').strip().lower()
+    try:
+        offset = max(0, int(request.args.get('offset', '0')))
+        limit = min(200, max(1, int(request.args.get('limit', '50'))))
+    except ValueError:
+        return jsonify({'error': 'invalid offset or limit'}), 400
+
+    filtered = []
+    for ch in changes:
+        if category and category not in ch.get('categories', []):
+            continue
+        if face_mode == 'face' and not ch.get('face'):
+            continue
+        if face_mode == 'noface' and ch.get('face'):
+            continue
+        if q:
+            hay = ' '.join((
+                ch.get('id', ''), ch.get('msgid', ''),
+                ch.get('before', ''), ch.get('after', ''),
+                ch.get('face', ''),
+            )).lower()
+            if q not in hay:
+                continue
+        filtered.append({
+            'id': ch['id'],
+            'file': ch['file'],
+            'block': ch['block'],
+            'face': ch.get('face', ''),
+            'categories': ch.get('categories', []),
+            'before_max': ch.get('before_metrics', {}).get('max_cells', 0),
+            'after_max': ch.get('after_metrics', {}).get('max_cells', 0),
+            'snippet': po_store.clean_for_display(ch.get('after', ''))[:100],
+        })
+
+    return jsonify({
+        'summary': report.get('summary', {}),
+        'generated_at': report.get('generated_at', ''),
+        'total_all': len(changes),
+        'face_count': face_count,
+        'categories': [{'code': k, 'count': v} for k, v in sorted(cat_counts.items(), key=lambda x: -x[1])],
+        'total': len(filtered),
+        'offset': offset,
+        'limit': limit,
+        'items': filtered[offset:offset + limit],
+    })
+
+
+@app.get('/api/review/item')
+def api_review_item():
+    item_id = request.args.get('id', '').strip()
+    if not item_id:
+        return jsonify({'error': 'missing id'}), 400
+    try:
+        report = _load_review_report(request.args.get('path', '').strip() or None)
+    except Exception as exc:
+        return jsonify({'error': str(exc)}), 404
+
+    item = next((ch for ch in report.get('changes', []) if ch.get('id') == item_id), None)
+    if not item:
+        return jsonify({'error': f'未找到条目：{item_id}'}), 404
+
+    face = item.get('face', '')
+    try:
+        live = po_store.get_entry(item['file'], item['block'])
+        current_msgstr = live['msgstr']
+        ctx = live['ctx']
+    except Exception:
+        current_msgstr = item.get('after', '')
+        ctx = item.get('ctx', '')
+
+    check = validators.validate(item['msgid'], current_msgstr, ctx, has_face=bool(face))
+    issues = check['issues'] + layout.check_entry(item['msgid'], current_msgstr)
+    return jsonify({
+        **item,
+        'current_msgstr': current_msgstr,
+        'issues': issues,
+        'metrics': check['metrics'],
+        'pages': check['pages'],
+        'before_preview': preview.render(item['before'], face=face),
+        'source_preview': preview.render(item['msgid'], face=face),
+        'after_preview': preview.render(current_msgstr, face=face),
+    })
+
+
+@app.post('/api/review/save')
+def api_review_save():
+    data = request.get_json(force=True)
+    file_name = data.get('file', '')
+    block = int(data.get('block', 0))
+    tr = data.get('msgstr', '')
+    try:
+        entry = po_store.get_entry(file_name, block)
+    except Exception as exc:
+        return jsonify({'error': str(exc)}), 404
+    face = validators.entry_face(file_name, block)
+    check = validators.validate(entry['msgid'], tr, entry['ctx'], has_face=bool(face))
+    errors = [x for x in check['issues'] if x['severity'] == 'error']
+    if errors:
+        return jsonify({'error': '存在错误，未保存', 'issues': check['issues']}), 400
+    try:
+        po_store.save_entry(file_name, block, tr)
+        qa_store.refresh_entry(file_name, block)
+        issues = check['issues'] + layout.check_entry(entry['msgid'], tr)
+        return jsonify({
+            'ok': True,
+            'current_msgstr': tr,
+            'issues': issues,
+            'metrics': check['metrics'],
+            'pages': check['pages'],
+            'after_preview': preview.render(tr, face=face),
+        })
+    except Exception as exc:
+        return jsonify({'error': str(exc)}), 500
 
 
 @app.post('/api/deploy')

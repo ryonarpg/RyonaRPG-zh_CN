@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RyonaRPG 变更审阅与游戏内预览</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='review.css') }}">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <strong>RyonaRPG 变更审阅</strong>
+    <span class="muted">对比修改前 / 修改后游戏内消息窗效果 · 人工审阅与微调</span>
+  </div>
+  <div class="top-actions">
+    <span id="reviewStatus" class="status">加载中…</span>
+    <a href="/images" class="btn ghost" style="text-decoration:none">图片工具</a>
+    <a href="/update" class="btn ghost" style="text-decoration:none">更新检查</a>
+    <a href="/" class="btn ghost" style="text-decoration:none">返回文本编辑器</a>
+  </div>
+</header>
+
+<main class="review-layout">
+  <aside class="pane review-sidebar">
+    <div class="pane-title">
+      <h2>变更列表</h2>
+      <span id="reviewTotal" class="muted small"></span>
+    </div>
+    <div class="review-filters">
+      <input id="reviewSearch" type="search" autocomplete="off"
+             placeholder="搜索文件名、原文、译文或头像名">
+      <div class="filter-row">
+        <select id="reviewCategory">
+          <option value="">全部类别</option>
+        </select>
+        <select id="reviewFace">
+          <option value="all">全部消息</option>
+          <option value="face">仅带头像</option>
+          <option value="noface">仅无头像</option>
+        </select>
+      </div>
+    </div>
+    <div id="reviewList" class="review-list"></div>
+    <div class="review-pager">
+      <button id="prevPage" class="btn ghost" type="button">上一页</button>
+      <span id="pageInfo" class="muted small"></span>
+      <button id="nextPage" class="btn ghost" type="button">下一页</button>
+    </div>
+  </aside>
+
+  <section class="pane review-detail">
+    <div id="reviewEmpty" class="review-empty">
+      <p>从左侧选择一条变更记录，即可并排预览修改前后的游戏内显示效果。</p>
+    </div>
+
+    <div id="reviewMain" class="hidden">
+      <div class="detail-head">
+        <div>
+          <h2 id="detailId"></h2>
+          <div id="detailMeta" class="muted small"></div>
+        </div>
+        <div id="detailBadges" class="detail-badges"></div>
+      </div>
+
+      <div class="source-box">
+        <div class="box-label">日文原文 (msgid)</div>
+        <pre id="detailSource" class="mono-pre"></pre>
+      </div>
+
+      <div class="preview-compare">
+        <div class="preview-col">
+          <div class="box-label">日文原版游戏内预览 (msgid)</div>
+          <div id="sourcePreview" class="preview-stack"></div>
+        </div>
+        <div class="preview-col">
+          <div class="box-label">修改前游戏内预览 (before)</div>
+          <div id="beforePreview" class="preview-stack"></div>
+        </div>
+        <div class="preview-col">
+          <div class="box-label">修改后 / 当前游戏内预览 (after)</div>
+          <div id="afterPreview" class="preview-stack"></div>
+        </div>
+      </div>
+
+      <div class="text-compare">
+        <div class="text-col">
+          <div class="box-label">修改前文本 (before)</div>
+          <pre id="beforeText" class="mono-pre"></pre>
+        </div>
+        <div class="text-col">
+          <div class="box-label">
+            当前译文（可直接微调）
+            <span id="liveMetrics" class="muted small"></span>
+          </div>
+          <textarea id="afterEditor" rows="5" spellcheck="false"></textarea>
+          <div class="editor-actions">
+            <button id="saveReviewBtn" class="btn primary" type="button">保存修改</button>
+            <button id="revertBtn" class="btn ghost" type="button">回退为修改前</button>
+            <span id="saveMsg" class="muted small"></span>
+          </div>
+          <div id="detailIssues" class="detail-issues"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="{{ url_for('static', filename='review.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,214 @@
+const state = {
+  offset: 0,
+  limit: 50,
+  total: 0,
+  selectedId: '',
+  currentItem: null,
+  timer: null,
+};
+
+const el = (id) => document.getElementById(id);
+
+async function api(url, opts) {
+  const res = await fetch(url, opts);
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || '请求失败');
+  return data;
+}
+
+function renderPreviewStack(container, images) {
+  container.innerHTML = '';
+  (images || []).forEach((src) => {
+    const img = document.createElement('img');
+    img.src = src;
+    container.appendChild(img);
+  });
+}
+
+function renderIssues(issues, metrics) {
+  const box = el('detailIssues');
+  box.innerHTML = '';
+  (issues || []).forEach((it) => {
+    const div = document.createElement('div');
+    div.className = `issue-pill ${it.severity || 'info'}`;
+    div.textContent = `[${it.severity}] ${it.code}: ${it.message}`;
+    box.appendChild(div);
+  });
+  const cells = (metrics || []).map((m) => `L${m.line}:${m.cells}`).join(' · ');
+  el('liveMetrics').textContent = cells ? `（${cells}）` : '';
+}
+
+async function loadList() {
+  const params = new URLSearchParams({
+    category: el('reviewCategory').value,
+    face: el('reviewFace').value,
+    q: el('reviewSearch').value.trim(),
+    offset: String(state.offset),
+    limit: String(state.limit),
+  });
+  try {
+    const data = await api(`/api/review/list?${params}`);
+    state.total = data.total;
+    el('reviewStatus').textContent = `共 ${data.total_all} 条变更 · 带头像 ${data.face_count} 条`;
+    el('reviewTotal').textContent = `${data.total} 条匹配`;
+
+    const sel = el('reviewCategory');
+    if (sel.options.length === 1 && data.categories) {
+      data.categories.forEach((c) => {
+        const opt = document.createElement('option');
+        opt.value = c.code;
+        opt.textContent = `${c.code} (${c.count})`;
+        sel.appendChild(opt);
+      });
+    }
+
+    const list = el('reviewList');
+    list.innerHTML = '';
+    data.items.forEach((it) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = `review-item${it.id === state.selectedId ? ' active' : ''}`;
+      btn.innerHTML = `
+        <div class="review-item-head">
+          <strong>${it.id}</strong>
+          <span>${it.face ? `<span class="badge face">头像</span> ` : ''}${it.before_max}→${it.after_max}</span>
+        </div>
+        <div class="review-item-snippet"></div>
+      `;
+      btn.querySelector('.review-item-snippet').textContent = it.snippet || '(空)';
+      btn.addEventListener('click', () => selectItem(it.id));
+      list.appendChild(btn);
+    });
+
+    const page = Math.floor(state.offset / state.limit) + 1;
+    const pages = Math.max(1, Math.ceil(data.total / state.limit));
+    el('pageInfo').textContent = `${page} / ${pages}`;
+    el('prevPage').disabled = state.offset <= 0;
+    el('nextPage').disabled = state.offset + state.limit >= data.total;
+  } catch (err) {
+    el('reviewStatus').textContent = err.message;
+  }
+}
+
+async function selectItem(id) {
+  state.selectedId = id;
+  document.querySelectorAll('.review-item').forEach((node) => {
+    node.classList.toggle('active', node.querySelector('strong').textContent === id);
+  });
+  try {
+    const data = await api(`/api/review/item?id=${encodeURIComponent(id)}`);
+    state.currentItem = data;
+    el('reviewEmpty').classList.add('hidden');
+    el('reviewMain').classList.remove('hidden');
+
+    el('detailId').textContent = data.id;
+    const bm = data.before_metrics || {};
+    const am = data.after_metrics || {};
+    el('detailMeta').textContent =
+      `最大行宽: ${bm.max_cells ?? '?'} → ${am.max_cells ?? '?'} 单元 · 行数: ${bm.lines ?? '?'} → ${am.lines ?? '?'}`;
+
+    const badges = el('detailBadges');
+    badges.innerHTML = '';
+    if (data.face) {
+      const b = document.createElement('span');
+      b.className = 'badge face';
+      b.textContent = `头像: ${data.face}`;
+      badges.appendChild(b);
+    }
+    (data.categories || []).forEach((c) => {
+      const b = document.createElement('span');
+      b.className = 'badge';
+      b.textContent = c;
+      badges.appendChild(b);
+    });
+
+    el('detailSource').textContent = data.msgid;
+    el('beforeText').textContent = data.before;
+    el('afterEditor').value = data.current_msgstr;
+    el('saveMsg').textContent = '';
+
+    renderPreviewStack(el('sourcePreview'), data.source_preview);
+    renderPreviewStack(el('beforePreview'), data.before_preview);
+    renderPreviewStack(el('afterPreview'), data.after_preview);
+    renderIssues(data.issues, data.metrics);
+  } catch (err) {
+    el('saveMsg').textContent = err.message;
+  }
+}
+
+async function liveCheck() {
+  if (!state.currentItem) return;
+  try {
+    const data = await api('/api/check', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        file: state.currentItem.file,
+        block: state.currentItem.block,
+        ctx: state.currentItem.ctx || '',
+        msgid: state.currentItem.msgid,
+        msgstr: el('afterEditor').value,
+      }),
+    });
+    renderPreviewStack(el('afterPreview'), data.preview);
+    renderIssues(data.issues, data.metrics);
+  } catch (_) {}
+}
+
+async function saveCurrent(msgstr) {
+  if (!state.currentItem) return;
+  el('saveMsg').textContent = '保存中…';
+  try {
+    const data = await api('/api/review/save', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        file: state.currentItem.file,
+        block: state.currentItem.block,
+        msgstr,
+      }),
+    });
+    el('afterEditor').value = data.current_msgstr;
+    renderPreviewStack(el('afterPreview'), data.after_preview);
+    renderIssues(data.issues, data.metrics);
+    el('saveMsg').textContent = '已保存到 PO 并更新索引';
+  } catch (err) {
+    el('saveMsg').textContent = err.message;
+  }
+}
+
+el('reviewCategory').addEventListener('change', () => {
+  state.offset = 0;
+  loadList();
+});
+el('reviewFace').addEventListener('change', () => {
+  state.offset = 0;
+  loadList();
+});
+el('reviewSearch').addEventListener('input', () => {
+  clearTimeout(state.timer);
+  state.timer = setTimeout(() => {
+    state.offset = 0;
+    loadList();
+  }, 220);
+});
+el('prevPage').addEventListener('click', () => {
+  state.offset = Math.max(0, state.offset - state.limit);
+  loadList();
+});
+el('nextPage').addEventListener('click', () => {
+  if (state.offset + state.limit < state.total) {
+    state.offset += state.limit;
+    loadList();
+  }
+});
+el('afterEditor').addEventListener('input', () => {
+  clearTimeout(state.timer);
+  state.timer = setTimeout(liveCheck, 180);
+});
+el('saveReviewBtn').addEventListener('click', () => saveCurrent(el('afterEditor').value));
+el('revertBtn').addEventListener('click', () => {
+  if (state.currentItem) saveCurrent(state.currentItem.before);
+});
+
+loadList();
