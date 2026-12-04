@@ -49,8 +49,8 @@ msgid ""
 "　シナリオテキストも絶賛募集中！！\n"
 "　詳細はhttp://www13.atwiki.jp/ryonarpgまで』"
 msgstr ""
-"『半身像、活动插图、\n"
-"陷阱用切入图和　剧情文本也正在火热募集中！！\n"
+"『半身像、活动插图、陷阱用切入图和\n"
+"　剧情文本也正在火热募集中！！\n"
 "　详情请参见http://www13.atwiki.jp/ryonarpg』"
 
 #. ID 18, Page 3, Line 8, Pos (9,6)
