@@ -28,6 +28,7 @@
       <span id="reviewTotal" class="muted small"></span>
     </div>
     <div class="review-filters">
+      <select id="reviewReport" title="变更报告"></select>
       <input id="reviewSearch" type="search" autocomplete="off"
              placeholder="搜索文件名、原文、译文或头像名">
       <div class="filter-row">
@@ -38,6 +39,11 @@
           <option value="all">全部消息</option>
           <option value="face">仅带头像</option>
           <option value="noface">仅无头像</option>
+        </select>
+        <select id="reviewDoneFilter" title="审阅状态">
+          <option value="pending">仅待审阅</option>
+          <option value="all">全部</option>
+          <option value="done">已完成</option>
         </select>
       </div>
     </div>
@@ -63,11 +69,6 @@
         <div id="detailBadges" class="detail-badges"></div>
       </div>
 
-      <div class="source-box">
-        <div class="box-label">日文原文 (msgid)</div>
-        <pre id="detailSource" class="mono-pre"></pre>
-      </div>
-
       <div class="preview-compare">
         <div class="preview-col">
           <div class="box-label">日文原版游戏内预览 (msgid)</div>
@@ -85,7 +86,17 @@
 
       <div class="text-compare">
         <div class="text-col">
-          <div class="box-label">修改前文本 (before)</div>
+          <div class="box-label">
+            日文原文 (msgid)
+            <span id="sourceMetrics" class="muted small"></span>
+          </div>
+          <pre id="detailSource" class="mono-pre"></pre>
+        </div>
+        <div class="text-col">
+          <div class="box-label">
+            修改前文本 (before)
+            <span id="beforeMetrics" class="muted small"></span>
+          </div>
           <pre id="beforeText" class="mono-pre"></pre>
         </div>
         <div class="text-col">
@@ -95,7 +106,9 @@
           </div>
           <textarea id="afterEditor" rows="5" spellcheck="false"></textarea>
           <div class="editor-actions">
-            <button id="saveReviewBtn" class="btn primary" type="button">保存修改</button>
+            <button id="saveReviewBtn" class="btn primary" type="button">保存并完成</button>
+            <button id="approveBtn" class="btn approve" type="button">标记通过</button>
+            <button id="reopenBtn" class="btn ghost hidden" type="button">重新打开</button>
             <button id="revertBtn" class="btn ghost" type="button">回退为修改前</button>
             <span id="saveMsg" class="muted small"></span>
           </div>

@@ -35,7 +35,7 @@
 
 .filter-row {
   display: grid;
-  grid-template-columns: 1fr 110px;
+  grid-template-columns: 1fr 96px 96px;
   gap: 6px;
 }
 
@@ -170,8 +170,8 @@
 
 .text-compare {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
   margin-bottom: 14px;
 }
 
@@ -210,9 +210,26 @@
 
 .editor-actions {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 8px;
   margin-top: 8px;
+}
+
+.btn.approve {
+  background: #14532d;
+  border-color: #22c55e;
+  color: #dcfce7;
+}
+
+.btn.approve:hover {
+  background: #166534;
+}
+
+.badge.done {
+  background: #14532d;
+  color: #bbf7d0;
+  border-color: #22c55e;
 }
 
 .detail-issues {
