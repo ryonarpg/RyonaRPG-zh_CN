@@ -17,7 +17,9 @@ msgid ""
 "\n"
 "全能力アップ\n"
 "　全能力 +4"
-msgstr "全能力提升　全能力 +4"
+msgstr ""
+"全能力提升\n"
+"　全能力 +4"
 
 #. ID 4, Page 1, Line 7, Pos (14,12)
 #. ID 5, Page 1, Line 7, Pos (14,10)
@@ -42,7 +44,9 @@ msgid ""
 "\n"
 "習得コスト\n"
 "　1/\\V[1201]"
-msgstr "习得消耗　1/\\V[1201]"
+msgstr ""
+"习得消耗\n"
+"　1/\\V[1201]"
 
 #. ID 4, Page 1, Line 11, Pos (14,12)
 #. Choice (2 options)
@@ -127,14 +131,18 @@ msgid ""
 "\n"
 "＠エラー\n"
 "　クリスタルのかけらが不足しています。"
-msgstr "＠错误　水晶碎片不足。"
+msgstr ""
+"＠错误\n"
+"　水晶碎片不足。"
 
 #. ID 5, Page 1, Line 3, Pos (14,10)
 msgid ""
 "\n"
 "最大HPアップ\n"
 "　最大HP +15"
-msgstr "最大HP提升　最大HP +15"
+msgstr ""
+"最大HP提升\n"
+"　最大HP +15"
 
 #. ID 5, Page 1, Line 20, Pos (14,10)
 msgid ""
@@ -147,7 +155,9 @@ msgid ""
 "\n"
 "最大MPアップ\n"
 "　最大MP +10"
-msgstr "最大MP提升　最大MP +10"
+msgstr ""
+"最大MP提升\n"
+"　最大MP +10"
 
 #. ID 6, Page 1, Line 20, Pos (14,14)
 msgid ""
@@ -160,7 +170,9 @@ msgid ""
 "\n"
 "攻撃力アップ\n"
 "　攻撃力 +15"
-msgstr "攻击力提升　攻击力 +15"
+msgstr ""
+"攻击力提升\n"
+"　攻击力 +15"
 
 #. ID 7, Page 1, Line 20, Pos (12,11)
 msgid ""
@@ -173,7 +185,9 @@ msgid ""
 "\n"
 "防御力アップ\n"
 "　防御力 +20"
-msgstr "防御力提升　防御力 +20"
+msgstr ""
+"防御力提升\n"
+"　防御力 +20"
 
 #. ID 8, Page 1, Line 20, Pos (12,13)
 msgid ""
@@ -186,7 +200,9 @@ msgid ""
 "\n"
 "精神アップ\n"
 "　精神 +20"
-msgstr "精神提升　精神 +20"
+msgstr ""
+"精神提升\n"
+"　精神 +20"
 
 #. ID 9, Page 1, Line 20, Pos (16,11)
 msgid ""
@@ -199,7 +215,9 @@ msgid ""
 "\n"
 "魔力アップ\n"
 "　魔力 +15"
-msgstr "魔力提升　魔力 +15"
+msgstr ""
+"魔力提升\n"
+"　魔力 +15"
 
 #. ID 10, Page 1, Line 20, Pos (16,13)
 msgid ""
@@ -336,7 +354,9 @@ msgid ""
 "\n"
 "みだれうち Lv1 \n"
 "　8%の確率で武器攻撃のHIT+1"
-msgstr "乱打 Lv1 　有8%概率使武器攻击的HIT+1"
+msgstr ""
+"乱打 Lv1\n"
+"　有8%概率使武器攻击的HIT+1"
 
 #. ID 17, Page 1, Line 3, Pos (5,6)
 #. ID 17, Page 2, Line 3, Pos (5,6)
@@ -344,7 +364,9 @@ msgid ""
 "\n"
 "みだれうち Lv2 \n"
 "　16%の確率で武器攻撃のHIT+1"
-msgstr "乱打 Lv2 　有16%概率使武器攻击的HIT+1"
+msgstr ""
+"乱打 Lv2\n"
+"　有16%概率使武器攻击的HIT+1"
 
 #. ID 18, Page 1, Line 3, Pos (7,6)
 #. ID 18, Page 2, Line 3, Pos (7,6)
@@ -352,14 +374,18 @@ msgid ""
 "\n"
 "みだれうち Lv3 \n"
 "　24%の確率で武器攻撃のHIT+1"
-msgstr "乱打 Lv3 　有24%概率使武器攻击的HIT+1"
+msgstr ""
+"乱打 Lv3\n"
+"　有24%概率使武器攻击的HIT+1"
 
 #. ID 19, Page 1, Line 2, Pos (3,12)
 msgid ""
 "\n"
 "習得コスト\n"
 "　3/\\V[1201]"
-msgstr "习得消耗　3/\\V[1201]"
+msgstr ""
+"习得消耗\n"
+"　3/\\V[1201]"
 
 #. ID 19, Page 1, Line 17, Pos (3,12)
 msgid ""
@@ -378,7 +404,9 @@ msgid ""
 "\n"
 "ためる Lv1\n"
 "　溜め速度 +ためるLv"
-msgstr "蓄力 Lv1　蓄力速度 +蓄力Lv"
+msgstr ""
+"蓄力 Lv1\n"
+"　蓄力速度 +蓄力Lv"
 
 #. ID 20, Page 1, Line 3, Pos (5,12)
 #. ID 20, Page 2, Line 3, Pos (5,12)
@@ -386,7 +414,9 @@ msgid ""
 "\n"
 "ためる Lv2\n"
 "　溜め速度 +ためるLv"
-msgstr "蓄力 Lv2　蓄力速度 +蓄力Lv"
+msgstr ""
+"蓄力 Lv2\n"
+"　蓄力速度 +蓄力Lv"
 
 #. ID 21, Page 1, Line 3, Pos (7,12)
 #. ID 21, Page 2, Line 3, Pos (7,12)
@@ -394,14 +424,18 @@ msgid ""
 "\n"
 "ためる Lv3\n"
 "　溜め速度 +ためるLv"
-msgstr "蓄力 Lv3　蓄力速度 +蓄力Lv"
+msgstr ""
+"蓄力 Lv3\n"
+"　蓄力速度 +蓄力Lv"
 
 #. ID 22, Page 1, Line 2, Pos (3,18)
 #. ID 38, Page 1, Line 2, Pos (16,5)
 msgid ""
 "習得コスト\n"
 "　1/\\V[1201]"
-msgstr "习得消耗　1/\\V[1201]"
+msgstr ""
+"习得消耗\n"
+"　1/\\V[1201]"
 
 #. ID 22, Page 1, Line 16, Pos (3,18)
 msgid ""
@@ -420,7 +454,9 @@ msgid ""
 "\n"
 "まほうバリア Lv1\n"
 "　瀕死時魔法ダメージ半減"
-msgstr "魔法屏障 Lv1　濒死时魔法伤害减半"
+msgstr ""
+"魔法屏障 Lv1\n"
+"　濒死时魔法伤害减半"
 
 #. ID 23, Page 1, Line 3, Pos (5,18)
 #. ID 23, Page 2, Line 3, Pos (5,18)
@@ -428,7 +464,9 @@ msgid ""
 "\n"
 "まほうバリア Lv2\n"
 "　瀕死時魔法ダメージ無効化"
-msgstr "魔法屏障 Lv2　濒死时魔法伤害无效化"
+msgstr ""
+"魔法屏障 Lv2\n"
+"　濒死时魔法伤害无效化"
 
 #. ID 24, Page 1, Line 3, Pos (7,18)
 #. ID 24, Page 2, Line 3, Pos (7,18)
@@ -436,7 +474,9 @@ msgid ""
 "\n"
 "まほうバリア Lv3\n"
 "　瀕死時魔法ダメージ吸収"
-msgstr "魔法屏障 Lv3　濒死时魔法伤害吸收"
+msgstr ""
+"魔法屏障 Lv3\n"
+"　濒死时魔法伤害吸收"
 
 #. ID 25, Page 1, Line 17, Pos (21,6)
 msgid ""
@@ -456,7 +496,9 @@ msgid ""
 "\n"
 "しらはどり Lv1\n"
 "　10%の確率で通常攻撃を無効化"
-msgstr "空手夺白刃 Lv1　有10%概率使普通攻击无效化"
+msgstr ""
+"空手夺白刃 Lv1\n"
+"　有10%概率使普通攻击无效化"
 
 #. ID 26, Page 1, Line 3, Pos (23,6)
 #. ID 26, Page 2, Line 3, Pos (23,6)
@@ -464,7 +506,9 @@ msgid ""
 "\n"
 "しらはどり Lv2\n"
 "　20%の確率で通常攻撃を無効化"
-msgstr "空手夺白刃 Lv2　有20%概率使普通攻击无效化"
+msgstr ""
+"空手夺白刃 Lv2\n"
+"　有20%概率使普通攻击无效化"
 
 #. ID 27, Page 1, Line 3, Pos (25,6)
 #. ID 27, Page 2, Line 3, Pos (25,6)
@@ -472,7 +516,9 @@ msgid ""
 "\n"
 "しらはどり Lv3\n"
 "　30%の確率で通常攻撃を無効化"
-msgstr "空手夺白刃 Lv3　有30%概率使普通攻击无效化"
+msgstr ""
+"空手夺白刃 Lv3\n"
+"　有30%概率使普通攻击无效化"
 
 #. ID 28, Page 1, Line 17, Pos (21,12)
 msgid ""
@@ -493,7 +539,8 @@ msgid ""
 "　30%の確率で、\n"
 "　武器攻撃命中時に敵を吹き飛ばす。"
 msgstr ""
-"踢击 Lv1　有30%概率，\n"
+"踢击 Lv1\n"
+"　有30%概率，\n"
 "　武器攻击命中时将敌人击飞。"
 
 #. ID 29, Page 1, Line 3, Pos (23,12)
@@ -504,7 +551,8 @@ msgid ""
 "　60%の確率で、\n"
 "　武器攻撃命中時に敵を吹き飛ばす。"
 msgstr ""
-"踢击 Lv2　有60%概率，\n"
+"踢击 Lv2\n"
+"　有60%概率，\n"
 "　武器攻击命中时将敌人击飞。"
 
 #. ID 30, Page 1, Line 3, Pos (25,12)
@@ -515,7 +563,8 @@ msgid ""
 "　90%の確率で、\n"
 "　武器攻撃命中時に敵を吹き飛ばす。"
 msgstr ""
-"踢击 Lv3　有90%概率，\n"
+"踢击 Lv3\n"
+"　有90%概率，\n"
 "　武器攻击命中时将敌人击飞。"
 
 #. ID 31, Page 1, Line 17, Pos (21,18)
@@ -535,7 +584,9 @@ msgid ""
 "\n"
 "けいかい Lv1\n"
 "　25%の確率で罠回避"
-msgstr "警戒 Lv1　有25%概率回避陷阱"
+msgstr ""
+"警戒 Lv1\n"
+"　有25%概率回避陷阱"
 
 #. ID 32, Page 1, Line 3, Pos (23,18)
 #. ID 32, Page 2, Line 3, Pos (23,18)
@@ -543,7 +594,9 @@ msgid ""
 "\n"
 "けいかい Lv2\n"
 "　50%の確率で罠回避"
-msgstr "警戒 Lv2　有50%概率回避陷阱"
+msgstr ""
+"警戒 Lv2\n"
+"　有50%概率回避陷阱"
 
 #. ID 33, Page 1, Line 3, Pos (25,18)
 #. ID 33, Page 2, Line 3, Pos (25,18)
@@ -551,7 +604,9 @@ msgid ""
 "\n"
 "けいかい Lv3\n"
 "　75%の確率で罠回避"
-msgstr "警戒 Lv3　有75%概率回避陷阱"
+msgstr ""
+"警戒 Lv3\n"
+"　有75%概率回避陷阱"
 
 #. ID 34, Page 1, Line 17, Pos (10,5)
 msgid ""
@@ -571,7 +626,10 @@ msgid ""
 "たえる Lv1\n"
 "　絶頂ダメージ半減\n"
 "　性感-1"
-msgstr "忍耐 Lv1　绝顶伤害减半　性感-1"
+msgstr ""
+"忍耐 Lv1\n"
+"　绝顶伤害减半\n"
+"　性感-1"
 
 #. ID 35, Page 1, Line 3, Pos (12,5)
 #. ID 35, Page 2, Line 3, Pos (12,5)
@@ -580,7 +638,10 @@ msgid ""
 "たえる Lv2\n"
 "　絶頂ダメージ無効\n"
 "　性感-2"
-msgstr "忍耐 Lv2　绝顶伤害无效　性感-2"
+msgstr ""
+"忍耐 Lv2\n"
+"　绝顶伤害无效\n"
+"　性感-2"
 
 #. ID 36, Page 1, Line 17, Pos (10,19)
 msgid ""
@@ -599,7 +660,9 @@ msgid ""
 "\n"
 "底力 Lv1\n"
 "　1/5の確率で戦闘不能を無効化"
-msgstr "底力 Lv1　有1/5概率使战斗不能无效化"
+msgstr ""
+"底力 Lv1\n"
+"　有1/5概率使战斗不能无效化"
 
 #. ID 37, Page 1, Line 3, Pos (12,19)
 #. ID 37, Page 2, Line 3, Pos (12,19)
@@ -607,7 +670,9 @@ msgid ""
 "\n"
 "底力 Lv2\n"
 "　2/5の確率で戦闘不能を無効化"
-msgstr "底力 Lv2　有2/5概率使战斗不能无效化"
+msgstr ""
+"底力 Lv2\n"
+"　有2/5概率使战斗不能无效化"
 
 #. ID 38, Page 1, Line 16, Pos (16,5)
 msgid ""
@@ -626,7 +691,9 @@ msgid ""
 "\n"
 "れんぞくま Lv1\n"
 "　1/16の確率で魔法を再使用する"
-msgstr "连续魔法 Lv1　有1/16概率再次使用魔法"
+msgstr ""
+"连续魔法 Lv1\n"
+"　有1/16概率再次使用魔法"
 
 #. ID 39, Page 1, Line 3, Pos (18,5)
 #. ID 39, Page 2, Line 3, Pos (18,5)
@@ -634,7 +701,9 @@ msgid ""
 "\n"
 "れんぞくま Lv2\n"
 "　1/8の確率で魔法を再使用する"
-msgstr "连续魔法 Lv2　有1/8概率再次使用魔法"
+msgstr ""
+"连续魔法 Lv2\n"
+"　有1/8概率再次使用魔法"
 
 #. ID 40, Page 1, Line 17, Pos (16,19)
 msgid ""
@@ -654,7 +723,10 @@ msgid ""
 "ぬすむ Lv1\n"
 "　獲得Ｇ(敵)1.1倍\n"
 "　アイテム出現率(敵)+3%"
-msgstr "偷窃 Lv1　获得G(敌)1.1倍　道具出现率(敌)+3%"
+msgstr ""
+"偷窃 Lv1\n"
+"　获得G(敌)1.1倍\n"
+"　道具出现率(敌)+3%"
 
 #. ID 41, Page 1, Line 3, Pos (18,19)
 #. ID 41, Page 2, Line 3, Pos (18,19)
@@ -663,4 +735,7 @@ msgid ""
 "ぬすむ Lv2\n"
 "　獲得Ｇ(敵)1.3倍\n"
 "　アイテム出現率(敵)+6%"
-msgstr "偷窃 Lv2　获得G(敌)1.3倍　道具出现率(敌)+6%"
+msgstr ""
+"偷窃 Lv2\n"
+"　获得G(敌)1.3倍\n"
+"　道具出现率(敌)+6%"

@@ -70,7 +70,9 @@ msgstr "要离开这个迷宫吗？"
 msgid ""
 "「カステラ買わない？\\$\n"
 "　1個\\v[1515]だよ～！"
-msgstr "「不买长崎蛋糕吗？\\$　1个\\v[1515]哦～！"
+msgstr ""
+"「不买长崎蛋糕吗？\\$\n"
+"　1个\\v[1515]哦～！"
 
 #. ID 9, Page 1, Line 8, Pos (24,10)
 #. Choice (2 options, embedded in a message)

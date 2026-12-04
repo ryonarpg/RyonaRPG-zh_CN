@@ -17,7 +17,9 @@ msgstr ""
 msgid ""
 "＊脱出路のようだ\n"
 "　移動しますか？"
-msgstr "＊似乎是逃脱路线　要移动吗？"
+msgstr ""
+"＊似乎是逃脱路线\n"
+"　要移动吗？"
 
 #. ID 34, Page 3, Line 5, Pos (36,19)
 #. Choice (2 options, embedded in a message)
@@ -32,7 +34,9 @@ msgstr ""
 msgid ""
 "＊……古代の文字で何かが走り書きしてある\n"
 "　読み取れそうにない"
-msgstr "＊……用古代文字潦草地写着什么　似乎无法解读"
+msgstr ""
+"＊……用古代文字潦草地写着什么\n"
+"　似乎无法解读"
 
 #. ID 37, Page 2, Line 5, Pos (6,8)
 msgid "＊多分これが、魔導書の補足メモだろう"

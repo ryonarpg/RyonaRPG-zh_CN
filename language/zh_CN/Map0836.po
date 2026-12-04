@@ -122,7 +122,9 @@ msgstr "\\S[2]黑色矿石碎裂四散！\\.\\.\\.\\^"
 msgid ""
 "＊緊急脱出路のようだ\n"
 "　移動しますか？"
-msgstr "＊看来是紧急逃生通道　要移动吗？"
+msgstr ""
+"＊看来是紧急逃生通道\n"
+"　要移动吗？"
 
 #. ID 58, Page 2, Line 5, Pos (19,9)
 #. Choice (2 options, embedded in a message)

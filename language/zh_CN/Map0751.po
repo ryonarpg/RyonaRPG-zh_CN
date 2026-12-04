@@ -72,7 +72,9 @@ msgstr "＊\\n[101]命中！"
 msgid ""
 "\\$\\>＊\\n[101]的中！\\<\n"
 "　\\v[257]コインを獲得！"
-msgstr "\\$\\>＊\\n[101]命中！\\<　\\v[257]获得硬币！"
+msgstr ""
+"\\$\\>＊\\n[101]命中！\\<\n"
+"　\\v[257]获得硬币！"
 
 #. ID 2, Page 4, Line 151, Pos (0,0)
 #. ChangeHeroName (Actor 101)
@@ -307,7 +309,9 @@ msgstr ""
 msgid ""
 "＊ベットする場所が重複しています。\n"
 "　再度選択してください。"
-msgstr "＊下注位置重复。　请重新选择。"
+msgstr ""
+"＊下注位置重复。\n"
+"　请重新选择。"
 
 #. ID 2, Page 5, Line 342, Pos (0,0)
 #. Contains choice at line 3 (2 options)

@@ -18,7 +18,9 @@ msgid ""
 "!!ERROR!!\n"
 "\\v[901] 対応外\n"
 "　対応範囲 0-7迄"
-msgstr "!!ERROR!!\\v[901] 不支持　支持范围 0-7为止"
+msgstr ""
+"!!ERROR!!\\v[901] 不支持\n"
+"　支持范围 0-7为止"
 
 #. ID 61, Page 5, Line 4, Pos (12,13)
 msgid "＊開かない！"

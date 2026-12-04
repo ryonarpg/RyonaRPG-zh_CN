@@ -20,7 +20,9 @@ msgstr "轻飘飘地"
 msgid ""
 "＊どうやら、\n"
 "　この蝶が外へ案内してくれるようだ。"
-msgstr "＊看来，　这只蝴蝶会引导我到外面去。"
+msgstr ""
+"＊看来，\n"
+"　这只蝴蝶会引导我到外面去。"
 
 #. ID 15, Page 2, Line 6, Pos (17,2)
 #. Contains choice at line 2 (2 options)
