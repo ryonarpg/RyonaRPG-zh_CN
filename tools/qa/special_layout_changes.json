@@ -1,0 +1,1035 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-04T04:15:04",
+  "summary": {
+    "total_targets": 26,
+    "applied_changes": 26
+  },
+  "changes": [
+    {
+      "id": "Map0017.po#65",
+      "file": "Map0017.po",
+      "block": 65,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "\\>　　　　　　　　　\\c[11]$g $g\\c[0]　　\\c[11]$g $g\\c[0]\n\\>　　　　　　　　\\c[11]$g\\c[0] 二人の愛の巣 \\c[11]$g\n\\>　　　　　　　　　\\c[11]$g\\c[0]　　　　　\\c[11]$g\\c[0]\n\\>　　　　　　　　　　\\c[11]$g\\c[0]　　　\\c[11]$g\\c[0]",
+      "before": "\\>　　　　　　　　　\\c[11]$g $g\\c[0]　　\\c[11]$g $g\\c[0]\n\\>　\\c[11]$g\\c[0] 两人的爱巢 \\c[11]$g\n\\>　　　　　　　　　\\c[11]$g\\c[0]　\\c[11]$g\\c[0]\n\\>\\c[11]$g\\c[0]　　　\\c[11]$g\\c[0]",
+      "after": "\\>　　　　　　　　　\\c[11]$g $g\\c[0]　　\\c[11]$g $g\\c[0]\n\\>　　　　　　　　\\c[11]$g\\c[0]  两人的爱巢  \\c[11]$g\n\\>　　　　　　　　　\\c[11]$g\\c[0]　　　　　\\c[11]$g\\c[0]\n\\>　　　　　　　　　　\\c[11]$g\\c[0]　　　\\c[11]$g\\c[0]",
+      "before_metrics": {
+        "max_cells": 32,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          32,
+          18,
+          24,
+          10
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 34,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          32,
+          34,
+          32,
+          30
+        ]
+      },
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0019.po#289",
+      "file": "Map0019.po",
+      "block": 289,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "私が思い浮かべた4桁の数値を予想して下さい。\n\n    1942 !　　　　　　　　  (1234)\n  (・∀・)　　　　　　　　 (´∀｀)",
+      "before": "请猜出我心中所想的4位数值。\n    1942 !　　　　　　　　  (1234)  (・∀・)　\n    (´∀｀)",
+      "after": "请猜出我心中所想的4位数值。\n\n    1942 !　　　　　　　　  (1234)\n  (・∀・)　　　　　　　　 (´∀｀)",
+      "before_metrics": {
+        "max_cells": 45,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          27,
+          45,
+          10
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 34,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          27,
+          0,
+          34,
+          32
+        ]
+      },
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0019.po#290",
+      "file": "Map0019.po",
+      "block": 290,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "予想した数と桁が正しければHIT、\n数が正しくて桁が違う場合はBLOWになります。\n    1942 ! ← 1HIT 2BLOW → (1234)\n  (・∀・)　　　　　　　　 (´∀｀)",
+      "before": "如果猜的数字和位数都正确就是HIT，\n数字正确但位数不同则是BLOW。\n1942 ! ← 1HIT 2BLOW → (1234)\n    (・∀・)\n  (´∀｀)",
+      "after": "如果猜的数字和位数都正确就是HIT，\n数字正确但位数不同则是BLOW。\n    1942 ! ← 1HIT 2BLOW → (1234)\n  (・∀・)　　　　　　　　 (´∀｀)",
+      "before_metrics": {
+        "max_cells": 33,
+        "lines": 5,
+        "pages": 2,
+        "line_cells": [
+          33,
+          28,
+          28,
+          11,
+          8
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 33,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          33,
+          28,
+          32,
+          32
+        ]
+      },
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0019.po#291",
+      "file": "Map0019.po",
+      "block": 291,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "出てきたHITとBLOWの数を元に、もう一度予想します。\n正解が出るまでこれを繰り返します。\n    1249 ! ← 2HIT 1BLOW → (1234)\n  (・∀・)　　　　　　　　 (´∀｀)",
+      "before": "根据出现的HIT和BLOW数量，再猜一次。\n重复直到猜中为止。\n1249 ! ← 2HIT 1BLOW → (1234)\n    (・∀・)\n  (´∀｀)",
+      "after": "根据出现的HIT和BLOW数量，再猜一次。\n重复直到猜中为止。\n    1249 ! ← 2HIT 1BLOW → (1234)\n  (・∀・)　　　　　　　　 (´∀｀)",
+      "before_metrics": {
+        "max_cells": 35,
+        "lines": 5,
+        "pages": 2,
+        "line_cells": [
+          35,
+          18,
+          28,
+          11,
+          8
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 35,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          35,
+          18,
+          32,
+          32
+        ]
+      },
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0085.po#6",
+      "file": "Map0085.po",
+      "block": 6,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "私が思い浮かべた4桁の数値を予想して下さい。\n\n    1942 !　　　　　　　　  (1234)\n  (・∀・)　　　　　　　　 (´∀｀)",
+      "before": "请猜出我心中所想的4位数。\n    1942 !　　　　　　　　  (1234)  (・∀・)　\n    (´∀｀)",
+      "after": "请猜出我心中所想的4位数。\n\n    1942 !　　　　　　　　  (1234)\n  (・∀・)　　　　　　　　 (´∀｀)",
+      "before_metrics": {
+        "max_cells": 45,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          25,
+          45,
+          10
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 34,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          25,
+          0,
+          34,
+          32
+        ]
+      },
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0085.po#7",
+      "file": "Map0085.po",
+      "block": 7,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "予想した数と桁が正しければHIT、\n数が正しくて桁が違う場合はBLOWになります。\n    1942 ! ← 1HIT 2BLOW → (1234)\n  (・∀・)　　　　　　　　 (´∀｀)",
+      "before": "如果猜的数字和位数都正确就是HIT，\n数字正确但位数不同则是BLOW。\n1942 ! ← 1HIT 2BLOW → (1234)\n    (・∀・)\n  (´∀｀)",
+      "after": "如果猜的数字和位数都正确就是HIT，\n数字正确但位数不同则是BLOW。\n    1942 ! ← 1HIT 2BLOW → (1234)\n  (・∀・)　　　　　　　　 (´∀｀)",
+      "before_metrics": {
+        "max_cells": 33,
+        "lines": 5,
+        "pages": 2,
+        "line_cells": [
+          33,
+          28,
+          28,
+          11,
+          8
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 33,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          33,
+          28,
+          32,
+          32
+        ]
+      },
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0085.po#8",
+      "file": "Map0085.po",
+      "block": 8,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "出てきたHITとBLOWの数を元に、もう一度予想します。\n正解が出るまでこれを繰り返します。\n    1249 ! ← 2HIT 1BLOW → (1234)\n  (・∀・)　　　　　　　　 (´∀｀)",
+      "before": "根据出现的HIT和BLOW数量，再猜一次。\n重复这个过程直到猜中正确答案。\n1249 ! ← 2HIT 1BLOW → (1234)\n    (・∀・)\n  (´∀｀)",
+      "after": "根据出现的HIT和BLOW数量，再猜一次。\n重复这个过程直到猜中正确答案。\n    1249 ! ← 2HIT 1BLOW → (1234)\n  (・∀・)　　　　　　　　 (´∀｀)",
+      "before_metrics": {
+        "max_cells": 35,
+        "lines": 5,
+        "pages": 2,
+        "line_cells": [
+          35,
+          30,
+          28,
+          11,
+          8
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 35,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          35,
+          30,
+          32,
+          32
+        ]
+      },
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0034.po#33",
+      "file": "Map0034.po",
+      "block": 33,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "「星と刻の陣」とは…\n…………………\n   $O $W $X \n$S          $P",
+      "before": "所谓「星与刻之阵」是……………………\n   $O $W $X $S          $P",
+      "after": "所谓「星与刻之阵」是…\n…………………\n   $O $W $X \n$S          $P",
+      "before_metrics": {
+        "max_cells": 28,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          28,
+          26
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 21,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          21,
+          7,
+          12,
+          14
+        ]
+      },
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": [
+        "line_start_ellipsis"
+      ]
+    },
+    {
+      "id": "Map0093.po#17",
+      "file": "Map0093.po",
+      "block": 17,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "くすりのちしき P\n　ポーションの所持限界数変化\n　　　　　　５→１０",
+      "before": "药物知识 P　药水持有上限变化　　　　　　5→10",
+      "after": "药物知识 P\n　药水持有上限变化\n　　　　　　5→10",
+      "before_metrics": {
+        "max_cells": 44,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          44
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 18,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          10,
+          18,
+          16
+        ]
+      },
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0093.po#19",
+      "file": "Map0093.po",
+      "block": 19,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "くすりのちしき・ポーション\n　ポーションの所持限界数変化\n　　　　　　５→１０",
+      "before": "药物知识・药水　药水持有上限变化　　　　　　5→\n　10",
+      "after": "药物知识・药水\n　药水持有上限变化\n　　　　　　5→10",
+      "before_metrics": {
+        "max_cells": 46,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          46,
+          4
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 18,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          14,
+          18,
+          16
+        ]
+      },
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0093.po#20",
+      "file": "Map0093.po",
+      "block": 20,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "くすりのちしき H\n　ハイポーションの所持限界数変化\n　　　　　　２→４",
+      "before": "药物知识 H　高级药水持有上限变化　　　　　　2→\n　4",
+      "after": "药物知识 H\n　高级药水持有上限变化\n　　　　　　2→4",
+      "before_metrics": {
+        "max_cells": 46,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          46,
+          3
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 22,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          10,
+          22,
+          15
+        ]
+      },
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0093.po#22",
+      "file": "Map0093.po",
+      "block": 22,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "くすりのちしき・ハイポーション\n　ハイポーションの所持限界数変化\n　　　　　　２→４",
+      "before": "药物知识・高级药水　高级药水持有上限变化　　　\n　2→4",
+      "after": "药物知识・高级药水\n　高级药水持有上限变化\n　　　　　　2→4",
+      "before_metrics": {
+        "max_cells": 46,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          46,
+          5
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 22,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          18,
+          22,
+          15
+        ]
+      },
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0093.po#23",
+      "file": "Map0093.po",
+      "block": 23,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "くすりのちしき B\n　万能薬の所持限界数変化\n　　　　　　３→６",
+      "before": "药物知识 B　万能药持有上限变化　　　　　　3→6",
+      "after": "药物知识 B\n　万能药持有上限变化\n　　　　　　3→6",
+      "before_metrics": {
+        "max_cells": 45,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          45
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 20,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          10,
+          20,
+          15
+        ]
+      },
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0093.po#25",
+      "file": "Map0093.po",
+      "block": 25,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "くすりのちしき・万能薬\n　万能薬の所持限界数変化\n　　　　　　３→６",
+      "before": "药物知识・万能药　万能药持有上限变化　　　　　\n　3→6",
+      "after": "药物知识・万能药\n　万能药持有上限变化\n　　　　　　3→6",
+      "before_metrics": {
+        "max_cells": 46,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          46,
+          5
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 20,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          16,
+          20,
+          15
+        ]
+      },
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0093.po#26",
+      "file": "Map0093.po",
+      "block": 26,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "くすりのちしき E\n　エーテルの所持限界数変化\n　　　　　　２→４",
+      "before": "药物知识 E　以太持有上限变化　　　　　　2→4",
+      "after": "药物知识 E\n　以太持有上限变化\n　　　　　　2→4",
+      "before_metrics": {
+        "max_cells": 43,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          43
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 18,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          10,
+          18,
+          15
+        ]
+      },
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0093.po#28",
+      "file": "Map0093.po",
+      "block": 28,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "くすりのちしき D\n　エーテルドライの所持限界数変化\n　　　　　　１→２",
+      "before": "药物知识 D　干燥以太持有上限变化　　　　　　1→\n　2",
+      "after": "药物知识 D\n　干燥以太持有上限变化\n　　　　　　1→2",
+      "before_metrics": {
+        "max_cells": 46,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          46,
+          3
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 22,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          10,
+          22,
+          15
+        ]
+      },
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0770.po#0",
+      "file": "Map0770.po",
+      "block": 0,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "↑山頂\n　　　　　　　　　→雪女の家\n↓越境の村",
+      "before": "↑山顶　　　　　　　　　→雪女的家↓越境村",
+      "after": "↑山顶\n　　　　　　　　　→雪女的家\n↓越境村",
+      "before_metrics": {
+        "max_cells": 39,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          39
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 27,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          5,
+          27,
+          7
+        ]
+      },
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0668.po#49",
+      "file": "Map0668.po",
+      "block": 49,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "「早くやろう」\n\n　　　　　　　　　　　　　「はやく」",
+      "before": "「快点做吧」　　　　　　　　　　　　　「快点」",
+      "after": "「快点做吧」\n\n　　　　　　　　　　　　　「快点」",
+      "before_metrics": {
+        "max_cells": 46,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          46
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 34,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          12,
+          0,
+          34
+        ]
+      },
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0668.po#50",
+      "file": "Map0668.po",
+      "block": 50,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "\n「おちつけ」\n　　　　　　　　　　　　「あわてるな」",
+      "before": "「冷静点」　　　　　　　　　　　　「别慌」",
+      "after": "\n「冷静点」\n　　　　　　　　　　　　「别慌」",
+      "before_metrics": {
+        "max_cells": 42,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          42
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 32,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          0,
+          10,
+          32
+        ]
+      },
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0021.po#166",
+      "file": "Map0021.po",
+      "block": 166,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "　　うう・・・\n\n　　　　　　　\\N[\\V[6]]・・・",
+      "before": "　　呜呜……　　　　　　　\\N[\\V[6]]……",
+      "after": "　　呜呜……\n\n　　　　　　　\\N[\\V[6]]……",
+      "before_metrics": {
+        "max_cells": 26,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          26
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 16,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          10,
+          0,
+          16
+        ]
+      },
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0810.po#138",
+      "file": "Map0810.po",
+      "block": 138,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "\\S[2]すーー・・・　　　　　　\n　　　　　　　　すーー・・・",
+      "before": "\\S[2]呼——……\n　　　　　　　　呼——……",
+      "after": "\\S[2]呼——……　　　　　　\n　　　　　　　　呼——……",
+      "before_metrics": {
+        "max_cells": 22,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          6,
+          22
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 22,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          18,
+          22
+        ]
+      },
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1151.po#35",
+      "file": "Map1151.po",
+      "block": 35,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "あそこにいる連中見てそんな気もなくなったわ\n時代はやっぱり男よりカワイイ女の子よね♪\n\n　　　　　　 　　　　　　　　　　　　　　　　\\>ｼﾞｭﾙﾘ",
+      "before": "看到那边的那些家伙后，那种心情也没了。\n时代果然比起男人还是可爱女孩子♪　　　　　　 　\n　　　　　　　　　　　　　　　\\>吸溜",
+      "after": "看到那边的那些家伙后，那种心情也没了。\n时代果然比起男人还是可爱女孩子♪\n\n　　　　　　 　　　　　　　　　　　　　　　　\\>吸溜",
+      "before_metrics": {
+        "max_cells": 46,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          38,
+          46,
+          34
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 49,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          38,
+          31,
+          0,
+          49
+        ]
+      },
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": [
+        "width_warn"
+      ]
+    },
+    {
+      "id": "Map1154.po#100",
+      "file": "Map1154.po",
+      "block": 100,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "うぇぇ…\\.こ、これ動いたりしないわよね？\nともかく次の仕事も期待してるわよ\n\n\\>　　　　　　　　　　　　　　　　　　　　　　　ｷﾓｯ",
+      "before": "呜诶…\\.这、这东西不会动吧？\n总之下一份工作也期待你哦\n\\>　　　　　　　　　　\n　　　　　　　　　　　　　恶心",
+      "after": "呜诶…\\.这、这东西不会动吧？\n总之下一份工作也期待你哦\n\n\\>　　　　　　　　　　　　　　　　　　　　　　　恶心",
+      "before_metrics": {
+        "max_cells": 30,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          25,
+          24,
+          20,
+          30
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 50,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          25,
+          24,
+          0,
+          50
+        ]
+      },
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": [
+        "width_warn"
+      ]
+    },
+    {
+      "id": "Map1155.po#63",
+      "file": "Map1155.po",
+      "block": 63,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "って…こりゃヌシ！脅かすでないわッ！\n\n\n\\>　　　　　　　　　　　　　少し漏らしたではないか…",
+      "before": "喂…这不是你吗！别吓人啊！\n\\>　　　　　　　　　　　　　不是稍微漏出来了吗\n…",
+      "after": "喂…这不是你吗！别吓人啊！\n\n\n\\>　　　　　　　　　　　　　不是稍微漏出来了吗…",
+      "before_metrics": {
+        "max_cells": 44,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          25,
+          44,
+          1
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 45,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          25,
+          0,
+          0,
+          45
+        ]
+      },
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "RPG_RT.ldb.common.po#2575",
+      "file": "RPG_RT.ldb.common.po",
+      "block": 2575,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "\n　　　　　\\c[4]最高記録更新！\\c[0]\n　　　　　　　\\c[2]\\v[369]\\c[0] 人斬り",
+      "before": "　　　　　\\c[4]最高纪录更新！\n　　　　　\\c[0]　　　　　　　\\c[2]\\v[369]\\c[0]\n　　　　　　　斩杀",
+      "after": "\n　　　　　\\c[4]最高纪录更新！\\c[0]\n　　　　　　　\\c[2]\\v[369]\\c[0] 斩杀",
+      "before_metrics": {
+        "max_cells": 24,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          24,
+          24,
+          18
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 24,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          0,
+          24,
+          19
+        ]
+      },
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1151.po#57",
+      "file": "Map1151.po",
+      "block": 57,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "special_layout_alignment"
+      ],
+      "rules": [
+        "restore_special_layout"
+      ],
+      "msgid": "なんでもいいが…まず宿を探さないか？\n\n\n　　　　　　　　　　　　　　　　　　　　　　　 \\>ｱﾂｲ",
+      "before": "什么都行……不过先找住处吧？\n　　　　　　　　　　　　　　　　　　　　　　　\n \\>好热",
+      "after": "什么都行……不过先找住处吧？\n\n\n　　　　　　　　　　　　　　　　　　　　　　　\\>好热",
+      "issues_before": [
+        "special_layout_alignment"
+      ],
+      "issues_after": []
+    }
+  ]
+}

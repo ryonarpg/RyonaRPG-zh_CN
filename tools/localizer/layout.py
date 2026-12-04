@@ -10,6 +10,8 @@ FIELD_LINE = re.compile(r'^[A-Za-z][A-Za-z0-9 _-]*\s*:')
 COLON_FIELD = re.compile(r'^[^\s\u3000]{1,12}\s*[：:]')
 SPEAKER_TAG = re.compile(r'【.*?】')
 TALENT = re.compile(r'タレント\s*「')
+EXFONT_NON_K = re.compile(r'\$[A-JL-Za-jl-z]')
+PURE_CTRL_LINE = re.compile(r'^(?:\\[<>\|\^\.!])+$')
 
 
 def _lines(text):
@@ -76,6 +78,20 @@ def _is_control_lines(src, dst):
     return src_starts > 0 and dst_starts < src_starts
 
 
+def _is_space_art(mid, tr):
+    has_ex = len(EXFONT_NON_K.findall(mid)) >= 3
+    has_sp = len(re.findall(r'\u3000{4,}', mid)) >= 2 or bool(re.search(r'\u3000{6,}', mid))
+    if not (has_ex or has_sp):
+        return False
+    s_lines = [l for l in mid.split('\n') if l.strip() and not PURE_CTRL_LINE.match(l.strip())]
+    d_lines = [l for l in tr.split('\n') if l.strip() and not PURE_CTRL_LINE.match(l.strip())]
+    if len(s_lines) != len(d_lines):
+        return True
+    s_sp = [l.count('\u3000') for l in s_lines]
+    d_sp = [l.count('\u3000') for l in d_lines]
+    return sum(abs(a - b) for a, b in zip(s_sp, d_sp)) >= 6
+
+
 def _classify(mid, tr):
     src = _lines(mid)
     dst = _lines(tr)
@@ -95,6 +111,8 @@ def _classify(mid, tr):
         return 'control_lines'
     if _is_speaker_lines(src, dst):
         return 'speaker_lines'
+    if _is_space_art(mid, tr):
+        return 'space_art'
     if len(src) <= len(dst):
         return None
     if not BRACKET_TITLE.match(src[0].strip()) or BRACKET_TITLE.match(dst[0].strip()):
@@ -174,6 +192,13 @@ def check_entry(mid, tr):
             'severity': 'warning',
             'code': 'layout_merge_bracket',
             'message': '原文的方括号标题独立成行，译文将其与正文合并',
+            'line': 0,
+        }]
+    if kind == 'space_art':
+        return [{
+            'severity': 'warning',
+            'code': 'layout_space_art',
+            'message': '原文含特殊空格对齐或 ExFont 图形排版，译文行数或缩进与原版差异较大',
             'line': 0,
         }]
     return []
