@@ -1,0 +1,982 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-04T12:26:17",
+  "summary": {
+    "total_targets": 26,
+    "applied_changes": 26
+  },
+  "changes": [
+    {
+      "id": "Map0093.po#35",
+      "file": "Map0093.po",
+      "block": 35,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "　　　　　　　　　\\c[2]$C Get Ability $C\n\n\\c[0]\\n[\\v[6]]は\n\\c[2]ためる Lv\\v[1201] \\c[0]のアビリティを得た！\\|\\.\\^",
+      "before": "　　　　　　　　　\\c[2]$C Get Ability $C\\c[0]\\n[\\v[6]]\n　　　　　　　　　获得了\\c[2]蓄力 Lv\\v[1201]\n　　　　　　　　　 \\c[0]技能！\\|\\.\\^",
+      "after": "　　　　　　　　　\\c[2]$C Get Ability $C\n\n\\c[0]\\n[\\v[6]]\n获得了\\c[2]蓄力 Lv\\v[1201]　　　　　　　　　 \\c[0]技能！\\|\\.\\^",
+      "before_metrics": {
+        "max_cells": 35,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          35,
+          31,
+          25
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 38,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          35,
+          0,
+          0,
+          38
+        ]
+      },
+      "issues_before": [],
+      "issues_after": [
+        "layout_space_art"
+      ]
+    },
+    {
+      "id": "Map0093.po#40",
+      "file": "Map0093.po",
+      "block": 40,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "　　　　　　　　　\\c[2]$C Get Ability $C\n\n\\c[0]\\n[\\v[6]]は\n\\c[2]まほうバリア Lv\\v[1201] \\c[0]のアビリティを得た！\\|\\.\\^",
+      "before": "　　　　　　　　　\\c[2]$C Get Ability $C\\c[0]\\n[\\v[6]]\n　　　　　　　　　获得了\\c[2]魔法屏障 \n　　　　　　　　　Lv\\v[1201] \\c[0]技能！\\|\\.\\^",
+      "after": "　　　　　　　　　\\c[2]$C Get Ability $C\n\n\\c[0]\\n[\\v[6]]\n获得了\\c[2]魔法屏障 　　　　　　　　　Lv\\v[1201] \\c[0]技能！\\|\\.\\^",
+      "before_metrics": {
+        "max_cells": 35,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          35,
+          33,
+          27
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 42,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          35,
+          0,
+          0,
+          42
+        ]
+      },
+      "issues_before": [],
+      "issues_after": [
+        "layout_space_art"
+      ]
+    },
+    {
+      "id": "Map0093.po#48",
+      "file": "Map0093.po",
+      "block": 48,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "　　　　　　　　　\\c[2]$C Get Ability $C\n\n\\c[0]\\n[\\v[6]]は\n\\c[2]けり Lv\\v[1201] \\c[0]のアビリティを得た！\\|\\.\\^",
+      "before": "　　　　　　　　　\\c[2]$C Get Ability $C\\c[0]\\n[\\v[6]]\n　　　　　　　　　获得了\\c[2]踢击 Lv\\v[1201]\n　　　　　　　　　 \\c[0]技能！\\|\\.\\^",
+      "after": "　　　　　　　　　\\c[2]$C Get Ability $C\n\n\\c[0]\\n[\\v[6]]\n获得了\\c[2]踢击 Lv\\v[1201]　　　　　　　　　 \\c[0]技能！\\|\\.\\^",
+      "before_metrics": {
+        "max_cells": 35,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          35,
+          31,
+          25
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 38,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          35,
+          0,
+          0,
+          38
+        ]
+      },
+      "issues_before": [],
+      "issues_after": [
+        "layout_space_art"
+      ]
+    },
+    {
+      "id": "Map0093.po#52",
+      "file": "Map0093.po",
+      "block": 52,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "　　　　　　　　　\\c[2]$C Get Ability $C\n\n\\c[0]\\n[\\v[6]]は\n\\c[2]けいかい Lv\\v[1201] \\c[0]のアビリティを得た！\\|\\.\\^",
+      "before": "　　　　　　　　　\\c[2]$C Get Ability $C\\c[0]\\n[\\v[6]]\n　　　　　　　　　获得了\\c[2]警戒 Lv\\v[1201]\n　　　　　　　　　 \\c[0]技能！\\|\\.\\^",
+      "after": "　　　　　　　　　\\c[2]$C Get Ability $C\n\n\\c[0]\\n[\\v[6]]\n获得了\\c[2]警戒 Lv\\v[1201]　　　　　　　　　 \\c[0]技能！\\|\\.\\^",
+      "before_metrics": {
+        "max_cells": 35,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          35,
+          31,
+          25
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 38,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          35,
+          0,
+          0,
+          38
+        ]
+      },
+      "issues_before": [],
+      "issues_after": [
+        "layout_space_art"
+      ]
+    },
+    {
+      "id": "Map0093.po#56",
+      "file": "Map0093.po",
+      "block": 56,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "　　　　　　　　　\\c[2]$C Get Ability $C\n\n\\c[0]\\n[\\v[6]]は\n\\c[2]たえる Lv\\v[1201] \\c[0]のアビリティを得た！\\|\\.\\^",
+      "before": "　　　　　　　　　\\c[2]$C Get Ability $C\\c[0]\\n[\\v[6]]\n　　　　　　　　　获得了\\c[2]忍耐 Lv\\v[1201]\n　　　　　　　　　 \\c[0]技能！\\|\\.\\^",
+      "after": "　　　　　　　　　\\c[2]$C Get Ability $C\n\n\\c[0]\\n[\\v[6]]\n获得了\\c[2]忍耐 Lv\\v[1201]　　　　　　　　　 \\c[0]技能！\\|\\.\\^",
+      "before_metrics": {
+        "max_cells": 35,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          35,
+          31,
+          25
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 38,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          35,
+          0,
+          0,
+          38
+        ]
+      },
+      "issues_before": [],
+      "issues_after": [
+        "layout_space_art"
+      ]
+    },
+    {
+      "id": "Map0093.po#59",
+      "file": "Map0093.po",
+      "block": 59,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "　　　　　　　　　\\c[2]$C Get Ability $C\n\n\\c[0]\\n[\\v[6]]は\n\\c[2]底力 Lv\\v[1201] \\c[0]のアビリティを得た！\\|\\.\\^",
+      "before": "　　　　　　　　　\\c[2]$C Get Ability $C\\c[0]\\n[\\v[6]]\n　　　　　　　　　获得了\\c[2]底力 Lv\\v[1201]\n　　　　　　　　　 \\c[0]技能！\\|\\.\\^",
+      "after": "　　　　　　　　　\\c[2]$C Get Ability $C\n\n\\c[0]\\n[\\v[6]]\n获得了\\c[2]底力 Lv\\v[1201]　　　　　　　　　 \\c[0]技能！\\|\\.\\^",
+      "before_metrics": {
+        "max_cells": 35,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          35,
+          31,
+          25
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 38,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          35,
+          0,
+          0,
+          38
+        ]
+      },
+      "issues_before": [],
+      "issues_after": [
+        "layout_space_art"
+      ]
+    },
+    {
+      "id": "Map0093.po#62",
+      "file": "Map0093.po",
+      "block": 62,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "　　　　　　　　　\\c[2]$C Get Ability $C\n\n\\c[0]\\n[\\v[6]]は\n\\c[2]れんぞくま Lv\\v[1201] \\c[0]のアビリティを得た！\\|\\.\\^",
+      "before": "　　　　　　　　　\\c[2]$C Get Ability $C\\c[0]\\n[\\v[6]]\n　　　　　　　　　获得了\\c[2]连续魔法 \n　　　　　　　　　Lv\\v[1201] \\c[0]技能！\\|\\.\\^",
+      "after": "　　　　　　　　　\\c[2]$C Get Ability $C\n\n\\c[0]\\n[\\v[6]]\n获得了\\c[2]连续魔法 　　　　　　　　　Lv\\v[1201] \\c[0]技能！\\|\\.\\^",
+      "before_metrics": {
+        "max_cells": 35,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          35,
+          33,
+          27
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 42,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          35,
+          0,
+          0,
+          42
+        ]
+      },
+      "issues_before": [],
+      "issues_after": [
+        "layout_space_art"
+      ]
+    },
+    {
+      "id": "Map0093.po#65",
+      "file": "Map0093.po",
+      "block": 65,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "　　　　　　　　　\\c[2]$C Get Ability $C\n\n\\c[0]\\n[\\v[6]]は\n\\c[2]ぬすむ Lv\\v[1201] \\c[0]のアビリティを得た！\\|\\.\\^",
+      "before": "　　　　　　　　　\\c[2]$C Get Ability $C\\c[0]\\n[\\v[6]]\n　　　　　　　　　获得了\\c[2]偷窃 Lv\\v[1201]\n　　　　　　　　　 \\c[0]技能！\\|\\.\\^",
+      "after": "　　　　　　　　　\\c[2]$C Get Ability $C\n\n\\c[0]\\n[\\v[6]]\n获得了\\c[2]偷窃 Lv\\v[1201]　　　　　　　　　 \\c[0]技能！\\|\\.\\^",
+      "before_metrics": {
+        "max_cells": 35,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          35,
+          31,
+          25
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 38,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          35,
+          0,
+          0,
+          38
+        ]
+      },
+      "issues_before": [],
+      "issues_after": [
+        "layout_space_art"
+      ]
+    },
+    {
+      "id": "Map0231.po#2",
+      "file": "Map0231.po",
+      "block": 2,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "　　回り道　　　　↑\n\n　　近道　　　　　→",
+      "before": "　　绕远路　　　　↑　　近路　　　　　→",
+      "after": "　　绕远路　　　　↑\n\n　　近路　　　　　→",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          38
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 19,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          19,
+          0,
+          19
+        ]
+      },
+      "issues_before": [],
+      "issues_after": []
+    },
+    {
+      "id": "Map0286.po#76",
+      "file": "Map0286.po",
+      "block": 76,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "表示後のウェイト\n　短い 0←　→6 長い",
+      "before": "显示后等待　短 0←　→6 长",
+      "after": "显示后等待\n　短 0←　→6 长",
+      "before_metrics": {
+        "max_cells": 24,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          24
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 14,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          10,
+          14
+        ]
+      },
+      "issues_before": [],
+      "issues_after": []
+    },
+    {
+      "id": "Map0286.po#77",
+      "file": "Map0286.po",
+      "block": 77,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "表示速度\n　早い 0←　→9 遅い",
+      "before": "显示速度　快 0←　→9 慢",
+      "after": "显示速度\n　快 0←　→9 慢",
+      "before_metrics": {
+        "max_cells": 22,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          22
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 14,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          8,
+          14
+        ]
+      },
+      "issues_before": [],
+      "issues_after": []
+    },
+    {
+      "id": "Map0349.po#50",
+      "file": "Map0349.po",
+      "block": 50,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "コングラッチュレーション！\n　　　　\n　　　　コングラッチュレーション！",
+      "before": "恭喜！　　　　　　　　恭喜！",
+      "after": "恭喜！\n　　　　\n　　　　恭喜！",
+      "before_metrics": {
+        "max_cells": 28,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          28
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 14,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          8,
+          14
+        ]
+      },
+      "issues_before": [],
+      "issues_after": []
+    },
+    {
+      "id": "Map0349.po#51",
+      "file": "Map0349.po",
+      "block": 51,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "　おめでとう！　　　　おめでとう！\n　　　　\n　　　　　おめでとう！",
+      "before": "　恭喜！\n　　　　恭喜！\n　　　　　恭喜！",
+      "after": "　恭喜！　　　　恭喜！\n　　　　\n　　　　　恭喜！",
+      "before_metrics": {
+        "max_cells": 16,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          8,
+          14,
+          16
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 22,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          22,
+          8,
+          16
+        ]
+      },
+      "issues_before": [],
+      "issues_after": []
+    },
+    {
+      "id": "Map0349.po#60",
+      "file": "Map0349.po",
+      "block": 60,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "「ハハッ　ま～て～\n\n　　　　　　　　　　　　ｷｬｯｷｬ　ｳﾌﾌ」",
+      "before": "「哈哈　等～等～　　　　　　　　　　　　咯咯　\n呵呵」",
+      "after": "「哈哈　等～等～\n\n　　　　　　　　　　　　咯咯　呵呵」",
+      "before_metrics": {
+        "max_cells": 46,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          46,
+          6
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 36,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          16,
+          0,
+          36
+        ]
+      },
+      "issues_before": [],
+      "issues_after": []
+    },
+    {
+      "id": "Map0352.po#17",
+      "file": "Map0352.po",
+      "block": 17,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "＊二階は只今貸切ですので、\n　一階を使うようお願い致します。\n　　　　　　　　　　　　　　　　店主",
+      "before": "＊二楼现在包场中，　请使用一楼。\n　店主",
+      "after": "＊二楼现在包场中，\n　请使用一楼。\n　　　　　　　　　　　　　　　　店主",
+      "before_metrics": {
+        "max_cells": 32,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          32,
+          6
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 36,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          18,
+          14,
+          36
+        ]
+      },
+      "issues_before": [],
+      "issues_after": []
+    },
+    {
+      "id": "Map0589.po#49",
+      "file": "Map0589.po",
+      "block": 49,
+      "ctx": "",
+      "face": "女主人_face",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "\\S[3]ア゛ア゛ア゛ア゛ア゛ア゛ア゛ア゛$g$g$g\n$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g",
+      "before": "\\S[3]啊゛啊゛啊゛啊゛啊゛啊゛啊゛啊゛$g$g$g\n$g\n$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g",
+      "after": "\\S[3]啊゛啊゛啊゛啊゛啊゛啊゛啊゛啊゛$g$g$g\n$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          38,
+          2,
+          36
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 38,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          38,
+          37
+        ]
+      },
+      "issues_before": [],
+      "issues_after": [
+        "missing_code"
+      ]
+    },
+    {
+      "id": "Map0719.po#1",
+      "file": "Map0719.po",
+      "block": 1,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "＊[エレベーター起動中]\n　[次回点検日「　　」]",
+      "before": "＊[电梯启动中]　[下次检修日「　　」]",
+      "after": "＊[电梯启动中]\n　[下次检修日「　　」]",
+      "before_metrics": {
+        "max_cells": 36,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          36
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 22,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          14,
+          22
+        ]
+      },
+      "issues_before": [],
+      "issues_after": []
+    },
+    {
+      "id": "Map1035.po#46",
+      "file": "Map1035.po",
+      "block": 46,
+      "ctx": "",
+      "face": "viprpg_face082",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "ルミナス\n「拡張アタッチメントを増やしたり、\n　胸にも対応できるようにもしたり出来る\n　と思うわ。",
+      "before": "露米娜丝「我觉得可以增加扩展附件，\n　也能让它支持胸部　。",
+      "after": "露米娜丝\n「我觉得可以增加扩展附件，\n　也能让它支持胸部。」",
+      "before_metrics": {
+        "max_cells": 34,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          34,
+          22
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 26,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          8,
+          26,
+          22
+        ]
+      },
+      "issues_before": [],
+      "issues_after": []
+    },
+    {
+      "id": "Map1035.po#50",
+      "file": "Map1035.po",
+      "block": 50,
+      "ctx": "",
+      "face": "viprpg_face082",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "ルミナス\n「これがないと新しい機能を組み込むこと\n　ができないわ。",
+      "before": "露米娜丝「没有这个的话，就无法加入新的\n功能　。",
+      "after": "露米娜丝\n「没有这个的话，\n　就无法加入新的功能。」",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          38,
+          8
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 24,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          8,
+          16,
+          24
+        ]
+      },
+      "issues_before": [],
+      "issues_after": []
+    },
+    {
+      "id": "Map1035.po#195",
+      "file": "Map1035.po",
+      "block": 195,
+      "ctx": "",
+      "face": "viprpg_face082",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "ルミナス\n「ま、貴女には鍵なんて必要ないでしょ？\n　ふふふ。",
+      "before": "露米娜斯「不过，你不需要什么钥匙吧？　\n呵呵呵。",
+      "after": "露米娜斯\n「不过，你不需要什么钥匙吧？\n　呵呵呵。」",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          38,
+          8
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 28,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          8,
+          28,
+          12
+        ]
+      },
+      "issues_before": [],
+      "issues_after": []
+    },
+    {
+      "id": "Map1103.po#45",
+      "file": "Map1103.po",
+      "block": 45,
+      "ctx": "",
+      "face": "viprpg_faceムーンライト3",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "フェリス\n「ごめんなさい。\\|私がここにいるってこと\n　は、ルミナスには話さないで。",
+      "before": "费丽丝「对不起。\\|我在这里的事　，\n请不要告诉露米娜丝。",
+      "after": "费丽丝\n「对不起。\\|我在这里的事，\n　请不要告诉露米娜丝。」",
+      "before_metrics": {
+        "max_cells": 32,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          32,
+          20
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 24,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          24,
+          24
+        ]
+      },
+      "issues_before": [],
+      "issues_after": []
+    },
+    {
+      "id": "RPG_RT.ldb.common.po#2420",
+      "file": "RPG_RT.ldb.common.po",
+      "block": 2420,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "　　　　　　　　　\\c[11]$k Get Ability $k\\.\\.\\.\n\n\\c[0]\\n[\\v[6]]は\n\\c[11]\\n[105] \\c[0]のアビリティを得た！\\|\\.\\.\\^",
+      "before": "　　　　　　　　　\\c[11]$k Get Ability $k\\.\\.\\.\n　　　　　　　　　\\c[0]\\n[\\v[6]]获得了\\c[11]\\n[105]\n　　　　　　　　　 \\c[0]的能力！\\|\\.\\.\\^",
+      "after": "　　　　　　　　　\\c[11]$k Get Ability $k\\.\\.\\.\n\n\\c[0]\\n[\\v[6]]\n获得了\\c[11]\\n[105]　　　　　　　　　 \\c[0]的能力！\\|\\.\\.\\^",
+      "before_metrics": {
+        "max_cells": 35,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          35,
+          24,
+          27
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 35,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          35,
+          0,
+          0,
+          33
+        ]
+      },
+      "issues_before": [],
+      "issues_after": [
+        "layout_space_art"
+      ]
+    },
+    {
+      "id": "RPG_RT.ldb.common.po#5069",
+      "file": "RPG_RT.ldb.common.po",
+      "block": 5069,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "\n　　　　　　　　　景品として、\n　　\\N[101]\\N[102]\\N[103]\\N[104]を差し上げます！",
+      "before": "　　　　　　　　　作为奖品，\n　　　　　　　　　\\N[101]\\N[102]\\N[103]\\N[104]赠送给您！",
+      "after": "\n　　　　　　　　　作为奖品，\n　　\\N[101]\\N[102]\\N[103]\\N[104]赠送给您！",
+      "before_metrics": {
+        "max_cells": 28,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          28,
+          28
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 28,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          0,
+          28,
+          14
+        ]
+      },
+      "issues_before": [],
+      "issues_after": []
+    },
+    {
+      "id": "RPG_RT.ldb.common.po#5327",
+      "file": "RPG_RT.ldb.common.po",
+      "block": 5327,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "表示後のウェイト\n　短い 0←　→6 長い",
+      "before": "显示后等待　短 0←　→6 长",
+      "after": "显示后等待\n　短 0←　→6 长",
+      "before_metrics": {
+        "max_cells": 24,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          24
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 14,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          10,
+          14
+        ]
+      },
+      "issues_before": [],
+      "issues_after": []
+    },
+    {
+      "id": "RPG_RT.ldb.common.po#5328",
+      "file": "RPG_RT.ldb.common.po",
+      "block": 5328,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "表示速度\n　早い 0←　→9 遅い",
+      "before": "显示速度　快 0←　→9 慢",
+      "after": "显示速度\n　快 0←　→9 慢",
+      "before_metrics": {
+        "max_cells": 22,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          22
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 14,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          8,
+          14
+        ]
+      },
+      "issues_before": [],
+      "issues_after": []
+    },
+    {
+      "id": "Map0093.po#44",
+      "file": "Map0093.po",
+      "block": 44,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "qa_remaining_cleanup"
+      ],
+      "rules": [
+        "fix_space_art_and_indent"
+      ],
+      "msgid": "　　　　　　　　　\\c[2]$C Get Ability $C\n\n\\c[0]\\n[\\v[6]]は\n\\c[2]しらはどり Lv\\v[1201] \\c[0]のアビリティを得た！\\|\\.\\^",
+      "before": "　　　　　　　　　\\c[2]$C Get Ability $C\\c[0]\\n[\\v[6]]\n　　　　　　　　　获得了\\c[2]空手夺白\n　　　　　　　　　刃 Lv\\v[1201] \\c[0]技能！\n　　　　　　　　　\\|\\.\\^",
+      "after": "　　　　　　　　　\\c[2]$C Get Ability $C\n\n\\c[0]\\n[\\v[6]]\n获得了\\c[2]空手夺白刃 Lv\\v[1201] \\c[0]技能！\\|\\.\\^",
+      "issues_before": [
+        "layout_space_art"
+      ],
+      "issues_after": []
+    }
+  ]
+}

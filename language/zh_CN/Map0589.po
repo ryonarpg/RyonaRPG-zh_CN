@@ -293,8 +293,7 @@ msgid ""
 "$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g"
 msgstr ""
 "\\S[3]啊゛啊゛啊゛啊゛啊゛啊゛啊゛啊゛$g$g$g\n"
-"$g\n"
-"$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g"
+"$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$"
 
 #. ID 11, Page 3, Line 215, Pos (18,20)
 msgid "\\S[2]もう駄目、もう限界なのぉぉ$g$g$g$g"
