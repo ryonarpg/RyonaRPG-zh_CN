@@ -16,13 +16,17 @@ msgstr ""
 msgid ""
 "名前：ゆーれい\n"
 "種族：不定形"
-msgstr "名字：幽灵种族：不定形"
+msgstr ""
+"名字：幽灵\n"
+"种族：不定形"
 
 #. ID 27, Page 2, Line 6, Pos (27,15)
 msgid ""
 "いたずら好きな幽霊\n"
 "死んだ子どもたちの魂なのだ"
-msgstr "是喜欢恶作剧的幽灵，是死去的孩子们的灵魂"
+msgstr ""
+"是喜欢恶作剧的幽灵，是死去的孩子们的灵\n"
+"魂"
 
 #. ID 27, Page 2, Line 8, Pos (27,15)
 #. Contains choice at line 3 (2 options)

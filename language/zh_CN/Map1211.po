@@ -16,7 +16,9 @@ msgstr ""
 msgid ""
 "名前：河童\n"
 "種族：水棲"
-msgstr "名字：河童种族：水生"
+msgstr ""
+"名字：河童\n"
+"种族：水生"
 
 #. ID 28, Page 2, Line 6, Pos (14,4)
 msgid ""

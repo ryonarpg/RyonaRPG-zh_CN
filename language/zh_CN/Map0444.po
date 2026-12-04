@@ -88,7 +88,9 @@ msgstr "欢迎光临。购买奴隶时请告诉我。"
 msgid ""
 "キャラクター名：\\n[\\v[221]]\n"
 "価格：\\v[261] G"
-msgstr "角色名：\\n[\\v[221]]价格：\\v[261] G"
+msgstr ""
+"角色名：\\n[\\v[221]]\n"
+"价格：\\v[261] G"
 
 #. ID 35, Page 3, Line 14, Pos (5,22)
 #. Choice (2 options, embedded in a message)

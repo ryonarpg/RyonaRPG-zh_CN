@@ -18,7 +18,9 @@ msgid ""
 "地下病棟へようこそ、\n"
 "ここではおなかの胎児を\n"
 "堕胎することができます。"
-msgstr "欢迎来到地下病栋，在这里可以堕掉腹中的胎儿。"
+msgstr ""
+"欢迎来到地下病栋，在这里可以堕掉腹中的\n"
+"胎儿。"
 
 #. ID 1, Page 2, Line 7, Pos (5,9)
 #. Contains choice at line 2 (2 options)
