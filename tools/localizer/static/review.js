@@ -62,7 +62,7 @@ async function loadList() {
       data.reports.forEach((r) => {
         const opt = document.createElement('option');
         opt.value = r;
-        opt.textContent = r;
+        opt.textContent = r === '__merged__' ? '全部合并视图（去重最新）' : r;
         repSel.appendChild(opt);
       });
       if (data.report) repSel.value = data.report;

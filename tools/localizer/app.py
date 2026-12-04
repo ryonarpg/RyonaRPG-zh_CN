@@ -285,7 +285,8 @@ def update_page():
 
 
 QA_DIR = TOOLS_DIR / 'qa'
-DEFAULT_REVIEW_REPORT = 'recovery_changes.json'
+MERGED_REPORT = '__merged__'
+DEFAULT_REVIEW_REPORT = MERGED_REPORT
 REVIEW_STATE_PATH = Path(po_store.DB_PATH).parent / 'review_state.json'
 
 
@@ -306,6 +307,18 @@ def _save_review_state(state):
         json.dump(state, f, ensure_ascii=False, indent=2)
 
 
+def _is_review_done(state, report_name, item_id, sources=None):
+    if state.get(report_name, {}).get(item_id) == 'done':
+        return True
+    if report_name == MERGED_REPORT:
+        if state.get(MERGED_REPORT, {}).get(item_id) == 'done':
+            return True
+        for src in (sources or ()):
+            if state.get(src, {}).get(item_id) == 'done':
+                return True
+    return False
+
+
 def _set_review_done(report_name, item_id, status='done'):
     state = _load_review_state()
     bucket = state.setdefault(report_name or DEFAULT_REVIEW_REPORT, {})
@@ -313,17 +326,75 @@ def _set_review_done(report_name, item_id, status='done'):
         bucket[item_id] = 'done'
     else:
         bucket.pop(item_id, None)
+        if report_name == MERGED_REPORT:
+            for b in state.values():
+                if isinstance(b, dict):
+                    b.pop(item_id, None)
     _save_review_state(state)
 
 
 def _available_review_reports():
     if not QA_DIR.is_dir():
         return []
-    return sorted(p.name for p in QA_DIR.glob('*changes*.json') if p.is_file())
+    files = sorted(p.name for p in QA_DIR.glob('*changes*.json') if p.is_file())
+    return ([MERGED_REPORT] + files) if files else []
+
+
+def _load_merged_review_report():
+    files = [p for p in sorted(QA_DIR.glob('*changes*.json')) if p.is_file()]
+    if not files:
+        raise FileNotFoundError(f'未找到任何变更报告：{QA_DIR}')
+    loaded = []
+    for p in files:
+        with open(p, encoding='utf-8') as f:
+            data = json.load(f)
+        loaded.append((data.get('generated_at', ''), p.name, data))
+    loaded.sort(key=lambda x: (x[0], x[1]))
+
+    merged = {}
+    for _, name, data in loaded:
+        for ch in data.get('changes', []):
+            cid = ch.get('id')
+            if not cid:
+                continue
+            if cid not in merged:
+                merged[cid] = {
+                    **ch,
+                    'categories': list(ch.get('categories', [])),
+                    'rules': list(ch.get('rules', [])),
+                    'sources': [name],
+                }
+            else:
+                cur = merged[cid]
+                for c in ch.get('categories', []):
+                    if c not in cur['categories']:
+                        cur['categories'].append(c)
+                for r in ch.get('rules', []):
+                    if r not in cur['rules']:
+                        cur['rules'].append(r)
+                if name not in cur['sources']:
+                    cur['sources'].append(name)
+                cur['after'] = ch.get('after', cur.get('after', ''))
+                if 'after_metrics' in ch:
+                    cur['after_metrics'] = ch['after_metrics']
+                if 'issues_after' in ch:
+                    cur['issues_after'] = ch['issues_after']
+                if ch.get('face') and not cur.get('face'):
+                    cur['face'] = ch['face']
+
+    changes = list(merged.values())
+    return MERGED_REPORT, {
+        'schema_version': '1.0',
+        'generated_at': loaded[-1][0],
+        'summary': {'total_targets': len(changes), 'applied_changes': len(changes)},
+        'changes': changes,
+    }
 
 
 def _load_review_report(name=None):
     report_name = (name or DEFAULT_REVIEW_REPORT).strip()
+    if report_name == MERGED_REPORT:
+        return _load_merged_review_report()
     if os.path.basename(report_name) != report_name or not report_name.endswith('.json'):
         raise ValueError('invalid report name')
     target = QA_DIR / report_name
@@ -348,12 +419,12 @@ def api_review_list():
         return jsonify({'error': str(exc)}), 400
 
     changes = report.get('changes', [])
-    done_map = _load_review_state().get(report_name, {})
+    all_state = _load_review_state()
     cat_counts = {}
     face_count = 0
     done_count = 0
     for ch in changes:
-        if done_map.get(ch['id']) == 'done':
+        if _is_review_done(all_state, report_name, ch['id'], ch.get('sources')):
             done_count += 1
         if ch.get('face'):
             face_count += 1
@@ -372,7 +443,7 @@ def api_review_list():
 
     filtered = []
     for ch in changes:
-        st = 'done' if done_map.get(ch['id']) == 'done' else 'pending'
+        st = 'done' if _is_review_done(all_state, report_name, ch['id'], ch.get('sources')) else 'pending'
         if status_filter in ('pending', 'done') and st != status_filter:
             continue
         if category and category not in ch.get('categories', []):
@@ -432,8 +503,8 @@ def api_review_item():
     if not item:
         return jsonify({'error': f'未找到条目：{item_id}'}), 404
 
-    done_map = _load_review_state().get(report_name, {})
-    st = 'done' if done_map.get(item_id) == 'done' else 'pending'
+    all_state = _load_review_state()
+    st = 'done' if _is_review_done(all_state, report_name, item_id, item.get('sources')) else 'pending'
     face = item.get('face', '')
     try:
         live = po_store.get_entry(item['file'], item['block'])
