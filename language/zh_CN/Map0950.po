@@ -116,7 +116,9 @@ msgstr ""
 msgid ""
 "ブヒッ$g\n"
 "ブヒッ$gブヒィ$g$g$g"
-msgstr "噗嘻$g噗嘻$g噗嘻——$g$g$g"
+msgstr ""
+"噗嘻$g\n"
+"噗嘻$g噗嘻——$g$g$g"
 
 #. ID 10, Page 2, Line 108, Pos (8,3)
 msgid ""
