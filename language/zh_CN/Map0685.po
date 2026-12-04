@@ -21,7 +21,9 @@ msgid ""
 "マップ引用元\n"
 "サイト名：TEDDY-PLAZA\n"
 "作者名：ST様"
-msgstr "地图引用来源网站名：泰迪广场作者名：ST大人"
+msgstr ""
+"地图引用来源网站名：泰迪广场\n"
+"作者名：ST大人"
 
 #. ID 39, Page 2, Line 3, Pos (41,23)
 msgid ""

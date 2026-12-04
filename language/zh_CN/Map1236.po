@@ -16,7 +16,9 @@ msgstr ""
 msgid ""
 "名前：天狼百足\n"
 "種族：不明"
-msgstr "名字：天狼百足种族：不明"
+msgstr ""
+"名字：天狼百足\n"
+"种族：不明"
 
 #. ID 30, Page 2, Line 3, Pos (4,10)
 #. Contains choice at line 2 (2 options)

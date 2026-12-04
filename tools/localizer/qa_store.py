@@ -10,6 +10,7 @@ SEVERITY_ORDER = {'error': 0, 'warning': 1, 'info': 2}
 ISSUE_LABELS = {
     'empty': '空译',
     'width_error': '行宽超过 50',
+    'face_width_warn': '带头像行宽超过 38',
     'width_warn': '行宽 47–50',
     'line_start_punct': '行首标点',
     'line_start_ellipsis': '行首省略号',
@@ -22,6 +23,7 @@ ISSUE_LABELS = {
     'kana': '残留假名',
     'hpmp_chinese': 'HP/MP 被译成中文',
     'extra_code': '多余控制符',
+    'missing_code': '缺失关键控制符',
     'missing_actor_code': '角色名控制符丢失',
     'actor_code_literal': '角色编号未转义',
     'actor_code_misplaced': '角色名控制符错位',
@@ -32,6 +34,9 @@ ISSUE_LABELS = {
     'layout_merge_field': '字段标签与说明未分行',
     'layout_merge_control': '控制符行结构不一致',
     'layout_merge_speaker': '说话人标签与台词合并',
+    'layout_merge_bracket': '方括号标题与正文合并',
+    'layout_merge_talent': '选人天赋标题与说明合并',
+    'layout_merge_colon': '多行冒号字段被合并',
     'layout_talent_width': '选人天赋说明行过宽',
 }
 
@@ -95,7 +100,8 @@ def _summary(issues, scanned):
 
 
 def _entry_issues(row, whitelist=None):
-    result = validators.validate(row['msgid'], row['msgstr'], row['ctx'] or '')
+    has_face = bool(validators.entry_face(row['file'], row['block']))
+    result = validators.validate(row['msgid'], row['msgstr'], row['ctx'] or '', has_face=has_face)
     result['issues'].extend(layout.check_entry(row['msgid'], row['msgstr']))
     source = _snippet(row['msgid'])
     translation = _snippet(row['msgstr'])

@@ -31,13 +31,15 @@ def cells(line):
 
 
 def main():
-    total = empty = over50 = over46 = line_start = split = curly = dup = bare_name = actor_literal = 0
+    total = empty = over50 = over46 = face_over38 = line_start = split = curly = dup = bare_name = actor_literal = missing_actor = 0
     for path in po_store.po_files():
+        file_name = path.rsplit(os.sep, 1)[-1]
         text = open(path, encoding='utf-8-sig', errors='replace').read()
         entries, _ = po_store.parse_entries(text)
         for e in entries:
             total += 1
             tr = e['msgstr']
+            has_face = bool(validators.entry_face(file_name, e['seq']))
             if not tr.strip():
                 empty += 1
             if '“' in tr or '”' in tr:
@@ -46,6 +48,11 @@ def main():
                 dup += 1
             if re.search(r'\\[nN](?!\[)', tr):
                 bare_name += 1
+            src_codes = validators.code_tokens(e['msgid'])
+            dst_codes = validators.code_tokens(tr)
+            if any(c.lower().startswith('\\n[') for c in src_codes) and not any(
+                    c.lower().startswith('\\n[') for c in dst_codes):
+                missing_actor += 1
             if set(validators.literal_actor_ids(tr)) - set(validators.literal_actor_ids(e['msgid'])):
                 actor_literal += 1
             if re.search(r'(?<!\\)\$(?:\n|[ 　]+)[A-Za-z]', tr):
@@ -60,8 +67,10 @@ def main():
                     over50 += 1
                 elif c > 46:
                     over46 += 1
+                if has_face and c > 38:
+                    face_over38 += 1
                 st = line.strip()
-                if len(st) > 1 and st[0] in BAD_START:
+                if st and st[0] in BAD_START:
                     if not (e['ctx'] == 'actors.name' and e['msgid'].strip().startswith('、')):
                         line_start += 1
                 if i < len(lines) - 1:
@@ -97,6 +106,9 @@ def main():
     layout_field = layout_counts.get('field_lines', 0)
     layout_control = layout_counts.get('control_lines', 0)
     layout_speaker = layout_counts.get('speaker_lines', 0)
+    layout_bracket = layout_counts.get('bracket_title', 0)
+    layout_talent_merge = layout_counts.get('talent_merge', 0)
+    layout_colon = layout_counts.get('colon_fields', 0)
     layout_talent = layout_counts.get('talent_width', 0)
 
     misalign = misalignment.scan()
@@ -117,18 +129,19 @@ def main():
                 run['direction'], run['count']))
 
     print('entries %d' % total)
-    print('empty %d | lines>46 %d | lines>50 %d' % (empty, over46, over50))
-    print('line_start %d | split_codes %d | bare_name_codes %d' % (line_start, split, bare_name))
+    print('empty %d | lines>46 %d | lines>50 %d | face_lines>38 %d' % (empty, over46, over50, face_over38))
+    print('line_start %d | split_codes %d | bare_name_codes %d | missing_actor %d' % (
+        line_start, split, bare_name, missing_actor))
     print('actor_code_literal %d' % actor_literal)
     print('curly_quotes %d | dup_punct %d' % (curly, dup))
-    print('layout_merge_danger %d | class %d | bullet %d | field %d | control %d | speaker %d | talent_width %d' %
-          (layout_danger, layout_class, layout_bullet, layout_field,
-           layout_control, layout_speaker, layout_talent))
+    print('layout_merge_danger %d | class %d | bullet %d | field %d | colon %d | control %d | speaker %d | bracket %d | talent_merge %d | talent_width %d' %
+          (layout_danger, layout_class, layout_bullet, layout_field, layout_colon,
+           layout_control, layout_speaker, layout_bracket, layout_talent_merge, layout_talent))
     print('manifest %d | missing_images %d' % (manifest_count, len(missing_images)))
     for rel in missing_images[:20]:
         print('MISSING_IMAGE', rel)
 
-    errors = (empty + over50 + line_start + split + bare_name + actor_literal +
+    errors = (empty + over50 + line_start + split + bare_name + missing_actor + actor_literal +
               curly + dup + layout_danger + layout_class + layout_bullet +
               layout_field + layout_talent + len(missing_images) + misalign_error)
     if errors:

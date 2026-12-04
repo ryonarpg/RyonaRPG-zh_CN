@@ -50,7 +50,9 @@ msgstr ""
 msgid ""
 "ゲートクリスタル必要数：\\V[781]\n"
 "ゲートクリスタル所持数：\\V[1665]"
-msgstr "所需门水晶数：\\V[781]持有门水晶数：\\V[1665]"
+msgstr ""
+"所需门水晶数：\\V[781]\n"
+"持有门水晶数：\\V[1665]"
 
 #. ID 8, Page 2, Line 93, Pos (34,6)
 #. Contains choice at line 2 (2 options)
