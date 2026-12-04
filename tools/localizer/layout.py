@@ -92,6 +92,18 @@ def _is_space_art(mid, tr):
     return sum(abs(a - b) for a, b in zip(s_sp, d_sp)) >= 6
 
 
+def _mid_fullwidth_spaces(lines):
+    return sum(len(re.findall(r'\u3000+', l.lstrip(' \u3000'))) for l in lines)
+
+
+def _is_orphan_indent(src, dst):
+    if len(dst) >= len(src):
+        return False
+    if not any(l.startswith('\u3000') for l in src[1:]):
+        return False
+    return _mid_fullwidth_spaces(dst) > _mid_fullwidth_spaces(src)
+
+
 def _classify(mid, tr):
     src = _lines(mid)
     dst = _lines(tr)
@@ -113,6 +125,8 @@ def _classify(mid, tr):
         return 'speaker_lines'
     if _is_space_art(mid, tr):
         return 'space_art'
+    if _is_orphan_indent(src, dst):
+        return 'orphan_indent'
     if len(src) <= len(dst):
         return None
     if not BRACKET_TITLE.match(src[0].strip()) or BRACKET_TITLE.match(dst[0].strip()):
@@ -199,6 +213,13 @@ def check_entry(mid, tr):
             'severity': 'warning',
             'code': 'layout_space_art',
             'message': '原文含特殊空格对齐或 ExFont 图形排版，译文行数或缩进与原版差异较大',
+            'line': 0,
+        }]
+    if kind == 'orphan_indent':
+        return [{
+            'severity': 'warning',
+            'code': 'layout_orphan_indent',
+            'message': '原文续行含行首全角缩进，译文合并换行后将缩进空格留在句中',
             'line': 0,
         }]
     return []

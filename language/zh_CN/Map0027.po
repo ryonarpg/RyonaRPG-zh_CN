@@ -42,7 +42,9 @@ msgstr "翩翩飞舞"
 msgid ""
 "＊どうやら、\n"
 "　この蝶が地上へ案内してくれるようだ。"
-msgstr "＊看来，　这只蝴蝶似乎会引导我到地上。"
+msgstr ""
+"＊看来，\n"
+"　这只蝴蝶似乎会引导我到地上。"
 
 #. ID 15, Page 2, Line 6, Pos (9,5)
 #. Contains choice at line 2 (2 options)

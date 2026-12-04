@@ -295,7 +295,9 @@ msgstr ""
 msgid ""
 "変数\n"
 "　1230 : \\v[1230] 密猟者"
-msgstr "变量　1230 : \\v[1230] 盗猎者"
+msgstr ""
+"变量\n"
+"　1230 : \\v[1230] 盗猎者"
 
 #. ID 8, Page 1, Line 10, Pos (23,3)
 #. Contains choice at line 2 (2 options)

@@ -32,14 +32,18 @@ msgstr "不是的…这是……不是的…！！"
 msgid ""
 "＊書かれてある文字すら読めない\n"
 "　随分と古い墓碑だ……"
-msgstr "＊连上面写的文字都读不懂　是块相当古老的墓碑……"
+msgstr ""
+"＊连上面写的文字都读不懂\n"
+"　是块相当古老的墓碑……"
 
 #. ID 7, Page 2, Line 3, Pos (7,19)
 #. Contains choice at line 3 (2 options)
 msgid ""
 "＊墓碑の地下へと通じる穴のようだ。\n"
 "　ロープがはられている。"
-msgstr "＊似乎是通往墓碑地下的洞。　拉着绳索。"
+msgstr ""
+"＊似乎是通往墓碑地下的洞。\n"
+"　拉着绳索。"
 
 #. ID 7, Page 2, Line 5, Pos (7,19)
 #. Choice (2 options, embedded in a message)
