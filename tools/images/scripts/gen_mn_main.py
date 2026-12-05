@@ -9,22 +9,23 @@ STAGE = OUT
 OKEY = (255, 156, 0)
 OUTLINE = (29, 29, 30)
 FILL = (155, 220, 255)
+GREY_FILL = (152, 152, 155)
 
 PAGES = {
     'MN_Main_000001.png': [
-        (104, 8, 162, 15, '武器类型：'),
-        (104, 42, 150, 49, '武器属性：'),
+        (104, 8, 162, 15, '武器类型'),
+        (104, 42, 150, 49, '武器属性'),
         (105, 59, 150, 66, '属性防御'),
         (110, 76, 120, 84, '炎'), (176, 76, 185, 84, '冰'), (242, 76, 252, 84, '雷'),
         (110, 93, 119, 101, '圣'), (176, 93, 185, 101, '咒'), (242, 93, 264, 101, '吸收'),
         (110, 110, 132, 121, '毒'), (176, 110, 186, 121, '酸'), (242, 110, 276, 121, '力'),
         (110, 127, 132, 138, '米索'), (176, 127, 186, 138, '水'), (242, 127, 276, 138, '等离子'),
-        (104, 144, 150, 153, '状态附加：'),
+        (104, 144, 150, 153, '状态附加'),
         (104, 161, 150, 169, '状态抗性'),
-        (111, 178, 140, 190, '毒'), (146, 178, 168, 190, '黑暗'), (183, 178, 204, 190, '沉默'),
-        (219, 178, 240, 190, '麻痹'), (254, 178, 276, 190, '倒地'), (291, 178, 307, 190, '出血'),
-        (112, 195, 132, 207, '捕获'), (146, 195, 168, 207, '黏液'), (182, 195, 201, 207, '恐惧'),
-        (218, 195, 240, 207, '冻结'), (255, 195, 274, 207, '昏厥'),
+        (111, 178, 140, 190, '毒', 4, GREY_FILL), (146, 178, 168, 190, '黑暗', 4, GREY_FILL), (183, 178, 204, 190, '沉默', 4, GREY_FILL),
+        (219, 178, 240, 190, '麻痹', 4, GREY_FILL), (254, 178, 276, 190, '倒地', 4, GREY_FILL), (291, 178, 307, 190, '出血', 4, GREY_FILL),
+        (112, 195, 132, 207, '捕获', 4, GREY_FILL), (146, 195, 168, 207, '黏液', 4, GREY_FILL), (182, 195, 201, 207, '恐惧', 4, GREY_FILL),
+        (218, 195, 240, 207, '冻结', 4, GREY_FILL), (255, 195, 274, 207, '昏厥', 4, GREY_FILL),
     ],
     'MN_Main_000002.png': [
         (104, 8, 126, 15, '状态'),
@@ -114,15 +115,15 @@ def load_rgb(path):
 def row_bg(px, w, y, ex0, ex1):
     for x in range(min(w - 9, ex1 + 4), max(8, ex1 - 40), -1):
         c = px[x, y]
-        if c != OKEY and not (c[0] >= 100 and c[1] >= 100) and 50 <= max(c) <= 140:
+        if c != OKEY and c[2] > c[0] + 30 and c[2] > c[1] + 20 and 50 <= max(c) <= 140:
             return c
     for x in range(max(8, ex0 - 4), min(w - 9, ex0 + 40)):
         c = px[x, y]
-        if c != OKEY and not (c[0] >= 100 and c[1] >= 100) and 50 <= max(c) <= 140:
+        if c != OKEY and c[2] > c[0] + 30 and c[2] > c[1] + 20 and 50 <= max(c) <= 140:
             return c
     return (5, 35, 103)
 
-def draw_text(px, w, h, x0, y0, text):
+def draw_text(px, w, h, x0, y0, text, fill=FILL):
     f = ImageFont.truetype(FONT, 12)
     b = f.getbbox(text)
     mask = Image.new('L', (w, h), 0)
@@ -140,14 +141,14 @@ def draw_text(px, w, h, x0, y0, text):
     for yy in range(h):
         for xx in range(w):
             if mp[xx, yy]:
-                px[xx, yy] = FILL
+                px[xx, yy] = fill
 
 def save_paletted(im, palette, path):
     pal_list = [tuple(palette[i * 3:i * 3 + 3]) for i in range(len(palette) // 3)]
     while len(pal_list) < 256:
         pal_list.append((0, 0, 0))
     pal_list[0] = OKEY
-    for need in (FILL, OUTLINE):
+    for need in (FILL, GREY_FILL, OUTLINE):
         if need not in pal_list:
             for i in range(255, 0, -1):
                 if pal_list[i] == (0, 0, 0):
@@ -183,6 +184,7 @@ for fn, entries in PAGES.items():
     for e in entries:
         x0, y0, x1, y1, text = e[0], e[1], e[2], e[3], e[4]
         pad = e[5] if len(e) > 5 else 10
+        fill = e[6] if len(e) > 6 else FILL
         ex0 = max(0, x0 - 6); ex1 = min(w - 1, x1 + pad)
         ey0 = max(0, y0 - 3); ey1 = min(h - 1, y0 + 14)
         for y in range(ey0, ey1 + 1):
@@ -190,7 +192,7 @@ for fn, entries in PAGES.items():
             for x in range(ex0, ex1 + 1):
                 if px[x, y] != OKEY:
                     px[x, y] = bg
-        draw_text(px, w, h, x0, y0, text)
+        draw_text(px, w, h, x0, y0, text, fill=fill)
     dst = os.path.join(STAGE, fn)
     save_paletted(base, palette, dst)
     print('done', fn, len(entries))
