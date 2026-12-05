@@ -241,7 +241,7 @@ def build_parser():
     p.add_argument('--kind', choices=('all', 'danger_label', 'class_fields',
                                       'bullet_lines', 'field_lines',
                                       'colon_fields', 'control_lines',
-                                      'speaker_lines', 'bracket_title',
+                                      'speaker_lines', 'speaker_colon', 'bracket_title',
                                       'space_art', 'orphan_indent',
                                       'talent_merge', 'talent_width'),
                    default='all')

@@ -34,6 +34,7 @@ ISSUE_LABELS = {
     'layout_merge_field': '字段标签与说明未分行',
     'layout_merge_control': '控制符行结构不一致',
     'layout_merge_speaker': '说话人标签与台词合并',
+    'layout_speaker_colon': '独立说话人行被加冒号合并',
     'layout_merge_bracket': '方括号标题与正文合并',
     'layout_merge_talent': '选人天赋标题与说明合并',
     'layout_merge_colon': '多行冒号字段被合并',

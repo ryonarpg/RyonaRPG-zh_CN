@@ -106,6 +106,7 @@ def main():
     layout_field = layout_counts.get('field_lines', 0)
     layout_control = layout_counts.get('control_lines', 0)
     layout_speaker = layout_counts.get('speaker_lines', 0)
+    layout_speaker_colon = layout_counts.get('speaker_colon', 0)
     layout_bracket = layout_counts.get('bracket_title', 0)
     layout_talent_merge = layout_counts.get('talent_merge', 0)
     layout_colon = layout_counts.get('colon_fields', 0)
@@ -136,9 +137,9 @@ def main():
         line_start, split, bare_name, missing_actor))
     print('actor_code_literal %d' % actor_literal)
     print('curly_quotes %d | dup_punct %d' % (curly, dup))
-    print('layout_merge_danger %d | class %d | bullet %d | field %d | colon %d | control %d | speaker %d | bracket %d | space_art %d | orphan_indent %d | talent_merge %d | talent_width %d' %
+    print('layout_merge_danger %d | class %d | bullet %d | field %d | colon %d | control %d | speaker %d | speaker_colon %d | bracket %d | space_art %d | orphan_indent %d | talent_merge %d | talent_width %d' %
           (layout_danger, layout_class, layout_bullet, layout_field, layout_colon,
-           layout_control, layout_speaker, layout_bracket, layout_space_art, layout_orphan_indent, layout_talent_merge, layout_talent))
+           layout_control, layout_speaker, layout_speaker_colon, layout_bracket, layout_space_art, layout_orphan_indent, layout_talent_merge, layout_talent))
     print('manifest %d | missing_images %d' % (manifest_count, len(missing_images)))
     for rel in missing_images[:20]:
         print('MISSING_IMAGE', rel)

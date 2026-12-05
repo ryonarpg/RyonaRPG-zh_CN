@@ -72,6 +72,22 @@ def _talent_overwide(mid, tr):
     return any(validators.cells(line) > 40 for line in _lines(tr))
 
 
+def _is_speaker_colon(src, dst):
+    if len(src) < 2 or not dst:
+        return False
+    s0 = src[0].strip()
+    s1 = src[1].strip()
+    if '：' in s0 or ':' in s0:
+        return False
+    s0_clean = po_store.CODE_TOKEN.sub('', s0).strip()
+    if not s0_clean or len(s0_clean) > 14:
+        return False
+    if not (s0.startswith(r'\>') or s1.startswith('「')):
+        return False
+    d0 = dst[0].strip()
+    return bool(re.match(r'^(?:\\>)?(?:\\c\[\d+\])?[^：:\n「『（【，。！？]{1,16}[：:].+', d0))
+
+
 def _is_control_lines(src, dst):
     src_starts = sum(line.strip().startswith(r'\>') for line in src)
     dst_starts = sum(line.strip().startswith(r'\>') for line in dst)
@@ -123,6 +139,8 @@ def _classify(mid, tr):
         return 'control_lines'
     if _is_speaker_lines(src, dst):
         return 'speaker_lines'
+    if _is_speaker_colon(src, dst):
+        return 'speaker_colon'
     if _is_space_art(mid, tr):
         return 'space_art'
     if _is_orphan_indent(src, dst):
@@ -199,6 +217,13 @@ def check_entry(mid, tr):
             'severity': 'warning',
             'code': 'layout_merge_speaker',
             'message': '原文的【说话人】标签独立成行，译文将其与台词合并',
+            'line': 0,
+        }]
+    if kind == 'speaker_colon':
+        return [{
+            'severity': 'warning',
+            'code': 'layout_speaker_colon',
+            'message': '原文的独立说话人行被合并到台词并添加了冒号',
             'line': 0,
         }]
     if kind == 'bracket_title':
