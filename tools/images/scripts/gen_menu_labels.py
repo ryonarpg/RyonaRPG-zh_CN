@@ -86,7 +86,10 @@ def render(text, w, h, ax, ay, fill=FILL):
         x = max(0, min(ax - b[0], w - tw))
     else:
         x = max(2, ax - b[0])
-    y = max(0, ay - b[1])
+    if h <= 12:
+        y = -b[1]
+    else:
+        y = max(0, ay - b[1])
     mask = Image.new('L', (w, h), 0)
     ImageDraw.Draw(mask).text((x - b[0], y), text, font=f, fill=255)
     mask = mask.point(lambda v: 255 if v >= 110 else 0)
