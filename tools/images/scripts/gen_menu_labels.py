@@ -48,7 +48,24 @@ add('MN_CHM_', {
 })
 LABELS['MN_BLK_00.png'] = '待机'
 LABELS['MN_PAT_N.png'] = '未对应'
-LABELS['MN_Sub_000201.png'] = '页'
+LABELS['MN_Sub_000201.png'] = '存档'
+
+
+def sample_fill_color(path):
+    im = Image.open(path)
+    rgb = im.convert('RGB')
+    cols = {}
+    for y in range(im.height):
+        for x in range(im.width):
+            if im.getpixel((x, y)) == 0:
+                continue
+            c = rgb.getpixel((x, y))
+            if max(c) < 80:
+                continue
+            cols[c] = cols.get(c, 0) + 1
+    if not cols:
+        return FILL
+    return max(cols.items(), key=lambda kv: kv[1])[0]
 
 def src_bbox(path, w, h):
     im = Image.open(path)
@@ -58,7 +75,7 @@ def src_bbox(path, w, h):
         return 2, max(0, (h - 10) // 2)
     return min(p[0] for p in pts), min(p[1] for p in pts)
 
-def render(text, w, h, ax, ay):
+def render(text, w, h, ax, ay, fill=FILL):
     im = Image.new('RGB', (w, h), OKEY)
     px = im.load()
     f = ImageFont.truetype(FONT, 12)
@@ -85,7 +102,7 @@ def render(text, w, h, ax, ay):
     for yy in range(h):
         for xx in range(w):
             if mp[xx, yy]:
-                px[xx, yy] = FILL
+                px[xx, yy] = fill
     pal = [0] * 768
     pal[0:3] = list(OKEY)
     colors = {}; idx = 1; data = bytearray()
@@ -107,7 +124,8 @@ for rel, text in sorted(LABELS.items()):
     im = Image.open(src)
     w, h = im.size
     ax, ay = src_bbox(src, w, h)
-    out = render(text, w, h, ax, ay)
+    fill = sample_fill_color(src)
+    out = render(text, w, h, ax, ay, fill=fill)
     dst = os.path.join(STAGE, rel)
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     out.save(dst)
