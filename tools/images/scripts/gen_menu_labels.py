@@ -78,7 +78,7 @@ def src_bbox(path, w, h):
 def render(text, w, h, ax, ay, fill=FILL):
     im = Image.new('RGB', (w, h), OKEY)
     px = im.load()
-    f = ImageFont.truetype(FONT, 12)
+    f = ImageFont.truetype(FONT, 10 if h <= 12 else 12)
     b = f.getbbox(text)
     tw = b[2] - b[0]
     gh = b[3] - b[1]
@@ -86,7 +86,10 @@ def render(text, w, h, ax, ay, fill=FILL):
         x = max(0, min(ax - b[0], w - tw))
     else:
         x = max(2, ax - b[0])
-    y = max(0, ay - b[1])
+    if h <= 12:
+        y = 1 - b[1]
+    else:
+        y = max(0, ay - b[1])
     mask = Image.new('L', (w, h), 0)
     ImageDraw.Draw(mask).text((x - b[0], y), text, font=f, fill=255)
     mask = mask.point(lambda v: 255 if v >= 110 else 0)
