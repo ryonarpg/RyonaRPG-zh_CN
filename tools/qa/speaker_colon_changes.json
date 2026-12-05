@@ -1,0 +1,3723 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-05T01:37:15",
+  "summary": {
+    "total_targets": 94,
+    "applied_changes": 94
+  },
+  "changes": [
+    {
+      "id": "Map0019.po#4",
+      "file": "Map0019.po",
+      "block": 4,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\N[101]調達\nノルマ：\\V[528]個",
+      "before": "\\N[101]筹集指标：\\V[528]个",
+      "after": "\\N[101]筹集\n指标：\\V[528]个\n目的地：\\N[103]",
+      "before_metrics": {
+        "max_cells": 12,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          12
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 8,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          4,
+          8,
+          8
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": [
+        "extra_code"
+      ]
+    },
+    {
+      "id": "Map0212.po#13",
+      "file": "Map0212.po",
+      "block": 13,
+      "ctx": "",
+      "face": "viprpg_faceCダークネス4",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "ディルネス\n「今はスティライがいるから、闇取引は\n　止めてるけどね。危険大きいし。",
+      "before": "迪尔内斯：「不过现在有斯蒂莱在，\n暗之交易\n　已经停了。毕竟危险很大。」",
+      "after": "迪尔内斯\n「不过现在有斯蒂莱在，\n暗之交易\n　已经停了。毕竟危险很大。」",
+      "before_metrics": {
+        "max_cells": 32,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          32,
+          8,
+          28
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 28,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          8,
+          22,
+          8,
+          28
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0212.po#14",
+      "file": "Map0212.po",
+      "block": 14,
+      "ctx": "",
+      "face": "viprpg_faceCダークネス4",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "ディルネス\n「…ところでどうして私を助けたの？\\|\n　行き倒れなんてよくあることでしょ。",
+      "before": "迪尔内斯：「……话说，你为什么救我？\n\\|\n　倒在路边这种事很常见吧。」",
+      "after": "迪尔内斯\n「……话说，你为什么救我？\n\\|\n　倒在路边这种事很常见吧。」",
+      "before_metrics": {
+        "max_cells": 34,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          34,
+          0,
+          28
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 28,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          8,
+          24,
+          0,
+          28
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0212.po#15",
+      "file": "Map0212.po",
+      "block": 15,
+      "ctx": "",
+      "face": "viprpg_faceCダークネス4",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "ディルネス\n「うん？\\|フェリス…？",
+      "before": "迪尔内斯：「嗯？\\|费利斯……？」",
+      "after": "迪尔内斯\n「嗯？\\|费利斯……？」",
+      "before_metrics": {
+        "max_cells": 28,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          28
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 18,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          8,
+          18
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0212.po#16",
+      "file": "Map0212.po",
+      "block": 16,
+      "ctx": "",
+      "face": "viprpg_faceCダークネス4",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "ディルネス\n「そうだ…！\\|たしか私はスティライと一緒\n　に、フェリスと合流しようとして…。",
+      "before": "迪尔内斯：「对了……！\n\\|我记得我是和斯蒂莱一起，\n打算与费利斯会合……」",
+      "after": "迪尔内斯\n「对了……！\n\\|我记得我是和斯蒂莱一起，\n打算与费利斯会合……」",
+      "before_metrics": {
+        "max_cells": 24,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          20,
+          24,
+          20
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 24,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          8,
+          10,
+          24,
+          20
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0212.po#17",
+      "file": "Map0212.po",
+      "block": 17,
+      "ctx": "",
+      "face": "viprpg_faceCダークネス4",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "ディルネス\n「それから…あ…れ…？",
+      "before": "迪尔内斯：「然后……啊……咧……？」",
+      "after": "迪尔内斯\n「然后……啊……咧……？」",
+      "before_metrics": {
+        "max_cells": 30,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          30
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 20,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          8,
+          20
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0212.po#18",
+      "file": "Map0212.po",
+      "block": 18,
+      "ctx": "",
+      "face": "viprpg_faceCダークネス4",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "ディルネス\n「なんでだろ…思い出そうとすると、\n　なんか記憶が曖昧になるなぁ。",
+      "before": "迪尔内斯：「为什么呢……一想起来，\n　记忆就莫名变得模糊啊。」",
+      "after": "迪尔内斯\n「为什么呢……一想起来，\n　记忆就莫名变得模糊啊。」",
+      "before_metrics": {
+        "max_cells": 32,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          32,
+          26
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 26,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          8,
+          22,
+          26
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0212.po#19",
+      "file": "Map0212.po",
+      "block": 19,
+      "ctx": "",
+      "face": "viprpg_faceCダークネス4",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "ディルネス\n「ま、\\.大したことじゃないでしょ。\\!\n　とりあえずフェリスと合流しないとね。",
+      "before": "迪尔内斯：「嘛，\\.不是什么大事吧。\n\\!\n　总之得先和费利斯会合呢。」",
+      "after": "迪尔内斯\n「嘛，\\.不是什么大事吧。\n\\!\n　总之得先和费利斯会合呢。」",
+      "before_metrics": {
+        "max_cells": 32,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          32,
+          0,
+          28
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 28,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          8,
+          22,
+          0,
+          28
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0212.po#20",
+      "file": "Map0212.po",
+      "block": 20,
+      "ctx": "",
+      "face": "viprpg_faceCダークネス4",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "ディルネス\n「先に行って待ってるよ。\\|\n　それじゃまたね！",
+      "before": "迪尔内斯：「我先过去等你。\\|\n　那么再见啦\n！」",
+      "after": "迪尔内斯\n「我先过去等你。\\|\n　那么再见啦\n！」",
+      "before_metrics": {
+        "max_cells": 26,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          26,
+          12,
+          4
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 16,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          8,
+          16,
+          12,
+          4
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0289.po#455",
+      "file": "Map0289.po",
+      "block": 455,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "研究員\nはい……度重なる改造や実験の結果、\n脳に……精神に異常をきたしてしまったようで。",
+      "before": "研究员：是……由于反复进行改造和实验，结果大脑……\n精神似乎出现了异常。",
+      "after": "研究员\n是……由于反复进行改造和实验，结果大脑……\n精神似乎出现了异常。",
+      "before_metrics": {
+        "max_cells": 46,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          46,
+          20
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 38,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          38,
+          20
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map0299.po#6",
+      "file": "Map0299.po",
+      "block": 6,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\N[101]調達\nノルマ：\\V[528]個",
+      "before": "\\N[101]筹集指标：\\V[528]个",
+      "after": "\\N[101]筹集\n指标：\\V[528]个\n目的地：\\N[103]",
+      "before_metrics": {
+        "max_cells": 12,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          12
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 8,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          4,
+          8,
+          8
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": [
+        "extra_code"
+      ]
+    },
+    {
+      "id": "Map0548.po#2",
+      "file": "Map0548.po",
+      "block": 2,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "＊説明\n３秒間だけキャラの配置が見れるので、それを記憶し\nその後、神経衰弱の要領で正しい組み合わせを",
+      "before": "＊说明：只有3秒能看见角色的配置，记住它，\n之后以神经衰弱游戏的要领，正确的组合",
+      "after": "＊说明\n只有3秒能看见角色的配置，记住它，\n之后以神经衰弱游戏的要领，正确的组合",
+      "before_metrics": {
+        "max_cells": 41,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          41,
+          36
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 36,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          33,
+          36
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#52",
+      "file": "Map1156.po",
+      "block": 52,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nまぁそれはそれとして…",
+      "before": "\\>克莉亚：嘛，那事暂且不论……",
+      "after": "\\>克莉亚\n嘛，那事暂且不论……",
+      "before_metrics": {
+        "max_cells": 26,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          26
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 18,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          6,
+          18
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#53",
+      "file": "Map1156.po",
+      "block": 53,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nふむ…\\.\\.\\v[1]…\\.\\.\\v[502]…\\.\\v[503]…\\.ッてｪトコかｧ？",
+      "before": "\\>克莉亚：唔姆…\\.\\.\\v[1]…\\.\\.\\v[502]…\n\\.\\v[503]…\\.就是这种感觉吧？",
+      "after": "\\>克莉亚\n唔姆…\\.\\.\\v[1]…\\.\\.\\v[502]…\n\\.\\v[503]…\\.就是这种感觉吧？",
+      "before_metrics": {
+        "max_cells": 17,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          15,
+          17
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 17,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          7,
+          17
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#54",
+      "file": "Map1156.po",
+      "block": 54,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nま、コレくらいはナ…\n仕立て屋＆鍛冶職人＆錬金術師としちゃ\n出来てトーゼンなんだがなッ！",
+      "before": "\\>克莉亚：嘛，这点程度而已……\n作为裁缝师＆锻冶工匠＆炼金术师，\n能做到是理所当然的啦！",
+      "after": "\\>克莉亚\n嘛，这点程度而已……\n作为裁缝师＆锻冶工匠＆炼金术师，\n能做到是理所当然的啦！",
+      "before_metrics": {
+        "max_cells": 32,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          26,
+          32,
+          22
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 32,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          6,
+          18,
+          32,
+          22
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#55",
+      "file": "Map1156.po",
+      "block": 55,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nただそのアームストロング砲は\nさすがに予想外だったがな…",
+      "before": "\\>克莉亚：不过那个阿姆斯特朗炮，\n果然还是出乎意料啊……",
+      "after": "\\>克莉亚\n不过那个阿姆斯特朗炮，\n果然还是出乎意料啊……",
+      "before_metrics": {
+        "max_cells": 30,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          30,
+          20
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 22,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          22,
+          20
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#56",
+      "file": "Map1156.po",
+      "block": 56,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nあーいや、別にキモいとか\nそ～いう事じゃないぞ？",
+      "before": "\\>克莉亚：啊—不，\n并不是说恶心什么的那个意思哦？",
+      "after": "\\>克莉亚\n啊—不，\n并不是说恶心什么的那个意思哦？",
+      "before_metrics": {
+        "max_cells": 30,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          15,
+          30
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 30,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          7,
+          30
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#57",
+      "file": "Map1156.po",
+      "block": 57,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\n今までの装備女性用に調整してたからな\nソレの事まで考えてなかったんだよ",
+      "before": "\\>克莉亚：因为至今的装备都是按女性用调整\n的，\n所以没考虑到那玩意的事啊",
+      "after": "\\>克莉亚\n因为至今的装备都是按女性用调整\n的，\n所以没考虑到那玩意的事啊",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          38,
+          4,
+          24
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 30,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          6,
+          30,
+          4,
+          24
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#58",
+      "file": "Map1156.po",
+      "block": 58,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\n色々装備してキッツキツの状態で\nムスコがデカくなったら痛いだろ？",
+      "before": "\\>克莉亚：装备了各种东西，\n在紧得不能再紧的状态下，如果老二变大就\n会痛吧？",
+      "after": "\\>克莉亚\n装备了各种东西，\n在紧得不能再紧的状态下，如果老二变大就\n会痛吧？",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          24,
+          38,
+          8
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 38,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          6,
+          16,
+          38,
+          8
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#59",
+      "file": "Map1156.po",
+      "block": 59,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nな～に、仕事上見慣れてるからなッ！\n一介職人として仕事させてもらうだけさァ",
+      "before": "\\>克莉亚：没什么—，工作上早就看惯了啦！\n只是作为一名工匠让我做工作而已啊",
+      "after": "\\>克莉亚\n没什么—，工作上早就看惯了啦！\n只是作为一名工匠让我做工作而已啊",
+      "before_metrics": {
+        "max_cells": 37,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          37,
+          32
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 32,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          29,
+          32
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#60",
+      "file": "Map1156.po",
+      "block": 60,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nで…\\.マジメな話どれ位大きくなるんだ？\\|\\^",
+      "before": "\\>克莉亚：那么…\\.说正经的，会变得多大？\\|\\^",
+      "after": "\\>克莉亚\n那么…\\.说正经的，会变得多大？\\|\\^",
+      "before_metrics": {
+        "max_cells": 35,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          35
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 27,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          6,
+          27
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#65",
+      "file": "Map1156.po",
+      "block": 65,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nド変態は、はだかでいるアナタです",
+      "before": "\\>克莉亚：大变态，是光着身子的你。",
+      "after": "\\>克莉亚\n大变态，是光着身子的你。",
+      "before_metrics": {
+        "max_cells": 32,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          32
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 24,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          6,
+          24
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#66",
+      "file": "Map1156.po",
+      "block": 66,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nありゃりゃ…\n今度から首輪付きって呼んだ方がいいか？",
+      "before": "\\>克莉亚：哎呀呀……今后是不是该叫你带项圈\n的？",
+      "after": "\\>克莉亚\n哎呀呀……今后是不是该叫你带项圈的？",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          38,
+          4
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 34,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          6,
+          34
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#67",
+      "file": "Map1156.po",
+      "block": 67,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nおおう…水浴びでもしてきたらどうだ？\n\nにおうぞ…",
+      "before": "\\>克莉亚：哦哦……要不要去冲个澡？有味道哦\n……",
+      "after": "\\>克莉亚\n哦哦……要不要去冲个澡？有味道哦……",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          38,
+          2
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 32,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          6,
+          32
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#68",
+      "file": "Map1156.po",
+      "block": 68,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\n前から思ってたんだが…\n犬耳と犬尻尾さえつけてりゃ雌犬だッ！",
+      "before": "\\>克莉亚：我以前就这么想了……\n只要安上犬耳和犬尾，就是母狗了！",
+      "after": "\\>克莉亚\n我以前就这么想了……\n只要安上犬耳和犬尾，就是母狗了！",
+      "before_metrics": {
+        "max_cells": 32,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          26,
+          32
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 32,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          18,
+          32
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#69",
+      "file": "Map1156.po",
+      "block": 69,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\n…ってｪ思ってる連中は\nありゃ犬に恨みでもあんのかね？",
+      "before": "\\>克莉亚：……会这么想的那些人，\n难道是对狗有什么怨恨吗？",
+      "after": "\\>克莉亚\n……会这么想的那些人，\n难道是对狗有什么怨恨吗？",
+      "before_metrics": {
+        "max_cells": 28,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          28,
+          24
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 24,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          20,
+          24
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": [
+        "line_start_ellipsis"
+      ]
+    },
+    {
+      "id": "Map1156.po#70",
+      "file": "Map1156.po",
+      "block": 70,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nウチか？仕事ができりゃ\n犬だろーが猫だろーが客は客よｫ",
+      "before": "\\>克莉亚：我？只要能做生意，不管是狗还是\n猫，\n客人就是客人啊",
+      "after": "\\>克莉亚\n我？只要能做生意，不管是狗还是\n猫，\n客人就是客人啊",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          38,
+          4,
+          14
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 30,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          6,
+          30,
+          4,
+          14
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#71",
+      "file": "Map1156.po",
+      "block": 71,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nおお、ウチの作品は気に入ってくれたか？",
+      "before": "\\>克莉亚：哦哦，你喜欢本店的作品吗？",
+      "after": "\\>克莉亚\n哦哦，你喜欢本店的作品吗？",
+      "before_metrics": {
+        "max_cells": 34,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          34
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 26,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          6,
+          26
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#73",
+      "file": "Map1156.po",
+      "block": 73,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nまーウチとしてはチョイ微妙なんよね…\nもっとフリフリでキラキラかつ\nゴージャスなのを作りたかったんだが…",
+      "before": "\\>克莉亚：嘛—对我来说有点微妙啊……\n我本想做更飘飘、更闪亮又更华丽的东西来\n着……",
+      "after": "\\>克莉亚\n嘛—对我来说有点微妙啊……\n我本想做更飘飘、更闪亮又更华丽的东西来\n着……",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          31,
+          38,
+          4
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 38,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          6,
+          23,
+          38,
+          4
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#75",
+      "file": "Map1156.po",
+      "block": 75,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nおおぅ、またけったいな服を…？\nいやこれ寄生虫か？",
+      "before": "\\>克莉亚：哦哦，又是一件古怪的衣服……？不\n对，\n这是寄生虫吗？",
+      "after": "\\>克莉亚\n哦哦，又是一件古怪的衣服……？不\n对，\n这是寄生虫吗？",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          38,
+          4,
+          14
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 30,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          6,
+          30,
+          4,
+          14
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#76",
+      "file": "Map1156.po",
+      "block": 76,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nあいにく鬼脱がせが切れててな\nいや～実に残念だが自分で何とかしてくれ",
+      "before": "\\>克莉亚：不巧驱鬼用完了没有了～实在遗\n憾，\n你自己想办法吧",
+      "after": "\\>克莉亚\n不巧驱鬼用完了没有了～实在遗\n憾，\n你自己想办法吧",
+      "before_metrics": {
+        "max_cells": 36,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          36,
+          4,
+          14
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 28,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          6,
+          28,
+          4,
+          14
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#77",
+      "file": "Map1156.po",
+      "block": 77,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nしっかし服みたいな寄生虫がいるんだな…\n世の中まだまだ広いな…",
+      "before": "\\>克莉亚：不过居然有像衣服一样的寄生虫啊\n……\n这世界还真是广阔啊……",
+      "after": "\\>克莉亚\n不过居然有像衣服一样的寄生虫啊\n……\n这世界还真是广阔啊……",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          38,
+          2,
+          20
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 30,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          6,
+          30,
+          2,
+          20
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": [
+        "line_start_ellipsis"
+      ]
+    },
+    {
+      "id": "Map1156.po#78",
+      "file": "Map1156.po",
+      "block": 78,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nお、なんだその…泡？\n水の羽衣とかその辺りかァ…？",
+      "before": "\\>克莉亚：哦，怎么了那个…泡泡？\n是水之羽衣之类的吗…？",
+      "after": "\\>克莉亚\n哦，怎么了那个…泡泡？\n是水之羽衣之类的吗…？",
+      "before_metrics": {
+        "max_cells": 29,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          29,
+          21
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 21,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          21,
+          21
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#79",
+      "file": "Map1156.po",
+      "block": 79,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nいや違ェな…あまつゆのいとじゃねェ\nどういう素材使ったらこうなる？\nってか…な…なんだコレ？",
+      "before": "\\>克莉亚：不，不对…不是天露之丝。\n到底用了什么素材才会变成这样？话说…这…\n这是什么？",
+      "after": "\\>克莉亚\n不，不对…不是天露之丝。\n到底用了什么素材才会变成这样？话说…这…\n这是什么？",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          31,
+          38,
+          10
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 38,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          6,
+          23,
+          38,
+          10
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#80",
+      "file": "Map1156.po",
+      "block": 80,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nいや、でもどっかで…\\.\\.…\\.\\.？あッ！",
+      "before": "\\>克莉亚：不，但好像在哪里…\\.\\.…\\.\\.？啊！",
+      "after": "\\>克莉亚\n不，但好像在哪里…\\.\\.…\\.\\.？啊！",
+      "before_metrics": {
+        "max_cells": 32,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          32
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 24,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          6,
+          24
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#81",
+      "file": "Map1156.po",
+      "block": 81,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nあ～ッ！思い出したッ！\\.\nマーメイドハープのあわあわだコレッ！？",
+      "before": "\\>克莉亚：啊～！想起来了！\n\\.这是人鱼竖琴的泡泡泡泡啊！？",
+      "after": "\\>克莉亚\n啊～！想起来了！\n\\.这是人鱼竖琴的泡泡泡泡啊！？",
+      "before_metrics": {
+        "max_cells": 28,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          24,
+          28
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 28,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          16,
+          28
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#82",
+      "file": "Map1156.po",
+      "block": 82,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\n規模もそうだし装備品でもないから\n思い出すの時間かかったわ\\.\nあ～…\\.この発想は無かったわ…",
+      "before": "\\>克莉亚：规模也是那样，而且也不是装备\n品，\n所以想起来花了不少时间呢\\.啊～…\n\\.这种思路我可没有过啊…",
+      "after": "\\>克莉亚\n规模也是那样，而且也不是装备\n品，\n所以想起来花了不少时间呢\\.啊～…\n\\.这种思路我可没有过啊…",
+      "before_metrics": {
+        "max_cells": 36,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          36,
+          4,
+          29,
+          21
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 29,
+        "lines": 5,
+        "pages": 2,
+        "line_cells": [
+          6,
+          28,
+          4,
+          29,
+          21
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#85",
+      "file": "Map1156.po",
+      "block": 85,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nお、作るのか、いいぞ！\nそれじゃちょい待ってくれ",
+      "before": "\\>克莉亚：哦，要制作吗，好啊！那就稍等我\n一下",
+      "after": "\\>克莉亚\n哦，要制作吗，好啊！那就稍等我一下",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          38,
+          4
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 34,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          6,
+          34
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#86",
+      "file": "Map1156.po",
+      "block": 86,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\n気になるアイテムがあったら\nドンドン手にとってくれ\n簡単にどんな物か説明してやるぞ",
+      "before": "\\>克莉亚：如果有在意的物品就尽管拿起来，\n我会简单说明它是什么样的东西",
+      "after": "\\>克莉亚\n如果有在意的物品就尽管拿起来，\n我会简单说明它是什么样的东西",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          38,
+          28
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 30,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          30,
+          28
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#87",
+      "file": "Map1156.po",
+      "block": 87,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nそれじゃ簡単に作製の流れを説明しよう",
+      "before": "\\>克莉亚：那么我就简单说明一下制作的流程\n吧",
+      "after": "\\>克莉亚\n那么我就简单说明一下制作的流程吧",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          38,
+          2
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 32,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          6,
+          32
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#88",
+      "file": "Map1156.po",
+      "block": 88,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nまず作製依頼を出す\n次に私が作れそうなアイテムリストを出す\nその中から興味のある物を教えてくれ",
+      "before": "\\>克莉亚：首先提交制作委托，\n接着我会列出我能制作的物品清单，\n你从里面告诉我感兴趣的东西",
+      "after": "\\>克莉亚\n首先提交制作委托，\n接着我会列出我能制作的物品清单，\n你从里面告诉我感兴趣的东西",
+      "before_metrics": {
+        "max_cells": 32,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          26,
+          32,
+          26
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 32,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          6,
+          18,
+          32,
+          26
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#89",
+      "file": "Map1156.po",
+      "block": 89,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\n簡単にアイテムの説明と\n作製に必要な素材を伝える",
+      "before": "\\>克莉亚：我会简单说明物品和制作所需的素\n材",
+      "after": "\\>克莉亚\n我会简单说明物品和制作所需的素材",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          38,
+          2
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 32,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          6,
+          32
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#90",
+      "file": "Map1156.po",
+      "block": 90,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nここから先はソッチの仕事だ\n世界中巡って必要な素材を集めて来るんだ",
+      "before": "\\>克莉亚：接下来就是你那边的活了，\n周游世界把需要的素材收集来",
+      "after": "\\>克莉亚\n接下来就是你那边的活了，\n周游世界把需要的素材收集来",
+      "before_metrics": {
+        "max_cells": 32,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          32,
+          26
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 26,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          24,
+          26
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#91",
+      "file": "Map1156.po",
+      "block": 91,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\n素材が揃ったらウチに持って来るんだ\nそこからはコッチの仕事だ！\n超特急で仕上げてやるぜ～？",
+      "before": "\\>克莉亚：素材齐了之后拿来我这里，\n从那之后就是我这边的工作了！\n我会超特快给你完成～？",
+      "after": "\\>克莉亚\n素材齐了之后拿来我这里，\n从那之后就是我这边的工作了！\n我会超特快给你完成～？",
+      "before_metrics": {
+        "max_cells": 32,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          32,
+          28,
+          22
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 28,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          6,
+          24,
+          28,
+          22
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#92",
+      "file": "Map1156.po",
+      "block": 92,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nま、一連の流れとしてはこんなカンジだな",
+      "before": "\\>克莉亚：嘛，一连串流程大概就是这种感觉",
+      "after": "\\>克莉亚\n嘛，一连串流程大概就是这种感觉",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          38
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 30,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          6,
+          30
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#94",
+      "file": "Map1156.po",
+      "block": 94,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nそうだナァ～…\nああ！重要なコト一つ忘れてたッ！",
+      "before": "\\>克莉亚：是啊～…啊啊！我忘了一件重要的\n事！",
+      "after": "\\>克莉亚\n是啊～…啊啊！我忘了一件重要的事！",
+      "before_metrics": {
+        "max_cells": 37,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          37,
+          4
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 33,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          6,
+          33
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#95",
+      "file": "Map1156.po",
+      "block": 95,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\n装備しているアイテムは\n素材としてカウントしないって点だ",
+      "before": "\\>克莉亚：就是装备中的物品不会计入素材这\n一点",
+      "after": "\\>克莉亚\n就是装备中的物品不会计入素材这一点",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          38,
+          4
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 34,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          6,
+          34
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#96",
+      "file": "Map1156.po",
+      "block": 96,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\n素材として扱う場合は\nあらかじめ装備から外してからおくんだ",
+      "before": "\\>克莉亚：要当作素材处理的话，\n要事先从装备栏卸下来",
+      "after": "\\>克莉亚\n要当作素材处理的话，\n要事先从装备栏卸下来",
+      "before_metrics": {
+        "max_cells": 28,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          28,
+          20
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 20,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          20,
+          20
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#97",
+      "file": "Map1156.po",
+      "block": 97,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nおう、何でも聞いてくれていいぞ！\n何たってウチの常連だからな！",
+      "before": "\\>克莉亚：哦，什么都可以问哦！\n毕竟你可是我们家的老主顾嘛！",
+      "after": "\\>克莉亚\n哦，什么都可以问哦！\n毕竟你可是我们家的老主顾嘛！",
+      "before_metrics": {
+        "max_cells": 28,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          28,
+          28
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 28,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          20,
+          28
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#99",
+      "file": "Map1156.po",
+      "block": 99,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nそんな～",
+      "before": "\\>克莉亚：怎么会～",
+      "after": "\\>克莉亚\n怎么会～",
+      "before_metrics": {
+        "max_cells": 16,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          16
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 8,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          6,
+          8
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#100",
+      "file": "Map1156.po",
+      "block": 100,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\n穴が空くほど見てやるのが礼儀ってナ",
+      "before": "\\>克莉亚：所谓礼仪，就是要盯到看穿个洞嘛",
+      "after": "\\>克莉亚\n所谓礼仪，就是要盯到看穿个洞嘛",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          38
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 30,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          6,
+          30
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#101",
+      "file": "Map1156.po",
+      "block": 101,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\n首輪付き程度じゃ差別せんよ\nそういうヤツは山ほど見てきたからな",
+      "before": "\\>克莉亚：只是戴项圈的程度我不会歧视的，\n那种家伙我见得多了",
+      "after": "\\>克莉亚\n只是戴项圈的程度我不会歧视的，\n那种家伙我见得多了",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          38,
+          18
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 30,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          30,
+          18
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#102",
+      "file": "Map1156.po",
+      "block": 102,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nウチじゃなかったらたたき出してるぞ…\nせめて水浴びくらいして来てくれ",
+      "before": "\\>克莉亚：要不是在我这儿，早就把你赶出去\n了…\n至少先去冲个澡再来吧",
+      "after": "\\>克莉亚\n要不是在我这儿，早就把你赶出去\n了…\n至少先去冲个澡再来吧",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          38,
+          3,
+          20
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 30,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          6,
+          30,
+          3,
+          20
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#103",
+      "file": "Map1156.po",
+      "block": 103,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nウチは犬より猫だなッ！\nあの気まぐれ感がいいんだよ",
+      "before": "\\>克莉亚：我比起狗更喜欢猫！\n那种反复无常的感觉真不错",
+      "after": "\\>克莉亚\n我比起狗更喜欢猫！\n那种反复无常的感觉真不错",
+      "before_metrics": {
+        "max_cells": 26,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          26,
+          24
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 24,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          18,
+          24
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#104",
+      "file": "Map1156.po",
+      "block": 104,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\n\\n[\\v[6]]のダンナァ！\nヘッヘッ…今日もいい品揃ってやすぜｪ！",
+      "before": "\\>克莉亚：\\n[\\v[6]]的老板！嘿嘿…\n今天也备齐了好货哦！",
+      "after": "\\>克莉亚\n\\n[\\v[6]]的老板！嘿嘿…\n今天也备齐了好货哦！",
+      "before_metrics": {
+        "max_cells": 21,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          21,
+          20
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 20,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          13,
+          20
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#105",
+      "file": "Map1156.po",
+      "block": 105,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nまたまたご冗談を…\nここに来るの何度目か覚えてるか？\nちなみに私は覚えてるぞッ！",
+      "before": "\\>克莉亚：又开玩笑…你记得这是第几次来这\n里吗？\n顺带一提，我可是记得的哦！",
+      "after": "\\>克莉亚\n又开玩笑…你记得这是第几次来这\n里吗？\n顺带一提，我可是记得的哦！",
+      "before_metrics": {
+        "max_cells": 37,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          37,
+          6,
+          26
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 29,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          6,
+          29,
+          6,
+          26
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#106",
+      "file": "Map1156.po",
+      "block": 106,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>勇者ロボ・タカラバコン\nそこの少女よ\n素材集めについて困っているようだな！",
+      "before": "\\>勇者机器人·宝箱号：那边的少女啊，\n看来你正为收集素材发愁呢！",
+      "after": "\\>勇者机器人·宝箱号\n那边的少女啊，\n看来你正为收集素材发愁呢！",
+      "before_metrics": {
+        "max_cells": 33,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          33,
+          26
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 26,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          17,
+          14,
+          26
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#110",
+      "file": "Map1156.po",
+      "block": 110,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>勇者ロボ・タカラバコン\n[魔材]を手に入れるには\n\\c[2]ハンターライセンスという装備が必要不可欠だ",
+      "before": "\\>勇者机器人·宝箱号：要获得[魔材]，\n\\c[2]名为猎人执照的装备不可或缺",
+      "after": "\\>勇者机器人·宝箱号\n要获得[魔材]，\n\\c[2]名为猎人执照的装备不可或缺",
+      "before_metrics": {
+        "max_cells": 33,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          33,
+          26
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 26,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          17,
+          14,
+          26
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#111",
+      "file": "Map1156.po",
+      "block": 111,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>勇者ロボ・タカラバコン\nこれを装備していれば\nザコ敵から手に入る宝箱は[魔材]となる",
+      "before": "\\>勇者机器人·宝箱号：装备这个的话，\n从杂兵敌人那里获得的宝箱就会变成[魔材]",
+      "after": "\\>勇者机器人·宝箱号\n装备这个的话，\n从杂兵敌人那里获得的宝箱就会变成[魔材]",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          33,
+          38
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 38,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          17,
+          14,
+          38
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#112",
+      "file": "Map1156.po",
+      "block": 112,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>勇者ロボ・タカラバコン\nハンターライセンスは\n\\c[2]クリア工房からの最初の依頼をクリアすれば手に入るぞ",
+      "before": "\\>勇者机器人·宝箱号：猎人执照的话，\n\\c[2]完成克莉亚工房最初的委托就能获得",
+      "after": "\\>勇者机器人·宝箱号\n猎人执照的话，\n\\c[2]完成克莉亚工房最初的委托就能获得",
+      "before_metrics": {
+        "max_cells": 33,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          33,
+          32
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 32,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          17,
+          14,
+          32
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#113",
+      "file": "Map1156.po",
+      "block": 113,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>勇者ロボ・タカラバコン\n魔材にはレア度があり\n雑多　→　上質　→　最高　→　幻\nと右側に行くほどレア度が高いぞ",
+      "before": "\\>勇者机器人·宝箱号：[魔材]有稀有度，\n杂多　→　上质　→　最高　→　幻，\n越往右稀有度越高",
+      "after": "\\>勇者机器人·宝箱号\n[魔材]有稀有度，\n杂多　→　上质　→　最高　→　幻，\n越往右稀有度越高",
+      "before_metrics": {
+        "max_cells": 35,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          35,
+          31,
+          16
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 31,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          17,
+          16,
+          31,
+          16
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#114",
+      "file": "Map1156.po",
+      "block": 114,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>勇者ロボ・タカラバコン\n雑多な魔材であればよく見かけるだろうが\n幻クラスとなると…滅多にお眼に掛かる事は無いだろう",
+      "before": "\\>勇者机器人·宝箱号：杂多魔材的话很常见，\n但幻级的话…恐怕很少能见到吧",
+      "after": "\\>勇者机器人·宝箱号\n杂多魔材的话很常见，\n但幻级的话…恐怕很少能见到吧",
+      "before_metrics": {
+        "max_cells": 39,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          39,
+          27
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 27,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          17,
+          20,
+          27
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#116",
+      "file": "Map1156.po",
+      "block": 116,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>勇者ロボ・タカラバコン\n大量に集めるのは大変だろうが\n地道にコツコツ集めるのだ",
+      "before": "\\>勇者机器人·宝箱号：大量收集会很辛苦，\n但要脚踏实地一点点收集",
+      "after": "\\>勇者机器人·宝箱号\n大量收集会很辛苦，\n但要脚踏实地一点点收集",
+      "before_metrics": {
+        "max_cells": 37,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          37,
+          22
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 22,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          17,
+          18,
+          22
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#117",
+      "file": "Map1156.po",
+      "block": 117,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>勇者ロボ・タカラバコン\nもちろん[魔材]以外にも要求される物もある！\n希少な鉱石、金銀財宝、レア装備、その他etc…\nここら辺は世界中巡って集めるしかない！",
+      "before": "\\>勇者机器人·宝箱号：当然，\n除了[魔材]之外也会需要其他东西！稀有矿石、\n金银财宝、稀有装备、其他etc…\n这些就只能周游世界去收集了！",
+      "after": "\\>勇者机器人·宝箱号\n当然，\n除了[魔材]之外也会需要其他东西！稀有矿石、\n金银财宝、稀有装备、其他etc…\n这些就只能周游世界去收集了！",
+      "before_metrics": {
+        "max_cells": 42,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          25,
+          42,
+          28,
+          28
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 42,
+        "lines": 5,
+        "pages": 2,
+        "line_cells": [
+          17,
+          6,
+          42,
+          28,
+          28
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#118",
+      "file": "Map1156.po",
+      "block": 118,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>勇者ロボ・タカラバコン\nさらに詳しい事を聞きたいか？",
+      "before": "\\>勇者机器人·宝箱号：还想听更详细的事吗？",
+      "after": "\\>勇者机器人·宝箱号\n还想听更详细的事吗？",
+      "before_metrics": {
+        "max_cells": 39,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          39
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 20,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          17,
+          20
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#123",
+      "file": "Map1156.po",
+      "block": 123,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>勇者ロボ・タカラバコン\n主の心が揺れ動くような…\nそういった装備してみてはどうだろう？",
+      "before": "\\>勇者机器人·宝箱号：像是能让主人内心动摇的…\n那样的装备试着穿戴一下如何？",
+      "after": "\\>勇者机器人·宝箱号\n像是能让主人内心动摇的…\n那样的装备试着穿戴一下如何？",
+      "before_metrics": {
+        "max_cells": 42,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          42,
+          28
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 28,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          17,
+          23,
+          28
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#124",
+      "file": "Map1156.po",
+      "block": 124,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>勇者ロボ・タカラバコン\nただ持っているだけではダメだ\nちゃんと主が見て判断できるように\n\\c[2]装備してから話しかけてみるといい",
+      "before": "\\>勇者机器人·宝箱号：只是拿着是不行的，\n要让主人能好好看到并判断\\c[2]装备上之后再试着\n搭话吧",
+      "after": "\\>勇者机器人·宝箱号\n只是拿着是不行的，\n要让主人能好好看到并判断\\c[2]装备上之后再试着\n搭话吧",
+      "before_metrics": {
+        "max_cells": 40,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          37,
+          40,
+          6
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 40,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          17,
+          18,
+          40,
+          6
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#125",
+      "file": "Map1156.po",
+      "block": 125,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>勇者ロボ・タカラバコン\n当然、主も主で世界を見て回っている\nあまり雑多なモノには反応すまい\n\\c[2]見た事も無いような装備を探すんだ",
+      "before": "\\>勇者机器人·宝箱号：当然，主人也在周游世界，\n对太杂多的东西大概不会有什么反应\\c[2]去找那种\n从未见过的装备吧",
+      "after": "\\>勇者机器人·宝箱号\n当然，主人也在周游世界，\n对太杂多的东西大概不会有什么反应\\c[2]去找那种\n从未见过的装备吧",
+      "before_metrics": {
+        "max_cells": 43,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          43,
+          40,
+          16
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 40,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          17,
+          24,
+          40,
+          16
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1156.po#126",
+      "file": "Map1156.po",
+      "block": 126,
+      "ctx": "",
+      "face": "",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>勇者ロボ・タカラバコン\n基本的に何度も戦えるボスは持っていると考えていい\nこの村に来る前に戦ったあの堕女神とかいい例だ",
+      "before": "\\>勇者机器人·宝箱号：基本上，\n可以认为能多次战斗的首领都持有它，\n来这个村子之前战斗过的那位堕落女神就是好例子",
+      "after": "\\>勇者机器人·宝箱号\n基本上，\n可以认为能多次战斗的首领都持有它，\n来这个村子之前战斗过的那位堕落女神就是好例子",
+      "before_metrics": {
+        "max_cells": 44,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          27,
+          34,
+          44
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 44,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          17,
+          8,
+          34,
+          44
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1157.po#58",
+      "file": "Map1157.po",
+      "block": 58,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nお、あえて説明してなかったが\nこんなの置いてりゃ\nやっぱり気になるよな～",
+      "before": "\\>克莉亚：哦，虽然特意没说明，\n但摆着这种东西果然还是会在意吧～",
+      "after": "\\>克莉亚\n哦，虽然特意没说明，\n但摆着这种东西果然还是会在意吧～",
+      "before_metrics": {
+        "max_cells": 32,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          28,
+          32
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 32,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          20,
+          32
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1157.po#59",
+      "file": "Map1157.po",
+      "block": 59,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\n特殊開発枠とでも言えばいいのかな？\nウチも新しいコトに挑戦したんだが\nその為の素材を集めてほしい",
+      "before": "\\>克莉亚：该说是特殊开发栏之类的吗？\n我们也在挑战新事物，希望你能收集为此所\n需的素材",
+      "after": "\\>克莉亚\n该说是特殊开发栏之类的吗？\n我们也在挑战新事物，希望你能收集为此所\n需的素材",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          34,
+          38,
+          8
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 38,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          6,
+          26,
+          38,
+          8
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1157.po#60",
+      "file": "Map1157.po",
+      "block": 60,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nウチからの依頼と思ってくれればいい\n何が出来るかはお楽しみ…てなｧ！",
+      "before": "\\>克莉亚：你就当作是我们委托的就好。\n能做出什么敬请期待……就是这样！",
+      "after": "\\>克莉亚\n你就当作是我们委托的就好。\n能做出什么敬请期待……就是这样！",
+      "before_metrics": {
+        "max_cells": 34,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          34,
+          30
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 30,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          26,
+          30
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1157.po#61",
+      "file": "Map1157.po",
+      "block": 61,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nもちろん依頼で作ったアイテムは\n\\n[\\v[6]]に渡すから安心してくれ",
+      "before": "\\>克莉亚：当然，\n委托制作的道具会交给\\n[\\v[6]]，放心吧",
+      "after": "\\>克莉亚\n当然，\n委托制作的道具会交给\\n[\\v[6]]，放心吧",
+      "before_metrics": {
+        "max_cells": 28,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          14,
+          28
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 28,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          6,
+          28
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1157.po#62",
+      "file": "Map1157.po",
+      "block": 62,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nそれじゃ最初に依頼する素材これだッ！",
+      "before": "\\>克莉亚：那么，最初委托你收集的素材就是\n这个！",
+      "after": "\\>克莉亚\n那么，最初委托你收集的素材就是\n这个！",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          38,
+          6
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 30,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          30,
+          6
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1157.po#64",
+      "file": "Map1157.po",
+      "block": 64,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\n以上だッ！\n探して拾うもヨシ、店で集めるもヨシだ\n頼むぜ\\n[\\v[6]]のダンナ！",
+      "before": "\\>克莉亚：就这些！去找来捡来也好，\n在店里收集也好，拜托了\\n[\\v[6]]老板！",
+      "after": "\\>克莉亚\n就这些！去找来捡来也好，\n在店里收集也好，拜托了\\n[\\v[6]]老板！",
+      "before_metrics": {
+        "max_cells": 32,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          32,
+          28
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 28,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          24,
+          28
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1157.po#65",
+      "file": "Map1157.po",
+      "block": 65,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nお、来たなッ！\n素材は集まったか？",
+      "before": "\\>克莉亚：哦，来了啊！素材收集齐了吗？",
+      "after": "\\>克莉亚\n哦，来了啊！素材收集齐了吗？",
+      "before_metrics": {
+        "max_cells": 36,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          36
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 28,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          6,
+          28
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1157.po#67",
+      "file": "Map1157.po",
+      "block": 67,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nん～…足りないなァ…\n仕事は素材が全部揃ってからでないと\n受けられないし、出来ないんよ",
+      "before": "\\>克莉亚：嗯～……不够啊……\n工作得等素材全部齐了才能接，不然做不了\n哦",
+      "after": "\\>克莉亚\n嗯～……不够啊……\n工作得等素材全部齐了才能接，不然做不了\n哦",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          22,
+          38,
+          2
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 38,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          6,
+          14,
+          38,
+          2
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1157.po#68",
+      "file": "Map1157.po",
+      "block": 68,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nせっかくだ\n必要な素材をもう一度言っておくぞ",
+      "before": "\\>克莉亚：难得来一趟，我再说一遍需要的素\n材吧",
+      "after": "\\>克莉亚\n难得来一趟，我再说一遍需要的素材吧",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          38,
+          4
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 34,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          6,
+          34
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1157.po#69",
+      "file": "Map1157.po",
+      "block": 69,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nよ～し待たせたな\nコイツがウチの新作だッ！",
+      "before": "\\>克莉亚：好～啦，让你久等了，\n这就是我们的新作！",
+      "after": "\\>克莉亚\n好～啦，让你久等了，\n这就是我们的新作！",
+      "before_metrics": {
+        "max_cells": 28,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          28,
+          18
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 20,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          20,
+          18
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1157.po#70",
+      "file": "Map1157.po",
+      "block": 70,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nコイツを装備して敵を倒すと\n魔材を手に入れる事ができるぞ！",
+      "before": "\\>克莉亚：装备这个打倒敌人，就能获得魔材\n哦！",
+      "after": "\\>克莉亚\n装备这个打倒敌人，就能获得魔材哦！",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          38,
+          4
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 34,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          6,
+          34
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1157.po#71",
+      "file": "Map1157.po",
+      "block": 71,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\n…100%じゃないがな！",
+      "before": "\\>克莉亚：……不过不是100%就是了！",
+      "after": "\\>克莉亚\n……不过不是100%就是了！",
+      "before_metrics": {
+        "max_cells": 30,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          30
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 22,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          6,
+          22
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": [
+        "line_start_ellipsis"
+      ]
+    },
+    {
+      "id": "Map1157.po#72",
+      "file": "Map1157.po",
+      "block": 72,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nまた依頼を受けてくれるのか？",
+      "before": "\\>克莉亚：你还会接委托吗？",
+      "after": "\\>克莉亚\n你还会接委托吗？",
+      "before_metrics": {
+        "max_cells": 24,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          24
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 16,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          6,
+          16
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1157.po#74",
+      "file": "Map1157.po",
+      "block": 74,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nそうこなくちゃな！\nそれじゃ依頼する素材はこれだッ！",
+      "before": "\\>克莉亚：这才对嘛！\n那么委托你收集的素材就是这个！",
+      "after": "\\>克莉亚\n这才对嘛！\n那么委托你收集的素材就是这个！",
+      "before_metrics": {
+        "max_cells": 30,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          18,
+          30
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 30,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          10,
+          30
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1157.po#76",
+      "file": "Map1157.po",
+      "block": 76,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nがーんだな…",
+      "before": "\\>克莉亚：真让人失望啊……",
+      "after": "\\>克莉亚\n真让人失望啊……",
+      "before_metrics": {
+        "max_cells": 22,
+        "lines": 1,
+        "pages": 1,
+        "line_cells": [
+          22
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 14,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          6,
+          14
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1157.po#78",
+      "file": "Map1157.po",
+      "block": 78,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\n基本性能も若干上昇してるぞ\nま、これはオマケだな",
+      "before": "\\>克莉亚：基本性能也略有上升哦。不过，\n这是附赠的。",
+      "after": "\\>克莉亚\n基本性能也略有上升哦。不过，\n这是附赠的。",
+      "before_metrics": {
+        "max_cells": 36,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          36,
+          12
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 28,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          28,
+          12
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1157.po#81",
+      "file": "Map1157.po",
+      "block": 81,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nおおう、予想通りの反応…\nそんな露骨にイヤそうな顔するな\n見た目はアレだが、まあ聞いてくれ",
+      "before": "\\>克莉亚：哦哦，预料之中的反应……\n别露出那么露骨的厌恶表情。外观是那个样\n子，\n不过先听我说。",
+      "after": "\\>克莉亚\n哦哦，预料之中的反应……\n别露出那么露骨的厌恶表情。外观是那个样\n子，\n不过先听我说。",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          30,
+          38,
+          4,
+          14
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 38,
+        "lines": 5,
+        "pages": 2,
+        "line_cells": [
+          6,
+          22,
+          38,
+          4,
+          14
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1157.po#82",
+      "file": "Map1157.po",
+      "block": 82,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nコイツは他の寄生虫と違って\n宿主との共存関係を構築する生体鎧だ\n戦闘中には不利益な行動はしない",
+      "before": "\\>克莉亚：这家伙和其他寄生虫不同，\n是能与宿主构建共存关系的生物铠甲。\n战斗中不会采取不利行动。",
+      "after": "\\>克莉亚\n这家伙和其他寄生虫不同，\n是能与宿主构建共存关系的生物铠甲。\n战斗中不会采取不利行动。",
+      "before_metrics": {
+        "max_cells": 34,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          32,
+          34,
+          24
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 34,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          6,
+          24,
+          34,
+          24
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1157.po#83",
+      "file": "Map1157.po",
+      "block": 83,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\n性能面の話をすると\n出血や捕獲、気絶、吸収、粘液…\nこの辺を無効化できるな",
+      "before": "\\>克莉亚：说到性能方面，出血、捕获、昏\n迷、\n吸收、黏液……这些都能无效化。",
+      "after": "\\>克莉亚\n说到性能方面，出血、捕获、昏\n迷、\n吸收、黏液……这些都能无效化。",
+      "before_metrics": {
+        "max_cells": 36,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          36,
+          4,
+          28
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 28,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          6,
+          28,
+          4,
+          28
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1157.po#84",
+      "file": "Map1157.po",
+      "block": 84,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\n浅い水場での戦闘もこなせるぞ\n動きを阻害しないからな",
+      "before": "\\>克莉亚：在浅水区战斗也能应付哦，\n因为它不会妨碍行动。",
+      "after": "\\>克莉亚\n在浅水区战斗也能应付哦，\n因为它不会妨碍行动。",
+      "before_metrics": {
+        "max_cells": 32,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          32,
+          20
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 24,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          24,
+          20
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1157.po#85",
+      "file": "Map1157.po",
+      "block": 85,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nそして何より他の寄生虫からの\n寄生行動を大半無力化できるッ！\n…完璧にはムリだけどな",
+      "before": "\\>克莉亚：而且最重要的是，\n能大半无力化来自其他寄生虫的寄生行动！\n……\n虽然没法做到完美。",
+      "after": "\\>克莉亚\n而且最重要的是，\n能大半无力化来自其他寄生虫的寄生行动！\n……\n虽然没法做到完美。",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          24,
+          38,
+          2,
+          18
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 38,
+        "lines": 5,
+        "pages": 2,
+        "line_cells": [
+          6,
+          16,
+          38,
+          2,
+          18
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": [
+        "line_start_ellipsis"
+      ]
+    },
+    {
+      "id": "Map1157.po#86",
+      "file": "Map1157.po",
+      "block": 86,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\n見た目は…その…アレなんだが…\nとにかく使える装備には仕上がってるッ！",
+      "before": "\\>克莉亚：外观嘛……那个……是那样啦……\n总之已经做成一件能用的装备了！",
+      "after": "\\>克莉亚\n外观嘛……那个……是那样啦……\n总之已经做成一件能用的装备了！",
+      "before_metrics": {
+        "max_cells": 32,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          32,
+          30
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 30,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          24,
+          30
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1157.po#88",
+      "file": "Map1157.po",
+      "block": 88,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nそりゃ…共生だからな…その…ナンだ…\n適度に\"エサ\"を与える必要があるッ！",
+      "before": "\\>克莉亚：那当然……因为要共生嘛……那个……\n怎么说呢……需要适度给它「饵料」！",
+      "after": "\\>克莉亚\n那当然……因为要共生嘛……那个……\n怎么说呢……需要适度给它「饵料」！",
+      "before_metrics": {
+        "max_cells": 36,
+        "lines": 2,
+        "pages": 1,
+        "line_cells": [
+          36,
+          32
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 32,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          6,
+          28,
+          32
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": []
+    },
+    {
+      "id": "Map1157.po#89",
+      "file": "Map1157.po",
+      "block": 89,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\nあ、着ている間は\"粗相\"があっても\nコイツの\"エサ\"になるのはメリットか…？",
+      "before": "\\>克莉亚：啊，穿着期间就算有「失禁」，\n也会成为这家伙的「饵料」，这算是优点吗\n……？",
+      "after": "\\>克莉亚\n啊，穿着期间就算有「失禁」，\n也会成为这家伙的「饵料」，这算是优点吗\n……？",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          36,
+          38,
+          4
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 38,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          6,
+          28,
+          38,
+          4
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": [
+        "line_start_ellipsis"
+      ]
+    },
+    {
+      "id": "Map1157.po#91",
+      "file": "Map1157.po",
+      "block": 91,
+      "ctx": "",
+      "face": "kぬくりあ",
+      "categories": [
+        "speaker_colon_merge"
+      ],
+      "rules": [
+        "restore_speaker_newline"
+      ],
+      "msgid": "\\>クリア\n言うて元が元だからな…\nまぁ一種のメンテと思って愉しんで…\\|\\.\\^",
+      "before": "\\>克莉亚：话虽如此，原本的底子就是那样嘛\n……嘛，\n就当是一种维护，愉快地享受吧…\\|\\.\\^",
+      "after": "\\>克莉亚\n话虽如此，原本的底子就是那样嘛\n……嘛，\n就当是一种维护，愉快地享受吧…\\|\\.\\^",
+      "before_metrics": {
+        "max_cells": 38,
+        "lines": 3,
+        "pages": 1,
+        "line_cells": [
+          38,
+          6,
+          29
+        ]
+      },
+      "after_metrics": {
+        "max_cells": 30,
+        "lines": 4,
+        "pages": 1,
+        "line_cells": [
+          6,
+          30,
+          6,
+          29
+        ]
+      },
+      "issues_before": [
+        "speaker_colon_merge"
+      ],
+      "issues_after": [
+        "line_start_ellipsis"
+      ]
+    }
+  ]
+}
