@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -12,14 +12,45 @@ msgstr ""
 "Plural-Forms: \n"
 "X-CreatedBy: LcfTrans\n"
 
+
+
+
+
+
+
+
+
 #. ID 12, Page 2, Line 4, Pos (9,9)
 msgid "錆びた鍵を使って扉を開けた。"
 msgstr "使用生锈的钥匙打开了门。"
+
+
+
+
+
+
+
+
 
 #. ID 12, Page 2, Line 18, Pos (9,9)
 msgid "扉には鍵がかかっているようだ。"
 msgstr "门好像锁着。"
 
+
+
+
+
+
+
+
+
 #. ID 14, Page 2, Line 3, Pos (10,7)
 msgid "銀縁眼鏡を手に入れた。"
 msgstr "获得了银边眼镜。"
+
+
+
+
+
+msgid "ショートカット…嗚呼、甘美な響き…"
+msgstr "捷径……啊啊，多么甜美的字眼……"

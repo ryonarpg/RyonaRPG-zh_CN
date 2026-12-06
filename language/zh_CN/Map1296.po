@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -12,6 +12,19 @@ msgstr ""
 "Plural-Forms: \n"
 "X-CreatedBy: LcfTrans\n"
 
+
+
+
+
 #. ID 35, Page 2, Line 3, Pos (7,4)
 msgid "ガマの油を手に入れた。"
 msgstr "获得了蟾蜍油。"
+
+msgid ""
+"海賊はなんかこうカッコよく描かれること\n"
+"あるけど、なんで山賊はヒャッハー一色\n"
+"なんすかね？"
+msgstr ""
+"海盗有时还会被描写得很帅气，\n"
+"为什么山贼就清一色是\n"
+"「呀哈——」这种形象呢？"

@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -12,9 +12,17 @@ msgstr ""
 "Plural-Forms: \n"
 "X-CreatedBy: LcfTrans\n"
 
+
+
+
+
 #. ID 48, Page 2, Line 4, Pos (28,9)
 msgid "………"
 msgstr "………"
+
+
+
+
 
 #. ID 48, Page 2, Line 8, Pos (28,9)
 msgid ""
@@ -23,3 +31,10 @@ msgid ""
 msgstr ""
 "＊看起来是自动人偶\n"
 "　但像睡着了一样纹丝不动"
+
+msgid ""
+"土に根をおろし、風と共に生きよう。\n"
+"種と共に冬を越え、鳥と共に春をうたおう。"
+msgstr ""
+"扎根于大地，与风同行。\n"
+"与种子一同越冬，与鸟儿一同歌颂春天。"

@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME\n"
+"Language-Team: \n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: EasyRPG\n"
+
+
+
+
+
+
+msgid ""
+"和の雰囲気、好き。\n"
+"こういう寄り道、好き。"
+msgstr ""
+"日式的氛围，喜欢。\n"
+"这样的绕路，喜欢。"

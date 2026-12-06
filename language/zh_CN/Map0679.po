@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -12,6 +12,10 @@ msgstr ""
 "Plural-Forms: \n"
 "X-CreatedBy: LcfTrans\n"
 
+
+
+
+
 #. ID 36, Page 2, Line 4, Pos (17,11)
 #. Contains choice at line 2 (2 options)
 #. ID 37, Page 2, Line 4, Pos (4,21)
@@ -24,6 +28,10 @@ msgstr ""
 #. Contains choice at line 2 (2 options)
 msgid "＊[地下牢獄看守の鍵]を使いますか？"
 msgstr "＊要使用[地下牢狱看守钥匙]吗？"
+
+
+
+
 
 #. ID 36, Page 2, Line 5, Pos (17,11)
 #. Choice (2 options, embedded in a message)
@@ -48,6 +56,10 @@ msgstr ""
 "是\n"
 "否"
 
+
+
+
+
 #. ID 36, Page 2, Line 26, Pos (17,11)
 msgid ""
 "見習い戦士アマンダ\n"
@@ -57,6 +69,10 @@ msgstr ""
 "见习战士阿曼达\n"
 "「不、不要，求求你，别走！\n"
 "　救救我……请救救我！　不要啊啊！？」"
+
+
+
+
 
 #. ID 36, Page 2, Line 46, Pos (17,11)
 #. ID 37, Page 2, Line 34, Pos (4,21)
@@ -68,6 +84,10 @@ msgstr ""
 msgid "＊鍵が掛かっている"
 msgstr "＊锁着"
 
+
+
+
+
 #. ID 46, Page 2, Line 3, Pos (22,4)
 msgid ""
 "見習い戦士アマンダ\n"
@@ -78,14 +98,26 @@ msgstr ""
 "「啊……是你！　来得正好！\n"
 "　快帮我解开这个束缚！　应该很容易就能解开！」"
 
+
+
+
+
 #. ID 46, Page 2, Line 6, Pos (22,4)
 #. Contains choice at line 2 (2 options)
 msgid "＊助けますか？"
 msgstr "＊要救吗？"
 
+
+
+
+
 #. ID 46, Page 2, Line 15, Pos (22,4)
 msgid "＊拘束を解いた！"
 msgstr "＊解开了束缚！"
+
+
+
+
 
 #. ID 46, Page 2, Line 20, Pos (22,4)
 msgid ""
@@ -94,6 +126,10 @@ msgid ""
 msgstr ""
 "见习战士阿曼达\n"
 "「哈、哈啊……得、得救了……」"
+
+
+
+
 
 #. ID 46, Page 2, Line 22, Pos (22,4)
 msgid ""
@@ -106,6 +142,10 @@ msgstr ""
 "　跟我说什么要把我束缚在这种地方直到死，\n"
 "　我真的以为完蛋了，明明我连恋爱都还没谈过」"
 
+
+
+
+
 #. ID 46, Page 2, Line 25, Pos (22,4)
 msgid ""
 "「ほんと散々よ……\n"
@@ -113,6 +153,10 @@ msgid ""
 msgstr ""
 "「真是糟透了……\n"
 "　想赶紧回去泡个热水澡……」"
+
+
+
+
 
 #. ID 46, Page 2, Line 32, Pos (22,4)
 msgid ""
@@ -124,6 +168,10 @@ msgstr ""
 "　他们丢下在前线撑着的我逃跑，结果全员被抓，\n"
 "　这不是傻吗！？」"
 
+
+
+
+
 #. ID 46, Page 2, Line 35, Pos (22,4)
 msgid ""
 "「まあ……もし見かけたら助けてあげて？\n"
@@ -131,6 +179,10 @@ msgid ""
 msgstr ""
 "「算了……如果你看到他们就帮帮他们？\n"
 "　我已经不想管了」"
+
+
+
+
 
 #. ID 46, Page 2, Line 44, Pos (22,4)
 msgid ""
@@ -142,10 +194,18 @@ msgstr ""
 "「哈……你、你在说什么啊！\n"
 "　快救我啊！　救我！」"
 
+
+
+
+
 #. ID 46, Page 2, Line 47, Pos (22,4)
 #. Contains choice at line 2 (3 options)
 msgid "助けますか？"
 msgstr "要救吗？"
+
+
+
+
 
 #. ID 46, Page 2, Line 48, Pos (22,4)
 #. Choice (3 options, embedded in a message)
@@ -158,6 +218,10 @@ msgstr ""
 "你的说法是不是不对？\n"
 "无视"
 
+
+
+
+
 #. ID 46, Page 2, Line 53, Pos (22,4)
 msgid ""
 "見習い戦士アマンダ\n"
@@ -165,6 +229,10 @@ msgid ""
 msgstr ""
 "见习战士阿曼达\n"
 "「哈啊…？你…在说什么？」"
+
+
+
+
 
 #. ID 46, Page 2, Line 57, Pos (22,4)
 #. ID 46, Page 2, Line 74, Pos (22,4)
@@ -175,6 +243,10 @@ msgid ""
 msgstr ""
 "见习战士阿曼达\n"
 "「等等！别走啊！！」"
+
+
+
+
 
 #. ID 46, Page 2, Line 63, Pos (22,4)
 #. Choice (3 options)
@@ -187,6 +259,10 @@ msgstr ""
 "不是该说「哈啊？」吧？\n"
 "无视"
 
+
+
+
+
 #. ID 46, Page 2, Line 68, Pos (22,4)
 msgid ""
 "見習い戦士アマンダ\n"
@@ -195,6 +271,10 @@ msgstr ""
 "见习战士阿曼达\n"
 "「啊…」"
 
+
+
+
+
 #. ID 46, Page 2, Line 70, Pos (22,4)
 msgid ""
 "「お…お願いします…。\n"
@@ -202,6 +282,10 @@ msgid ""
 msgstr ""
 "「求…求求你了…。\n"
 "　请解开…我的束缚」"
+
+
+
+
 
 #. ID 46, Page 2, Line 80, Pos (22,4)
 #. Choice (3 options)
@@ -214,6 +298,10 @@ msgstr ""
 "要加上\\n[\\v[6]]大人这个称呼\n"
 "无视"
 
+
+
+
+
 #. ID 46, Page 2, Line 85, Pos (22,4)
 msgid ""
 "見習い戦士アマンダ\n"
@@ -224,6 +312,10 @@ msgstr ""
 "见习战士阿曼达\n"
 "「求…求你了请解开…我的束缚\\n[\\v[6]]大人…」"
 
+
+
+
+
 #. ID 46, Page 2, Line 97, Pos (22,4)
 #. Choice (2 options)
 msgid ""
@@ -233,6 +325,10 @@ msgstr ""
 "呵呵呵…真乖\n"
 "不～行，我才不救你♪"
 
+
+
+
+
 #. ID 46, Page 2, Line 103, Pos (22,4)
 msgid ""
 "見習い戦士アマンダ\n"
@@ -240,6 +336,10 @@ msgid ""
 msgstr ""
 "见习战士阿曼达\n"
 "「诶？！为…为什么？！」"
+
+
+
+
 
 #. ID 46, Page 2, Line 105, Pos (22,4)
 msgid ""
@@ -252,6 +352,10 @@ msgstr ""
 "　你有什么不满的！\n"
 "　抽噎…呜呜…」"
 
+
+
+
+
 #. ID 46, Page 2, Line 112, Pos (22,4)
 msgid ""
 "強気そうな女の子の泣いている姿が\n"
@@ -260,11 +364,19 @@ msgstr ""
 "看似要强的女孩哭泣的模样\\n[\\v[6]]的施虐心被挑\n"
 "起了…"
 
+
+
+
+
 #. ID 46, Page 2, Line 118, Pos (22,4)
 msgid ""
 "満足感を得た\\n[\\v[6]]は繋がれた女戦士\n"
 "を助けてあげることにした"
 msgstr "获得满足感的\\n[\\v[6]]决定救救被绑住的女战士"
+
+
+
+
 
 #. ID 46, Page 3, Line 3, Pos (22,4)
 msgid ""
@@ -272,11 +384,19 @@ msgid ""
 "　舌ヲ噛ミ　自殺ス"
 msgstr "＊被处以禁锢刑的囚犯　　咬舌　自杀"
 
+
+
+
+
 #. ID 46, Page 3, Line 5, Pos (22,4)
 msgid ""
 "＊関係者及ビ　担当看守ニハ\n"
 "　訓告ノウエ　処罰ヲ　課ス"
 msgstr "＊对相关人员及　负责看守　给予训告后　处以处罚"
+
+
+
+
 
 #. ID 47, Page 2, Line 3, Pos (33,4)
 #. ID 48, Page 2, Line 3, Pos (47,19)
@@ -288,6 +408,10 @@ msgstr ""
 "＊……是腐败的尸体\n"
 "　大概很久以前就断气了"
 
+
+
+
+
 #. ID 57, Page 2, Line 4, Pos (17,45)
 #. Contains choice at line 2 (2 options)
 #. ID 58, Page 2, Line 4, Pos (18,25)
@@ -295,9 +419,17 @@ msgstr ""
 msgid "＊[地下牢獄の鍵]を使いますか？"
 msgstr "＊要使用[地下牢狱钥匙]吗？"
 
+
+
+
+
 #. ID 61, Page 2, Line 3, Pos (13,32)
 msgid "＊冒険者のようだ"
 msgstr "＊看来是冒险者"
+
+
+
+
 
 #. ID 61, Page 2, Line 4, Pos (13,32)
 msgid ""
@@ -306,6 +438,10 @@ msgid ""
 msgstr ""
 "＊是被拷问过吧……\n"
 "　皮肤裂开，连骨头都露出来了"
+
+
+
+
 
 #. ID 61, Page 2, Line 6, Pos (13,32)
 msgid ""
@@ -317,16 +453,31 @@ msgstr ""
 "　肠子向外翻出……\n"
 "　似乎还有微弱呼吸，但已无计可施"
 
+
+
+
+
 #. ID 64, Page 2, Line 3, Pos (15,34)
 msgid "＊血塗れのレンチやニッパーといった工具類だ"
 msgstr "＊是沾满血的扳手、钳子之类的工具"
 
+
+
+
+
 #. ID 66, Page 2, Line 3, Pos (20,31)
 msgid "＊血で濡れた書類だ"
 msgstr "＊是被血浸湿的文件"
+
+
+
+
 
 #. ID 66, Page 2, Line 10, Pos (20,31)
 msgid ""
 "＊拷問執行ニヨリ　罪人死亡ス\n"
 "　棺桶ノ庫出ヲ　願イタシ"
 msgstr "＊因执行拷问　罪人死亡　恳请将棺材出库"
+
+msgid "箱ってだけで牢屋入れるのはよくないよ。"
+msgstr "光因为是宝箱就把我关进牢房是不对的。"

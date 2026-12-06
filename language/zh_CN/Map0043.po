@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -12,16 +12,40 @@ msgstr ""
 "Plural-Forms: \n"
 "X-CreatedBy: LcfTrans\n"
 
+
+
+
+
+
+
+
+
 #. ID 12, Page 2, Line 2, Pos (7,6)
 #. ChangeHeroName (Actor 115)
 msgctxt "actors.name"
 msgid "end:蟲毒苗床"
 msgstr "end:虫毒苗床"
 
+
+
+
+
+
+
+
+
 #. ID 18, Page 2, Line 3, Pos (8,14)
 #. Contains choice at line 2 (2 options)
 msgid "このダンジョンから出ますか？"
 msgstr "要离开这个迷宫吗？"
+
+
+
+
+
+
+
+
 
 #. ID 18, Page 2, Line 4, Pos (8,14)
 #. Choice (2 options, embedded in a message)
@@ -32,10 +56,26 @@ msgstr ""
 "是\n"
 "否"
 
+
+
+
+
+
+
+
+
 #. ID 22, Page 2, Line 3, Pos (10,2)
 #. Contains choice at line 2 (2 options)
 msgid "ここで釣りができそうだ。"
 msgstr "好像可以在这里钓鱼。"
+
+
+
+
+
+
+
+
 
 #. ID 22, Page 2, Line 10, Pos (10,2)
 #. Choice (2 options, embedded in a message)
@@ -46,10 +86,41 @@ msgstr ""
 "钓鱼\n"
 "现在不是做这种事的时候！"
 
+
+
+
+
+
+
+
+
 #. ID 22, Page 2, Line 29, Pos (10,2)
 msgid "釣り竿を装備していない。"
 msgstr "没有装备钓竿。"
 
+
+
+
+
+
+
+
+
 #. ID 22, Page 2, Line 39, Pos (10,2)
 msgid "釣りを始めた。"
 msgstr "开始钓鱼了。"
+
+
+
+
+
+msgid ""
+"ここだけ簡単すぎないかって？\n"
+"ここのダンジョン\n"
+"仕様が理解しきれなかったんだ・・・\n"
+"ごめんね。"
+msgstr ""
+"问这里是不是太简单了？\n"
+"这里的迷宫\n"
+"机制没能完全理解透彻……\n"
+"抱歉啦。"

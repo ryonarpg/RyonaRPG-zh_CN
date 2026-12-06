@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -12,15 +12,27 @@ msgstr ""
 "Plural-Forms: \n"
 "X-CreatedBy: LcfTrans\n"
 
+
+
+
+
 #. ID 23, Page 4, Line 9, Pos (2,6)
 #. ID 23, Page 4, Line 60, Pos (2,6)
 msgid "その先には行けないよ！"
 msgstr "不能再往前走了哦！"
 
+
+
+
+
 #. ID 25, Page 1, Line 8, Pos (83,0)
 #. ID 25, Page 3, Line 3, Pos (83,0)
 msgid "一仕事終えて飲む酒はうめぇな。"
 msgstr "干完活后喝的酒真好喝啊。"
+
+
+
+
 
 #. ID 25, Page 2, Line 3, Pos (83,0)
 msgid ""
@@ -29,6 +41,10 @@ msgid ""
 msgstr ""
 "嗯，那边的姑娘，你是冒险者吧？\n"
 "而且我看你还挺有本事。"
+
+
+
+
 
 #. ID 25, Page 2, Line 5, Pos (83,0)
 msgid ""
@@ -39,6 +55,10 @@ msgstr ""
 "我知道。我也是同行嘛。\\.\\.以你这种水平，\n"
 "钱应该也带了不少吧？请我喝一杯吧。"
 
+
+
+
+
 #. ID 25, Page 2, Line 11, Pos (83,0)
 #. Choice (2 options)
 msgid ""
@@ -48,9 +68,17 @@ msgstr ""
 "请客\n"
 "不要"
 
+
+
+
+
 #. ID 25, Page 2, Line 14, Pos (83,0)
 msgid "おっマジで奢ってくれるのか。サンキュー！"
 msgstr "哦，真的请我？谢啦！"
+
+
+
+
 
 #. ID 25, Page 2, Line 16, Pos (83,0)
 msgid ""
@@ -61,13 +89,25 @@ msgstr ""
 "……不过就这么点可不够酒钱啊。\n"
 "没想到你没什么钱啊。算了，剩下的我自己出。"
 
+
+
+
+
 #. ID 25, Page 2, Line 25, Pos (83,0)
 msgid "ｺﾞｸ\\.ｺﾞｸ\\.\\."
 msgstr "咕嘟\\.咕嘟\\.\\."
 
+
+
+
+
 #. ID 25, Page 2, Line 26, Pos (83,0)
 msgid "んほぉ～このビールたまんねぇ～"
 msgstr "嗯哼～这啤酒真让人受不了～"
+
+
+
+
 
 #. ID 25, Page 2, Line 27, Pos (83,0)
 msgid ""
@@ -76,6 +116,10 @@ msgid ""
 msgstr ""
 "哎呀，姐姐真大方。对了，作为酒的谢礼，\n"
 "我告诉你个好情报吧。"
+
+
+
+
 
 #. ID 25, Page 2, Line 29, Pos (83,0)
 msgid ""
@@ -88,6 +132,10 @@ msgstr ""
 "好像有一座几乎没被人动过的遗迹哦？\n"
 "我只是听别人说的，详细情况不知道……"
 
+
+
+
+
 #. ID 25, Page 2, Line 33, Pos (83,0)
 msgid ""
 "まぁ場所は分かるぜ。\n"
@@ -97,15 +145,27 @@ msgstr ""
 "不过我知道地方。当时在地图上记下来了。\n"
 "也告诉你吧。"
 
+
+
+
+
 #. ID 25, Page 2, Line 41, Pos (83,0)
 msgid ""
 "\n"
 "ワールドマップに目印を付けてもらった。"
 msgstr "世界地图上已添加了标记。"
 
+
+
+
+
 #. ID 25, Page 2, Line 48, Pos (83,0)
 msgid "◆ローメイの遺跡　の情報を得た！"
 msgstr "◆获得了洛梅遗迹　的信息！"
+
+
+
+
 
 #. ID 25, Page 2, Line 53, Pos (83,0)
 msgid ""
@@ -115,6 +175,10 @@ msgid ""
 msgstr ""
 "我想起那家伙说过的话，\n"
 "那座遗迹每次进去内部构造都会变化哦。"
+
+
+
+
 
 #. ID 25, Page 2, Line 56, Pos (83,0)
 msgid ""
@@ -126,16 +190,28 @@ msgstr ""
 "但听说古代遗迹中这种不可思议的东西并不少，\n"
 "要去的话姐姐也最好多加小心。"
 
+
+
+
+
 #. ID 25, Page 2, Line 62, Pos (83,0)
 msgid ""
 "へっ、酒代程度も惜しむようじゃ\n"
 "見込み違いだったかな。"
 msgstr "哼，连点酒钱都舍不得，看来我看错人了。"
 
+
+
+
+
 #. ID 29, Page 2, Line 3, Pos (42,43)
 #. Contains choice at line 2 (2 options)
 msgid "このダンジョンから出ますか？"
 msgstr "要离开这个地下城吗？"
+
+
+
+
 
 #. ID 29, Page 2, Line 4, Pos (42,43)
 #. Choice (2 options, embedded in a message)
@@ -148,11 +224,19 @@ msgstr ""
 "是\n"
 "否"
 
+
+
+
+
 #. ID 42, Page 3, Line 3, Pos (35,18)
 msgid ""
 " デバッグ用イベント\n"
 "緊急回避習得"
 msgstr " 调试用事件 紧急回避习得"
+
+
+
+
 
 #. ID 44, Page 3, Line 3, Pos (38,18)
 msgid ""
@@ -166,11 +250,19 @@ msgstr ""
 "\n"
 "※地下城的重新生成不在此处进行。"
 
+
+
+
+
 #. ID 46, Page 3, Line 3, Pos (46,18)
 msgid ""
 " デバッグ用イベント\n"
 "マップ移動"
 msgstr " 调试用事件 地图移动"
+
+
+
+
 
 #. ID 46, Page 3, Line 11, Pos (46,18)
 msgid ""
@@ -180,9 +272,17 @@ msgstr ""
 "◆ 按0切换模式\n"
 "当前模式：按地图ID(后两位)移动"
 
+
+
+
+
 #. ID 46, Page 3, Line 25, Pos (46,18)
 msgid "許容されるマップIDは1-20"
 msgstr "允许的地图ID为1-20"
+
+
+
+
 
 #. ID 46, Page 3, Line 50, Pos (46,18)
 msgid ""
@@ -192,9 +292,17 @@ msgstr ""
 "◆ 按0切换模式\n"
 "当前模式：按地下城内坐标移动"
 
+
+
+
+
 #. ID 46, Page 3, Line 64, Pos (46,18)
 msgid "許容される座標は1-21"
 msgstr "允许的坐标为1-21"
+
+
+
+
 
 #. ID 48, Page 3, Line 3, Pos (49,18)
 msgid ""
@@ -202,9 +310,17 @@ msgid ""
 "移動速度変更"
 msgstr " 调试用事件 移动速度变更"
 
+
+
+
+
 #. ID 48, Page 3, Line 5, Pos (49,18)
 msgid "移動速度を入力してください。"
 msgstr "请输入移动速度。"
+
+
+
+
 
 #. ID 57, Page 3, Line 3, Pos (65,15)
 msgid ""
@@ -212,11 +328,19 @@ msgid ""
 "迷路を再生成します。"
 msgstr "　调试用事件 重新生成迷宫。"
 
+
+
+
+
 #. ID 99, Page 4, Line 2, Pos (84,0)
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "ブラオマーマン"
 msgstr "布拉欧人鱼"
+
+
+
+
 
 #. ID 99, Page 4, Line 7, Pos (84,0)
 #. ChangeHeroName (Actor 101)
@@ -224,11 +348,19 @@ msgctxt "actors.name"
 msgid "ロートマーマン"
 msgstr "罗特人鱼"
 
+
+
+
+
 #. ID 99, Page 4, Line 12, Pos (84,0)
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "マーメイドアズール"
 msgstr "蔚蓝人鱼"
+
+
+
+
 
 #. ID 99, Page 4, Line 17, Pos (84,0)
 #. ChangeHeroName (Actor 101)
@@ -236,11 +368,19 @@ msgctxt "actors.name"
 msgid "マーメイドロッソ"
 msgstr "赤红人鱼"
 
+
+
+
+
 #. ID 99, Page 4, Line 22, Pos (84,0)
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "ロサードクラブ"
 msgstr "罗萨德蟹"
+
+
+
+
 
 #. ID 99, Page 4, Line 27, Pos (84,0)
 #. ChangeHeroName (Actor 101)
@@ -248,11 +388,19 @@ msgctxt "actors.name"
 msgid "テンタクルマローネ"
 msgstr "触手马罗内"
 
+
+
+
+
 #. ID 99, Page 4, Line 32, Pos (84,0)
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "闇の化身"
 msgstr "暗之化身"
+
+
+
+
 
 #. ID 99, Page 4, Line 37, Pos (84,0)
 #. ChangeHeroName (Actor 101)
@@ -260,11 +408,19 @@ msgctxt "actors.name"
 msgid "メイズゴブリン"
 msgstr "迷宫哥布林"
 
+
+
+
+
 #. ID 99, Page 4, Line 42, Pos (84,0)
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "生きた影"
 msgstr "活影"
+
+
+
+
 
 #. ID 99, Page 4, Line 47, Pos (84,0)
 #. ChangeHeroName (Actor 101)
@@ -272,11 +428,19 @@ msgctxt "actors.name"
 msgid "アクアスライム"
 msgstr "水史莱姆"
 
+
+
+
+
 #. ID 99, Page 4, Line 52, Pos (84,0)
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "怨嗟の炎"
 msgstr "怨嗟之炎"
+
+
+
+
 
 #. ID 99, Page 4, Line 57, Pos (84,0)
 #. ChangeHeroName (Actor 101)
@@ -284,11 +448,19 @@ msgctxt "actors.name"
 msgid "フレッシュゴーレム"
 msgstr "血肉魔像"
 
+
+
+
+
 #. ID 99, Page 4, Line 62, Pos (84,0)
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "はずれミミック"
 msgstr "落空宝箱怪"
+
+
+
+
 
 #. ID 99, Page 4, Line 67, Pos (84,0)
 #. ChangeHeroName (Actor 101)
@@ -296,11 +468,19 @@ msgctxt "actors.name"
 msgid "リーパー"
 msgstr "梦貘人"
 
+
+
+
+
 #. ID 99, Page 4, Line 72, Pos (84,0)
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "アフリット"
 msgstr "伊夫利特"
+
+
+
+
 
 #. ID 99, Page 4, Line 77, Pos (84,0)
 #. ChangeHeroName (Actor 101)
@@ -308,11 +488,19 @@ msgctxt "actors.name"
 msgid "シベル"
 msgstr "西贝尔"
 
+
+
+
+
 #. ID 99, Page 4, Line 82, Pos (84,0)
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "邪龍の石像"
 msgstr "邪龙石像"
+
+
+
+
 
 #. ID 99, Page 4, Line 87, Pos (84,0)
 #. ChangeHeroName (Actor 101)
@@ -320,11 +508,19 @@ msgctxt "actors.name"
 msgid "邪龍の使い"
 msgstr "邪龙使者"
 
+
+
+
+
 #. ID 99, Page 4, Line 92, Pos (84,0)
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "ビオレータ"
 msgstr "维奥莱塔"
+
+
+
+
 
 #. ID 99, Page 5, Line 2, Pos (84,0)
 #. ChangeHeroName (Actor 101)
@@ -332,11 +528,19 @@ msgctxt "actors.name"
 msgid "蒼い宝玉"
 msgstr "苍蓝宝玉"
 
+
+
+
+
 #. ID 99, Page 5, Line 7, Pos (84,0)
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "風化した石板"
 msgstr "风化的石板"
+
+
+
+
 
 #. ID 99, Page 5, Line 12, Pos (84,0)
 #. ChangeHeroName (Actor 101)
@@ -344,40 +548,87 @@ msgctxt "actors.name"
 msgid "読めない石板"
 msgstr "无法解读的石板"
 
+
+
+
+
 #. ID 99, Page 5, Line 17, Pos (84,0)
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "魔法の硬貨"
 msgstr "魔法硬币"
 
+
+
+
+
 #. ID 99, Page 6, Line 7, Pos (84,0)
 msgid "プヨプヨした舌ざわり………"
 msgstr "软弹弹的舌感………"
+
+
+
+
 
 #. ID 99, Page 6, Line 22, Pos (84,0)
 msgid "耳たぶの味………"
 msgstr "耳垂的味道………"
 
+
+
+
+
 #. ID 99, Page 6, Line 42, Pos (84,0)
 msgid "すえた香り………"
 msgstr "发馊的气味………"
+
+
+
+
 
 #. ID 99, Page 6, Line 57, Pos (84,0)
 msgid "\\n[\\v[6]]は死にたくなった………"
 msgstr "\\n[\\v[6]]想死了………"
 
+
+
+
+
 #. ID 99, Page 6, Line 79, Pos (84,0)
 msgid "ヒルが背筋を這いあがるような快感………"
 msgstr "就像水蛭沿着脊背爬上来般的快感………"
+
+
+
+
 
 #. ID 99, Page 6, Line 92, Pos (84,0)
 msgid "目の前を走るピンクの豚………"
 msgstr "在眼前跑过的粉色猪………"
 
+
+
+
+
 #. ID 99, Page 6, Line 102, Pos (84,0)
 msgid "歯が紫に染まって一本一本抜けていくような気分………"
 msgstr "感觉牙齿被染成紫色，一颗接一颗脱落………"
 
+
+
+
+
 #. ID 99, Page 6, Line 128, Pos (84,0)
 msgid "酸いモノが\\n[\\v[6]]の口いっぱいにこみあげてきた………"
 msgstr "酸涩的东西涌满了\\n[\\v[6]]的口腔………"
+
+msgid ""
+"ほんとはさ　わしの出番もっとダンジョンの奥だったの\n"
+"でも　魔法の硬化入りの箱と紛らわしいってんで\n"
+"こっちにお引越ししたってわけ\n"
+"手抜きじゃないのよ"
+msgstr ""
+"其实呢　我的出场原本在迷宫更深处\n"
+"不过　因为容易和装魔法硬化的箱子混淆\n"
+"所以才搬家到这边来的\n"
+"才不是偷懒哦"

@@ -1,0 +1,23 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GAME_NAME\n"
+"Language-Team: \n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: EasyRPG\n"
+
+
+
+
+
+
+msgid ""
+"こういうところの温泉ってさ\n"
+"入ったらもう出れんよね。\n"
+"わしがいい例だでな。"
+msgstr ""
+"这种地方的温泉啊\n"
+"一旦泡进去就出不来了呢。\n"
+"老夫就是个好例子。"

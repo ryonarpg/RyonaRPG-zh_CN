@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -12,6 +12,21 @@ msgstr ""
 "Plural-Forms: \n"
 "X-CreatedBy: LcfTrans\n"
 
+
+
+
+
 #. ID 146, Page 2, Line 4, Pos (44,16)
 msgid "エリクサーを手に入れた。"
 msgstr "获得了万灵药。"
+
+msgid ""
+"たまには隅っこで暮らしたくなるのさ。\n"
+"\n"
+"ピラミッドは大きなエリア毎に箱があるぜ。\n"
+"俺を含めて3個だな。"
+msgstr ""
+"偶尔也会想在角落里生活嘛。\n"
+"\n"
+"金字塔每个大区域都有宝箱哦。\n"
+"算上我一共是3个。"

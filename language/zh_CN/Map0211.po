@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -12,6 +12,29 @@ msgstr ""
 "Plural-Forms: \n"
 "X-CreatedBy: LcfTrans\n"
 
+
+
+
+
+
+
+
+
 #. ID 25, Page 2, Line 7, Pos (2,21)
 msgid "\\V[509]Ｇ手に入れた！"
 msgstr "获得了\\V[509]G！"
+
+
+
+
+
+msgid ""
+"ふう・・・眼福眼福・・・\n"
+"\n"
+"さらにイイ女に開けてもらえて\n"
+"我が生涯に一片の悔いなし・・・！"
+msgstr ""
+"呼……大饱眼福大饱眼福……\n"
+"\n"
+"还能被这么棒的女人打开\n"
+"我这一生已无片刻遗憾……！"
