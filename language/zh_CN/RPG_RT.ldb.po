@@ -19515,7 +19515,7 @@ msgstr "D泳装目录1"
 #. 2020
 msgctxt "items.description"
 msgid "ただでさえあぶない水着をさらに冒険するカタログ"
-msgstr "在原本就危险泳装上更进一步的目录"
+msgstr "在原本就危险的泳装上更进一步的目录"
 
 #. 2021
 msgctxt "items.name"
