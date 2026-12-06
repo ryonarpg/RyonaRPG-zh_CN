@@ -375,19 +375,25 @@ msgstr "人偶（绿）100分"
 msgid ""
 "人形（毒）\n"
 "-200点"
-msgstr "人偶（毒）-200分"
+msgstr ""
+"人偶（毒）\n"
+"-200分"
 
 #. ID 95, Page 1, Line 3, Pos (14,35)
 msgid ""
 "人形（ようかん）\n"
 "-200点"
-msgstr "人偶（羊羹）-200分"
+msgstr ""
+"人偶（羊羹）\n"
+"-200分"
 
 #. ID 96, Page 1, Line 3, Pos (15,35)
 msgid ""
 "人形（怠）\n"
 "-200点"
-msgstr "人偶（怠）-200分"
+msgstr ""
+"人偶（怠）\n"
+"-200分"
 
 #. ID 97, Page 1, Line 3, Pos (14,31)
 msgid ""

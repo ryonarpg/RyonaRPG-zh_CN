@@ -102,7 +102,10 @@ msgid ""
 "私は幸福です。\n"
 "私は幸福です。\n"
 "私は幸福です。グラドス様。"
-msgstr "我很幸福。我很幸福。我很幸福。格拉多斯大人。"
+msgstr ""
+"我很幸福。\n"
+"我很幸福。\n"
+"我很幸福。格拉多斯大人。"
 
 #. ID 17, Page 1, Line 4, Pos (6,3)
 #. Contains choice at line 3 (2 options)
