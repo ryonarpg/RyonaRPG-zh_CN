@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -2502,3 +2502,13 @@ msgstr ""
 #. Contains choice at line 2 (2 options)
 msgid "アイテムとして入手しますか？"
 msgstr "要作为物品获取吗？"
+
+msgid ""
+"全てON\n"
+"全てOFF\n"
+"個別選択(ON\n"
+"OFF逆転)"
+msgstr ""
+"全部ON\n"
+"全部OFF\n"
+"个别选择(ON与OFF反转)"

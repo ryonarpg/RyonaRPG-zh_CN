@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -63,3 +63,22 @@ msgstr ""
 #. Contains choice at line 2 (2 options)
 msgid "[積雪山脈]に入りますか？"
 msgstr "要进入[积雪山脉]吗？"
+
+msgid "どの大陸に降りますか？"
+msgstr "要降落到哪片大陆？"
+
+msgid ""
+"中央大陸\n"
+"東方大陸\n"
+"やめる"
+msgstr ""
+"中央大陆\n"
+"东方大陆\n"
+"取消"
+
+msgid ""
+"飛行船を呼びますか？\n"
+"（航空チケットを1枚消費）"
+msgstr ""
+"要呼叫飞空艇吗？\n"
+"（消耗1张航空券）"

@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -305,3 +305,17 @@ msgstr ""
 #. Contains choice at line 2 (2 options)
 msgid "[古代文明の堰塔]に入りますか？"
 msgstr "要进入[古代文明的堰塔]吗？"
+
+msgid ""
+"上空に上がりますか？\n"
+"（デバッグ：航空チケット不要）"
+msgstr ""
+"要升至高空吗？\n"
+"（调试：无需航空券）"
+
+msgid ""
+"上空に上がりますか？\n"
+"（航空チケットを1枚消費）"
+msgstr ""
+"要升至高空吗？\n"
+"（消耗1张航空券）"

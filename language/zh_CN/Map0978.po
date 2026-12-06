@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -64,3 +64,10 @@ msgid ""
 msgstr ""
 "竭ﾙ!ﾚ[ｵ!\n"
 "隧y=ｻﾛｵKｼ舂M鐱vｵg硺漫!"
+
+msgid ""
+"竭ﾙ!ﾚ[ｵ!\n"
+"隧y=ｻﾛｵKｼ舂M鐱vｵg硺漫!"
+msgstr ""
+"竭ﾙ!ﾚ[ｵ!\n"
+"隧y=ｻﾛｵKｼ舂M鐱vｵg硺漫!"
