@@ -8,7 +8,7 @@
 - 当前 `RPG_RT.ldb` SHA-256：`5bedbdcf2507632a65d4b2bab4d500d0795982f62c5b02f1345a7ed8a7d4c76a`。
 - 翻译版本：`0.1.0`，已发布 GitHub Release。
 - 文本：46,878 条，0 空译；图片覆盖 5,311 项。
-- 当前行宽：硬上限 50 半角单元；0 行 >50，54 行处于 47–50。
+- 当前行宽：硬上限 50 半角单元（0 行 >50）；带 `10130` 头像消息硬上限 **36 半角单元**（0 行 >36）；`items.description` / `skills.description` 严格单行禁 `\n`（0 条多行）。
 - 英文 Classic 参考：`RyonaRPG-classic-en-a8d5ca191a4c.zip`（2026-09-13，Git `a8d5ca191a4c`），**不是本补丁基础版本**。
 
 ## 1. 仓库结构
@@ -29,7 +29,7 @@ compat.json              原版版本与 LDB 哈希
 
 ## 2. 修改译文的正确流程
 
-1. 只改 `language/zh_CN/*.po` 的 `msgstr`；保留 `msgctxt`、`msgid`、注释、BOM 和文件其余结构。
+1. 只改 `language/zh_CN/*.po` 的 `msgstr`；保留 `msgctxt`、`msgid`、注释、BOM 和文件其余结构。所有修改应新建修复/文档分支提交并走 PR，不直接向 `main` 强推。
 2. 不要直接改 LDB/LMU/LMT；游戏数据不在本仓库。
 3. 本地编辑：
 
@@ -39,7 +39,7 @@ python -m pip install -r requirements.txt
 python app.py
 ```
 
-默认读取本仓库 `language/zh_CN`。需要编辑游戏目录副本时设置 `RYONA_LANG_DIR`。
+默认读取本仓库 `language/zh_CN`。需要编辑游戏目录副本时设置 `RYONA_LANG_DIR`。若通过批量脚本直接改写了 `.po` 文件，**必须运行 `po_store.rebuild_index()`** 重建 `tools/localizer/data/index.db`，否则编辑器和 CLI 仍会读取旧缓存。（消息预览 `preview.py` 默认使用 `simsun.ttc` 12px，遇到半角片假名等缺字会自动回退到 `msgothic.ttc` / `msyh.ttc`。）
 
 4. 保存后跑：
 
@@ -56,7 +56,9 @@ python tools/qa/run_all.py
 
 - 0 空译；
 - 0 行 >50 半角单元；
-- 0 行首标点（仅允许 `actors.name` 中源文自带的 2 条拆分片段）；
+- 0 行带 `10130` 头像消息 >36 半角单元（`face_lines>36`；实机第 19 个全角字起会被右边框裁切）；
+- 0 条 `items.description` / `skills.description` 含 `\n`（`multiline_desc`；商店/装备说明栏严格单行，会忽略 `\n` 并裁切超过 50 单元的末尾）；
+- 0 行首标点（含续行起头的全角 `！`/`？`，仅排除 `actors.name` 源文拆分、说话人标题后独立感叹行及纯 `！？` 尖叫行）；
 - 0 跨行断码（行尾 `\`、行尾 `\v`/`\c`/`\n` 后接 `[...]`、`$x` 被换行拆开）；
 - 0 个 `\n`/`\N` 后不接 `[` 的裸角色名代码；
 - 0 个未转义的角色编号文本（`actor_code_literal`，例如把 `\n[102]` 写成 `[102]`）；
@@ -100,6 +102,7 @@ python tools/images/build.py check --game-dir "D:\Games\RyonaRPG" --edb "D:\dump
 `check` 会重新渲染到临时目录并报告 `stale/missing/extra/invalid`；`build` 才会覆盖 `language/zh_CN/Picture/Menu`。`validate` 检查 P 模式、透明色键、尺寸和 manifest。
 
 - 所有菜单 PNG 为 P 模式。透明图索引 0 为透明色键 `(255,156,0)`；全屏不透明图（如 `MN_Main_000000.png`）允许索引 0 为背景色。禁止改成 RGBA。
+- `SimSun` 12px 渲染菜单标签（`gen_menu_labels.py` / `gen_mn_main.py`）需按字形 `bbox` 上边距（`y = -b[1]`）对齐以防切脚；`MN_Sub_000201.png` 需用 `sample_fill_color()` 保留原图灰字「存档」色调；`MN_Main_000001.png` 禁用双冒号与原图残余灰线底。
 - 只有新增/删除图片时才需要更新 `_img_manifest.json`；同名替换不用改。
 - 选人界面 `Picture/Pict_op` 由 `tools/images/charselect_overrides.py` 生成：`Type0-3` 的索引 0 是 `(255,0,0)`，`Noel_text_1/2` 的索引 0 是背景色且整图不透明，必须沿用源 PNG 的调色板。生成后用 `--check` 校验 P 模式、尺寸和索引 0；模拟图输出到 `build/charselect_mock/`。
 - 技能名图 `Picture/SkillName` 由 `tools/images/skillname_overrides.py` 按 `tools/images/skillname_zh.tsv` 生成。原图 `SkillName000` 是空模板；`001-006` 对应列表的 `000-005`，列表 `006` 对应 `SkillName006b`，之后编号一致。`--check` 校验全部输出。
@@ -147,6 +150,16 @@ python tools/deploy_to_game.py --game-dir "D:\Games\RyonaRPG" --with-launcher
 13. 原数据本身完全乱码的书页/邪神语（`docs/PRESERVED_JAPANESE.md` 中的 53 条）不要机器翻译；译文复制原文，并加入 `qa_whitelist.json`，避免产生更差的乱码。
 14. `HP`、`MP`、`EXP`、`LV`、`G` 等常见游戏缩写保留原文，不译成「生命值」「魔法值」等中文；源文本身的日语实词「魔力」「魔法」仍按原意翻译，不要把「魔力」误改成 MP。
 15. 只改 PO 不会自动更新菜单图，`run_all.py` 只检查图片存在、不检查内容是否过期；发布前对受影响的 kind 运行 `python tools/images/build.py check ...`，`stale` 为 0 再打 tag。
+16. **带头像消息实机上限是 36 半角单元（18 全角字）**，不要按 38/40/50 放行；否则第 19 个全角字在 EasyRPG 中会被右边框裁半。
+17. **商店/物品/技能说明（`items.description`、`skills.description`）必须严格单行且 ≤50 半角单元**，禁止包含 `\n`；引擎在原版商店说明栏会忽略 `\n` 并硬裁超出 50 单元的末尾文字。
+18. **保留结构性与呼吸换行，同时绝不跨页溢出**：
+    - 原文 `≤ 4` 行时，译文绝对不能拆成 `> 4` 行（避免意外多出分页）；
+    - 在单页（`≤ 4` 行）放得下的前提下，应保留：独立第 1 行说话人名（`人名\n「台词`）、`\!\n` 按键停顿后的换行、多行奖励/能力列表、标题/日期/错误横幅与正文的分行，以及句间舒适的呼吸换行。
+19. **高频误译/残留坑**：
+    - 半角片假名口癖 `ﾆﾀﾞ`（ニダ）与杂音 `ｻﾞｯ` 不要残留半角/全角浊音符 `ﾞ`/`゛`（如 `尼塔゛`、`萨゛`）；按角色语境译作「的说」或拟声词「滋/滋啦」。
+    - 女性角色对少年主角使用的「ボク」是第二人称「小弟弟」，不是第一人称「我」。
+    - 「窮屈」依语境译为「束手束脚/缺钱受限」或「紧绷」，不要机械直译成社交「拘束」。
+20. **批量改写 `.po` 后必须执行 `po_store.rebuild_index()`**，否则本地 Web 编辑器和 CLI 仍会读取旧的 `index.db` 缓存。
 
 ## 8. 相关文档
 
