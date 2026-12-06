@@ -106,7 +106,9 @@ msgstr ""
 msgid ""
 "この街、とってもあぶないところですね。\n"
 "わたし、身の危険を感じちゃうな。"
-msgstr "这座城市真是非常危险呢。我都感觉到人身危险了。"
+msgstr ""
+"这座城市真是非常危险呢。\n"
+"我都感觉到人身危险了。"
 
 #. ID 87, Page 2, Line 13, Pos (43,29)
 #. Contains choice at line 2 (3 options)

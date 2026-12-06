@@ -36,7 +36,9 @@ msgid ""
 "井戸がある。\n"
 "井戸の内部には水は無く、\n"
 "ロープが１本垂れ下がっている。"
-msgstr "有一口井。井里没有水，只有一根绳索垂下来。"
+msgstr ""
+"有一口井。\n"
+"井里没有水，只有一根绳索垂下来。"
 
 #. ID 48, Page 1, Line 8, Pos (43,8)
 #. Contains choice at line 3 (2 options)

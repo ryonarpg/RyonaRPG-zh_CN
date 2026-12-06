@@ -17,7 +17,9 @@ msgstr ""
 msgid ""
 "この先は屋上だろうか。\n"
 "なにやら強力なプレッシャーを感じる……。"
-msgstr "前方大概是屋顶吧。感觉到某种强大的压迫感……。"
+msgstr ""
+"前方大概是屋顶吧。\n"
+"感觉到某种强大的压迫感……。"
 
 #. ID 71, Page 2, Line 5, Pos (45,20)
 #. Choice (2 options, embedded in a message)

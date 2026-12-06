@@ -743,7 +743,9 @@ msgstr ""
 msgid ""
 "小天使は指で輪っかを作っている。\n"
 "どうやらお金がほしいようだが……"
-msgstr "小天使用手指比了个圆圈。看来她似乎是想要钱……"
+msgstr ""
+"小天使用手指比了个圆圈。\n"
+"看来她似乎是想要钱……"
 
 #. ID 48, Page 2, Line 40, Pos (27,34)
 #. Choice (2 options, embedded in a message)

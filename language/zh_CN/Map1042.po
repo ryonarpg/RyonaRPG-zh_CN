@@ -16,7 +16,9 @@ msgstr ""
 msgid ""
 "チェーンフレイルが入っている。\n"
 "しかし、装備が呪われていて持ち替えられない！"
-msgstr "里面放着链枷。但是，装备被诅咒了，无法替换！"
+msgstr ""
+"里面放着链枷。\n"
+"但是，装备被诅咒了，无法替换！"
 
 #. ID 15, Page 2, Line 15, Pos (9,5)
 #. Contains choice at line 3 (2 options)
