@@ -117270,7 +117270,6 @@ msgstr ""
 "\n"
 "\\c[5]※更改款式需要「贴纸目录1」。"
 
-msgctxt "Choice"
 msgid ""
 "\\>レベル制限\n"
 "\\>どこでもセーブのON\n"
@@ -117283,7 +117282,6 @@ msgstr ""
 "\\>关于妖精的存在\n"
 "\\>沉浸模式"
 
-msgctxt "Choice"
 msgid ""
 "\\>HP\n"
 "MPを回復\n"
@@ -117296,7 +117294,6 @@ msgstr ""
 "\\>完全恢复\n"
 "\\>EX值"
 
-msgctxt "Choice"
 msgid ""
 "\\>戦士タイプ\n"
 "\\>魔法タイプ\n"
@@ -117309,11 +117306,9 @@ msgstr ""
 "\\>魔法战士型\n"
 "\\>其他·隐藏角色"
 
-msgctxt "Choice"
 msgid "\\>\\N[65]"
 msgstr "\\>\\N[65]"
 
-msgctxt "Choice"
 msgid ""
 "\\>HP\n"
 "MP\n"
@@ -117328,7 +117323,6 @@ msgstr ""
 "\\>魔力·精神\n"
 "\\>敌HP"
 
-msgctxt "Choice"
 msgid ""
 "\\>排泄禁止\n"
 "許可\n"
@@ -117337,7 +117331,6 @@ msgstr ""
 "\\>排泄禁止·允许\n"
 "\\>贞操带随机"
 
-msgctxt "Choice"
 msgid ""
 "\\>鎮静剤　　　　　　　x \\v[1]\n"
 "\\>黒い鉱石　　　　　　x \\v[2]\n"
@@ -117349,7 +117342,6 @@ msgstr ""
 "\\>海星　　　　　　　　x \\v[3]\n"
 "\\>瓷砖包　　　　　　　x \\v[4]　(→+确定 下一页"
 
-msgctxt "Choice"
 msgid ""
 "\\>\\n[101](14)メイド服・ミニ\n"
 "\\>\\n[102](15)ちょうちんぶるま\n"
@@ -117360,3 +117352,252 @@ msgstr ""
 "\\>\\n[102](15)灯笼短裤\n"
 "\\>\\n[103](16)洛丽塔礼服\n"
 "\\>\\c[0][第一页（←+确定 上一页）］"
+
+msgid "聖石の欠片"
+msgstr "圣石碎片"
+
+msgid "褪せた聖石"
+msgstr "褪色圣石"
+
+msgid "聖石の欠片【魔杖】"
+msgstr "圣石碎片【魔杖】"
+
+msgid "褪せた聖石【魔杖】"
+msgstr "褪色圣石【魔杖】"
+
+msgid "九鬼正宗"
+msgstr "九鬼正宗"
+
+msgid "日緋色金"
+msgstr "日绯色金"
+
+msgid "飛刃【巫覡】"
+msgstr "飞刃【巫觋】"
+
+msgid "ラピスラズリ"
+msgstr "青金石"
+
+msgid "トルマリン"
+msgstr "碧玺"
+
+msgid "1901ここから固有忍術"
+msgstr "1901从这里开始是固有忍术"
+
+msgid "火遁"
+msgstr "火遁"
+
+msgid "氷遁"
+msgstr "冰遁"
+
+msgid "雷遁"
+msgstr "雷遁"
+
+msgid "溶遁"
+msgstr "溶遁"
+
+msgid "金遁"
+msgstr "金遁"
+
+msgid "閃遁"
+msgstr "闪遁"
+
+msgid "土遁"
+msgstr "土遁"
+
+msgid "血遁"
+msgstr "血遁"
+
+msgid "日遁"
+msgstr "日遁"
+
+msgid "月遁"
+msgstr "月遁"
+
+msgid "星遁"
+msgstr "星遁"
+
+msgid "冥遁"
+msgstr "冥遁"
+
+msgid "影遁"
+msgstr "影遁"
+
+msgid "魂遁"
+msgstr "魂遁"
+
+msgid "付与系忍術"
+msgstr "赋予系忍术"
+
+msgid "開門"
+msgstr "开门"
+
+msgid "一隻眼"
+msgstr "独眼"
+
+msgid "吸魂"
+msgstr "吸魂"
+
+msgid "反応系忍術"
+msgstr "反应系忍术"
+
+msgid "残影"
+msgstr "残影"
+
+msgid "空蝉"
+msgstr "空蝉"
+
+msgid "理法【火】"
+msgstr "理法【火】"
+
+msgid "理法【凍】"
+msgstr "理法【冻】"
+
+msgid "理法【雷】"
+msgstr "理法【雷】"
+
+msgid "色即是空"
+msgstr "色即是空"
+
+msgid "雪代"
+msgstr "雪代"
+
+msgid "夕凪"
+msgstr "夕凪"
+
+msgid "補助系忍術"
+msgstr "辅助系忍术"
+
+msgid "風遁"
+msgstr "风遁"
+
+msgid "水遁"
+msgstr "水遁"
+
+msgid "木遁"
+msgstr "木遁"
+
+msgid "宵待月"
+msgstr "宵待月"
+
+msgid "天満月"
+msgstr "天满月"
+
+msgid "麒麟児"
+msgstr "麒麟儿"
+
+msgid "追憶の結晶"
+msgstr "追忆结晶"
+
+msgid "荊棘【毒】"
+msgstr "荆棘【毒】"
+
+msgid "荊棘【暗闇】"
+msgstr "荆棘【黑暗】"
+
+msgid "荊棘【出血】"
+msgstr "荆棘【出血】"
+
+msgid "2000ここまで固有忍術"
+msgstr "2000到此为止是固有忍术"
+
+msgid "2001ここからカタログ"
+msgstr "2001从这里开始是目录"
+
+msgid "耳ピアスカタログ"
+msgstr "耳环目录"
+
+msgid "乳首ピアスカタログ1"
+msgstr "乳环目录1"
+
+msgid "乳首ピアスカタログ2"
+msgstr "乳环目录2"
+
+msgid "シールカタログ1"
+msgstr "贴纸目录1"
+
+msgid "シールカタログ2"
+msgstr "贴纸目录2"
+
+msgid "テープカットカタログ"
+msgstr "胶带服饰目录"
+
+msgid "水着Aカタログ1"
+msgstr "泳装A目录1"
+
+msgid "水着Aカタログ2"
+msgstr "泳装A目录2"
+
+msgid "水着Aカタログ3"
+msgstr "泳装A目录3"
+
+msgid "水着Aカタログ4"
+msgstr "泳装A目录4"
+
+msgid "水着Aカタログ5"
+msgstr "泳装A目录5"
+
+msgid "水着Aカタログ6"
+msgstr "泳装A目录6"
+
+msgid "水着Aカタログ7"
+msgstr "泳装A目录7"
+
+msgid "水着Aカタログ8"
+msgstr "泳装A目录8"
+
+msgid "水着Bカタログ1"
+msgstr "泳装B目录1"
+
+msgid "水着Bカタログ2"
+msgstr "泳装B目录2"
+
+msgid "水着Bカタログ3"
+msgstr "泳装B目录3"
+
+msgid "水着Bカタログ4"
+msgstr "泳装B目录4"
+
+msgid "D水着カタログ1"
+msgstr "D泳装目录1"
+
+msgid "D水着カタログ2"
+msgstr "D泳装目录2"
+
+msgid "D水着カタログ3"
+msgstr "D泳装目录3"
+
+msgid "下着カタログ1"
+msgstr "内衣目录1"
+
+msgid "下着カタログ2"
+msgstr "内衣目录2"
+
+msgid "下着カタログ3"
+msgstr "内衣目录3"
+
+msgid "下着カタログ4"
+msgstr "内衣目录4"
+
+msgid "下着カタログ5"
+msgstr "内衣目录5"
+
+msgid "下着カタログ6"
+msgstr "内衣目录6"
+
+msgid "レオタードカタログ1"
+msgstr "紧身衣目录1"
+
+msgid "レオタードカタログ2"
+msgstr "紧身衣目录2"
+
+msgid "レオタードカタログ3"
+msgstr "紧身衣目录3"
+
+msgid "レオタードカタログ4"
+msgstr "紧身衣目录4"
+
+msgid "普段着カタログ1"
+msgstr "常服目录1"
+
+msgid "普段着カタログ2"
+msgstr "常服目录2"

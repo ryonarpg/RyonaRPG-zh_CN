@@ -3733,7 +3733,6 @@ msgstr ""
 
 
 
-msgctxt "Choice"
 msgid ""
 "\\>万能薬　　殆どの状態異常回復\n"
 "鎮静剤　　ＥＸ低下\n"
@@ -3749,7 +3748,6 @@ msgstr ""
 
 
 
-msgctxt "Choice"
 msgid ""
 "\\>ハイポーション　　　ＨＰ回復\n"
 "エーテルドライ　　　ＭＰ回復\n"
@@ -3765,7 +3763,6 @@ msgstr ""
 
 
 
-msgctxt "Choice"
 msgid ""
 "\\>エリクサー　HPMP全快\n"
 "十全大魔液　MHP増加\n"
@@ -3781,7 +3778,6 @@ msgstr ""
 
 
 
-msgctxt "Choice"
 msgid ""
 "\\>渡しちゃう\n"
 "これはあげられないな"
