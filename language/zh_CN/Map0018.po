@@ -641,7 +641,9 @@ msgstr ""
 msgid ""
 "いってええ！！？\\!\n"
 "冗談！冗談だよお！！"
-msgstr "好痛啊啊！！？\\!玩笑！是开玩笑的啦！！"
+msgstr ""
+"好痛啊啊！！？\\!\n"
+"玩笑！是开玩笑的啦！！"
 
 #. ID 16, Page 1, Line 3, Pos (14,12)
 #. Contains choice at line 2 (2 options)
