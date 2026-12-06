@@ -436,7 +436,3 @@ msgstr "＊ 精神与时间之屋 ＊"
 #. Contains choice at line 2 (2 options)
 msgid "＠アビリティを習得しますか？"
 msgstr "＠要习得能力吗？"
-
-#. ID 0043, Page 0003
-msgid "フレイムさんかわいいよね　わかる。"
-msgstr "芙蕾姆小姐好可爱呢，我懂。"

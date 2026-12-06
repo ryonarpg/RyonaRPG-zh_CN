@@ -34,7 +34,3 @@ msgstr ""
 #. ID 15, Page 2, Line 5, Pos (20,17)
 msgid "ヘッドドレスを手に入れた。"
 msgstr "获得了头饰。"
-
-#. ID 0018, Page 0003
-msgid "こういう仕掛け　結構好き。"
-msgstr "这种机关　我还挺喜欢的。"

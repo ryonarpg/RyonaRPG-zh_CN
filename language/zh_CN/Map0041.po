@@ -15,7 +15,3 @@ msgstr ""
 #. ID 27, Page 2, Line 3, Pos (5,24)
 msgid "遺骨を手に入れた。"
 msgstr "获得了遗骨。"
-
-#. ID 0071, Page 0003
-msgid "序盤のダンジョンほど油断ならないってね。"
-msgstr "越是前期的迷宫越不能掉以轻心啊。"

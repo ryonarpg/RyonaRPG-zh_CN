@@ -15,7 +15,3 @@ msgstr ""
 #. ID 28, Page 2, Line 5, Pos (11,7)
 msgid "ソウルポット８を手に入れた。"
 msgstr "获得了灵魂壶8。"
-
-#. ID 0029, Page 0003
-msgid "名古屋めし　好き。"
-msgstr "名古屋美食　喜欢。"
