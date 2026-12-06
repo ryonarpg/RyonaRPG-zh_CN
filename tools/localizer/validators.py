@@ -108,7 +108,17 @@ def validate(mid, tr, ctx='', has_face=False):
         add('error', 'empty', '译文为空', 0)
         return {'issues': issues, 'metrics': metrics, 'pages': 1, 'lines': []}
 
+    is_single_line_desc = ctx in ('items.description', 'skills.description')
+    if is_single_line_desc and '\n' in tr:
+        add('error', 'multiline_description', '说明栏为单行显示，不能包含换行符', 0)
+
     lines = tr.split('\n')
+    if is_single_line_desc and '\n' in tr:
+        joined_cells = cells(tr.replace('\n', ''))
+        if joined_cells > 50:
+            add('error', 'width_error', '单行说明拼接后 %d 单元，超过 50 上限' % joined_cells, 0)
+        elif joined_cells > 46:
+            add('warning', 'width_warn', '单行说明拼接后 %d 单元，超过 46 建议值（仍在 50 内）' % joined_cells, 0)
     for i, line in enumerate(lines, 1):
         c = cells(line)
         metrics.append({'line': i, 'cells': c, 'text': line})
