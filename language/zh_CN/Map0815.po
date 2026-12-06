@@ -39,7 +39,9 @@ msgstr "呵呵……这样契约就完成了呢。"
 msgid ""
 "表向きは孤児を育てる聖女様。\n"
 "でも、本当はただの奴隷。"
-msgstr "表面上是养育孤儿的圣女大人。但其实只是奴隶。"
+msgstr ""
+"表面上是养育孤儿的圣女大人。\n"
+"但其实只是奴隶。"
 
 #. ID 1, Page 1, Line 11, Pos (36,8)
 #. Choice (2 options, embedded in a message)

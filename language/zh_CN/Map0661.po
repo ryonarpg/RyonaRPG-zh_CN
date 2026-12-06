@@ -47,7 +47,10 @@ msgid ""
 "魂に未だ光を残す者よ。\n"
 "汝この扉を通ること適わず。\n"
 "去るがよい。"
-msgstr "灵魂中仍留有光芒者啊。你无法通过此门。离去吧。"
+msgstr ""
+"灵魂中仍留有光芒者啊。\n"
+"你无法通过此门。\n"
+"离去吧。"
 
 #. ID 16, Page 2, Line 3, Pos (12,4)
 #. Contains choice at line 3 (2 options)

@@ -17,7 +17,9 @@ msgstr ""
 msgid ""
 "ドマリアの杖が入っている。\n"
 "ドマリアの杖を装備しますか？"
-msgstr "里面装着多玛利亚之杖。要装备多玛利亚之杖吗？"
+msgstr ""
+"里面装着多玛利亚之杖。\n"
+"要装备多玛利亚之杖吗？"
 
 #. ID 57, Page 2, Line 6, Pos (9,11)
 #. Choice (2 options, embedded in a message)

@@ -31,7 +31,7 @@ def cells(line):
 
 
 def main():
-    total = empty = over50 = over46 = face_over38 = line_start = split = curly = dup = bare_name = actor_literal = missing_actor = 0
+    total = empty = over50 = over46 = face_over36 = multiline_desc = line_start = split = curly = dup = bare_name = actor_literal = missing_actor = 0
     for path in po_store.po_files():
         file_name = path.rsplit(os.sep, 1)[-1]
         text = open(path, encoding='utf-8-sig', errors='replace').read()
@@ -42,6 +42,10 @@ def main():
             has_face = bool(validators.entry_face(file_name, e['seq']))
             if not tr.strip():
                 empty += 1
+            if e['ctx'] in ('items.description', 'skills.description') and '\n' in tr:
+                multiline_desc += 1
+                if cells(tr.replace('\n', '')) > 50:
+                    over50 += 1
             if '“' in tr or '”' in tr:
                 curly += 1
             if '。。' in tr or '，，' in tr:
@@ -59,6 +63,7 @@ def main():
                 split += 1
 
             lines = tr.split('\n')
+            mi_lines = e['msgid'].split('\n')
             for i, line in enumerate(lines):
                 if not line.strip():
                     continue
@@ -67,11 +72,17 @@ def main():
                     over50 += 1
                 elif c > 46:
                     over46 += 1
-                if has_face and c > 38:
-                    face_over38 += 1
+                if has_face and c > 36:
+                    face_over36 += 1
                 st = line.strip()
                 if st and st[0] in BAD_START:
                     if not (e['ctx'] == 'actors.name' and e['msgid'].strip().startswith('、')):
+                        line_start += 1
+                elif i > 0 and st and st[0] in ('！', '？') and re.sub(r'[！？\u3000 」』]+', '', st):
+                    prev_st = lines[i - 1].strip()
+                    is_prev_speaker = prev_st.startswith('\\>') or bool(re.match(r'^(\\[cC]\[\d+\])?【[^】]+】(\\[cC]\[\d+\])?$', prev_st))
+                    mi_same = i < len(mi_lines) and mi_lines[i].strip()[:1] in ('！', '？')
+                    if not is_prev_speaker and not mi_same:
                         line_start += 1
                 if i < len(lines) - 1:
                     nxt = lines[i + 1]
@@ -132,7 +143,8 @@ def main():
                 run['direction'], run['count']))
 
     print('entries %d' % total)
-    print('empty %d | lines>46 %d | lines>50 %d | face_lines>38 %d' % (empty, over46, over50, face_over38))
+    print('empty %d | lines>46 %d | lines>50 %d | face_lines>36 %d | multiline_desc %d' % (
+        empty, over46, over50, face_over36, multiline_desc))
     print('line_start %d | split_codes %d | bare_name_codes %d | missing_actor %d' % (
         line_start, split, bare_name, missing_actor))
     print('actor_code_literal %d' % actor_literal)
@@ -144,7 +156,7 @@ def main():
     for rel in missing_images[:20]:
         print('MISSING_IMAGE', rel)
 
-    errors = (empty + over50 + line_start + split + bare_name + missing_actor + actor_literal +
+    errors = (empty + over50 + face_over36 + multiline_desc + line_start + split + bare_name + missing_actor + actor_literal +
               curly + dup + layout_danger + layout_class + layout_bullet +
               layout_field + layout_talent + len(missing_images) + misalign_error)
     if errors:

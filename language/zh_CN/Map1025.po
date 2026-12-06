@@ -64,7 +64,9 @@ msgstr ""
 msgid ""
 "手持ちの鍵で開錠できそうだ。\n"
 "開錠しレバーを操作しますか？"
-msgstr "似乎可以用持有的钥匙开锁。要开锁并操作拉杆吗？"
+msgstr ""
+"似乎可以用持有的钥匙开锁。\n"
+"要开锁并操作拉杆吗？"
 
 #. ID 157, Page 3, Line 14, Pos (40,38)
 #. Choice (2 options, embedded in a message)

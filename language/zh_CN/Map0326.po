@@ -16,14 +16,18 @@ msgstr ""
 msgid ""
 "！！\n"
 "……いや、あなたは、この国に外から来た人ですね。"
-msgstr "！！……不，你是从外面来到这个国家的人吧。"
+msgstr ""
+"！！……\n"
+"不，你是从外面来到这个国家的人吧。"
 
 #. ID 23, Page 2, Line 5, Pos (6,6)
 #. Contains choice at line 3 (2 options)
 msgid ""
 "失礼しました……。\n"
 "しかし、見てのとおりこの国はもう……。"
-msgstr "失礼了……。但是，如你所见，这个国家已经……。"
+msgstr ""
+"失礼了……。\n"
+"但是，如你所见，这个国家已经……。"
 
 #. ID 23, Page 2, Line 7, Pos (6,6)
 #. Choice (2 options, embedded in a message)

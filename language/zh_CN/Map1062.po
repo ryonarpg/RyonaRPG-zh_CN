@@ -16,7 +16,9 @@ msgstr ""
 msgid ""
 "度の合ってない眼鏡を手に入れた！\n"
 "ダンジョンから出て装備してみよう！"
-msgstr "获得了度数不合的眼镜！走出地下城试着装备吧！"
+msgstr ""
+"获得了度数不合的眼镜！\n"
+"走出地下城试着装备吧！"
 
 #. ID 63, Page 2, Line 4, Pos (22,41)
 #. Contains choice at line 3 (2 options)
