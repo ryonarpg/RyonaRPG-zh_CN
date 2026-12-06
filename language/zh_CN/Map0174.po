@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -24,6 +24,5 @@ msgstr "门好像锁着。"
 msgid "銀縁眼鏡を手に入れた。"
 msgstr "获得了银边眼镜。"
 
-#. ID 0015, Page 0003
 msgid "ショートカット…嗚呼、甘美な響き…"
-msgstr "捷径……呜呼，多么甜美的字眼……"
+msgstr "捷径……啊啊，多么甜美的字眼……"

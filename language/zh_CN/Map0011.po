@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -306,6 +306,5 @@ msgid ""
 "\\>「動かぬもの以外の４文字」"
 msgstr "\\>「不动之物以外的4个字」"
 
-#. ID 0043, Page 0003
 msgid "この謎解き　すき。"
 msgstr "这个解谜　我喜欢。"

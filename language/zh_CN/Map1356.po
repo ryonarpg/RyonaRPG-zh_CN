@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -16,6 +16,5 @@ msgstr ""
 msgid "ソウルポット８を手に入れた。"
 msgstr "获得了灵魂壶8。"
 
-#. ID 0029, Page 0003
 msgid "名古屋めし　好き。"
 msgstr "名古屋美食　喜欢。"

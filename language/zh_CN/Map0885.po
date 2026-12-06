@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -891,6 +891,5 @@ msgid ""
 "何も入っていない……"
 msgstr "什么都没装……"
 
-#. ID 0043, Page 0003
 msgid "森林のこういう隠しエリア　好き。"
 msgstr "森林里的这种隐藏区域　我喜欢。"

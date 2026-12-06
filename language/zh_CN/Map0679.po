@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -331,6 +331,5 @@ msgid ""
 "　棺桶ノ庫出ヲ　願イタシ"
 msgstr "＊因执行拷问　罪人死亡　恳请将棺材出库"
 
-#. ID 0068, Page 0003
 msgid "箱ってだけで牢屋入れるのはよくないよ。"
-msgstr "光因为是箱子就把我关进牢房是不对的哦。"
+msgstr "光因为是宝箱就把我关进牢房是不对的。"

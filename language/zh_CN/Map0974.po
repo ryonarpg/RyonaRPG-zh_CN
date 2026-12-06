@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -140,3 +140,27 @@ msgstr "……沐浴后神清气爽。"
 #. ID 105, Page 2, Line 4, Pos (58,25)
 msgid "プライムブルーを手に入れた。"
 msgstr "获得了原初蓝。"
+
+msgid ""
+"竭ﾙ!ﾚ[ｵ!\n"
+"$aZｹt・MkmYﾌｶ倚@ｭ)尅Jﾍ\n"
+"X絵ﾓﾜﾌ&穽ｲGQｬC\n"
+"ｦ燃Z775@!"
+msgstr ""
+"竭ﾙ!ﾚ[ｵ!\n"
+"$aZｹt・MkmYﾌｶ倚@ｭ)尅Jﾍ\n"
+"X絵ﾓﾜﾌ&穽ｲGQｬC\n"
+"ｦ燃Z775@!"
+
+msgid ""
+"纔M｣元L6緊!\n"
+"嚀I0攘ﾏX衆&S ・h\n"
+"LUﾎ\n"
+"X絵ﾓﾜﾌ&穽ｲGQｬC\n"
+"ｦ燃Z775@!"
+msgstr ""
+"纔M｣元L6緊!\n"
+"嚀I0攘ﾏX衆&S ・h\n"
+"LUﾎ\n"
+"X絵ﾓﾜﾌ&穽ｲGQｬC\n"
+"ｦ燃Z775@!"

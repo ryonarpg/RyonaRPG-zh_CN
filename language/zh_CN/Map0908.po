@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -17,10 +17,9 @@ msgstr ""
 msgid "遺骨を手に入れた。"
 msgstr "获得了遗骨。"
 
-#. ID 0062, Page 0003
 msgid ""
 "忍びならば\n"
 "闇を恐れるなかれ。"
 msgstr ""
-"既为忍者，\n"
-"便莫要畏惧黑暗。"
+"身为忍者\n"
+"切莫畏惧黑暗。"

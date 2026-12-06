@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -437,6 +437,5 @@ msgstr "＊ 精神与时间之屋 ＊"
 msgid "＠アビリティを習得しますか？"
 msgstr "＠要习得能力吗？"
 
-#. ID 0043, Page 0003
 msgid "フレイムさんかわいいよね　わかる。"
-msgstr "芙蕾姆小姐好可爱呢，我懂。"
+msgstr "火焰小姐很可爱对吧　我懂。"

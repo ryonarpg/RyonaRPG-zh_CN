@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -748,14 +748,15 @@ msgstr ""
 "　获得G(敌)1.3倍\n"
 "　道具出现率(敌)+6%"
 
-#. ID 0042, Page 0001
-msgid ""
-"＊　りんご専用アビリティ取得部屋　＊\n"
-"移動しますか？"
-msgstr ""
-"＊　林檎专用能力习得房间　＊\n"
-"要前往吗？"
+msgid "＊　りんご専用アビリティ取得部屋　＊"
+msgstr "＊　林檎专用能力习得房间　＊"
 
-#. ID 0042, Page 0001
-msgid "はい/いいえ"
-msgstr "是/否"
+msgid "移動しますか？"
+msgstr "要前往吗？"
+
+msgid ""
+"はい\n"
+"いいえ"
+msgstr ""
+"是\n"
+"否"

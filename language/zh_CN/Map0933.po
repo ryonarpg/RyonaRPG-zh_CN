@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -4764,3 +4764,10 @@ msgstr ""
 #. ID 180, Page 2, Line 13, Pos (34,16)
 msgid "着せ替え"
 msgstr "换装"
+
+msgid ""
+"キャラ変更 ($v$tで選択)\n"
+"番号指定"
+msgstr ""
+"切换角色 (用$v$t选择)\n"
+"指定编号"

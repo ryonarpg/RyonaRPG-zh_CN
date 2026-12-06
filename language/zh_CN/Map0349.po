@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -921,3 +921,10 @@ msgstr "没有装备钓竿。"
 #. ID 151, Page 2, Line 39, Pos (58,85)
 msgid "釣りを始めた。"
 msgstr "开始钓鱼了。"
+
+msgid ""
+"とっとと失せよう\n"
+"うっぷん晴らしてやりましょ$k"
+msgstr ""
+"赶紧滚吧\n"
+"去发泄一下怨气吧$k"

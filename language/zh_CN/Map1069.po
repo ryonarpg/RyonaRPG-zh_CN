@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -16,6 +16,5 @@ msgstr ""
 msgid "小さな鍵を手に入れた"
 msgstr "获得了小钥匙"
 
-#. ID 0012, Page 0003
 msgid "こういう床にロマンを感じるんだよなあ"
-msgstr "对这种地板莫名觉得很浪漫啊"
+msgstr "这种地板真是让人感受到浪漫啊"
