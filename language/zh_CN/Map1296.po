@@ -12,10 +12,6 @@ msgstr ""
 "Plural-Forms: \n"
 "X-CreatedBy: LcfTrans\n"
 
-
-
-
-
 #. ID 35, Page 2, Line 3, Pos (7,4)
 msgid "ガマの油を手に入れた。"
 msgstr "获得了蟾蜍油。"

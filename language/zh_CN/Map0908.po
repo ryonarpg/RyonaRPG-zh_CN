@@ -12,10 +12,6 @@ msgstr ""
 "Plural-Forms: \n"
 "X-CreatedBy: LcfTrans\n"
 
-
-
-
-
 #. ID 49, Page 2, Line 3, Pos (8,1)
 #. ID 57, Page 2, Line 3, Pos (9,1)
 msgid "遺骨を手に入れた。"

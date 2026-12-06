@@ -12,17 +12,9 @@ msgstr ""
 "Plural-Forms: \n"
 "X-CreatedBy: LcfTrans\n"
 
-
-
-
-
 #. ID 35, Page 3, Line 11, Pos (20,22)
 msgid "\\S[2]……ありが…と…う\\.\\.\\.\\^"
 msgstr "\\S[2]……谢…谢…你…\\.\\.\\.\\^"
-
-
-
-
 
 #. ID 36, Page 2, Line 3, Pos (20,23)
 msgid ""
@@ -32,19 +24,11 @@ msgstr ""
 "＊米隆德第13代领主莫尔多瓦\n"
 "　在此安息"
 
-
-
-
-
 #. ID 37, Page 2, Line 4, Pos (18,13)
 msgid ""
 "有難うございました\n"
 "これで、やっと眠ることができます"
 msgstr "非常感谢。这样一来，我终于能安眠了"
-
-
-
-
 
 #. ID 37, Page 2, Line 6, Pos (18,13)
 msgid ""
@@ -57,10 +41,6 @@ msgstr ""
 "再向你拜托更多事情……\n"
 "实在很抱歉…"
 
-
-
-
-
 #. ID 37, Page 2, Line 10, Pos (18,13)
 msgid ""
 "どうか荒れてしまったお墓を……\n"
@@ -71,19 +51,11 @@ msgstr ""
 "请务必……那荒废了的坟墓……请托村民照\n"
 "看，只求你这一件事……"
 
-
-
-
-
 #. ID 37, Page 2, Line 18, Pos (18,13)
 msgid ""
 "それと……\n"
 "どうかこれを受け取ってください"
 msgstr "还有……请收下这个"
-
-
-
-
 
 #. ID 37, Page 2, Line 20, Pos (18,13)
 msgid ""
@@ -95,17 +67,9 @@ msgstr ""
 "这是米隆德代代相传的剑……到我这里，已\n"
 "经结束了，所以，请你……"
 
-
-
-
-
 #. ID 37, Page 2, Line 29, Pos (18,13)
 msgid "＊希望剣を手に入れた！"
 msgstr "＊获得了希望之剑！"
-
-
-
-
 
 #. ID 37, Page 2, Line 36, Pos (18,13)
 msgid ""

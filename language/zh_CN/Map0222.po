@@ -12,25 +12,9 @@ msgstr ""
 "Plural-Forms: \n"
 "X-CreatedBy: LcfTrans\n"
 
-
-
-
-
-
-
-
-
 #. ID 14, Page 2, Line 3, Pos (19,21)
 msgid "壊れているようだ。"
 msgstr "好像坏掉了。"
-
-
-
-
-
-
-
-
 
 #. ID 16, Page 2, Line 3, Pos (19,7)
 #. Choice (2 options)
@@ -40,10 +24,6 @@ msgid ""
 msgstr ""
 "继续前进\n"
 "返回地面"
-
-
-
-
 
 msgid "生き延びよリセマラは　まあやるよね。"
 msgstr "刷开局求生这种事　大家都会做的嘛。"

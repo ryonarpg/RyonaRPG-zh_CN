@@ -12,17 +12,9 @@ msgstr ""
 "Plural-Forms: \n"
 "X-CreatedBy: LcfTrans\n"
 
-
-
-
-
 #. ID 48, Page 2, Line 4, Pos (28,9)
 msgid "………"
 msgstr "………"
-
-
-
-
 
 #. ID 48, Page 2, Line 8, Pos (28,9)
 msgid ""

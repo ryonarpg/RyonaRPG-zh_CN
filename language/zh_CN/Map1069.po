@@ -12,10 +12,6 @@ msgstr ""
 "Plural-Forms: \n"
 "X-CreatedBy: LcfTrans\n"
 
-
-
-
-
 #. ID 57, Page 1, Line 11, Pos (2,7)
 msgid "小さな鍵を手に入れた"
 msgstr "获得了小钥匙"

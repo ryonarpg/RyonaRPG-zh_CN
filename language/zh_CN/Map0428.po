@@ -12,17 +12,9 @@ msgstr ""
 "Plural-Forms: \n"
 "X-CreatedBy: LcfTrans\n"
 
-
-
-
-
 #. ID 29, Page 2, Line 5, Pos (30,13)
 msgid "10000G手に入れた。"
 msgstr "获得了10000G。"
-
-
-
-
 
 #. ID 32, Page 2, Line 6, Pos (31,23)
 msgid "カラッポ！"

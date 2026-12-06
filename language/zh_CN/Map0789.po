@@ -12,25 +12,13 @@ msgstr ""
 "Plural-Forms: \n"
 "X-CreatedBy: LcfTrans\n"
 
-
-
-
-
 #. ID 2, Page 2, Line 3, Pos (6,30)
 msgid "つれんの～"
 msgstr "真冷淡～"
 
-
-
-
-
 #. ID 3, Page 1, Line 3, Pos (29,18)
 msgid "いらっしゃい。ゆっくりしていってね。"
 msgstr "欢迎光临。慢慢休息吧。"
-
-
-
-
 
 #. ID 4, Page 1, Line 3, Pos (31,16)
 msgid ""
@@ -42,10 +30,6 @@ msgstr ""
 "你也是一个人旅行吗？独自旅行很辛苦吧。不过，\n"
 "完成某件事时的成就感，比组队时还要强呢。"
 
-
-
-
-
 #. ID 5, Page 1, Line 3, Pos (52,32)
 msgid ""
 "きゃっ・・・！\\.\\.\\.\n"
@@ -56,10 +40,6 @@ msgstr ""
 "\\.\\.\\.我是在晚上没人会来的这里偷偷修行的，\n"
 "所以别看啦！"
 
-
-
-
-
 #. ID 5, Page 2, Line 3, Pos (52,32)
 msgid ""
 "わ……わたしは悪くない！\n"
@@ -68,10 +48,6 @@ msgid ""
 msgstr ""
 "我……我没错！\n"
 "这种时间还在那种地方晃来晃去的你才有问题吧！！"
-
-
-
-
 
 #. ID 6, Page 1, Line 3, Pos (38,10)
 msgid ""
@@ -82,10 +58,6 @@ msgstr ""
 "在我的国家，人们说这个湖值得看一次。\n"
 "我就和搭档来了，但也没那么了不起嘛。"
 
-
-
-
-
 #. ID 7, Page 1, Line 4, Pos (19,10)
 msgid ""
 "やぁやぁ、そこ行く旅人さん。\n"
@@ -94,17 +66,9 @@ msgstr ""
 "哎呀哎呀，那边路过的旅行者。买点什么\n"
 "再走吧。"
 
-
-
-
-
 #. ID 7, Page 1, Line 11, Pos (19,10)
 msgid "ま～いど～　"
 msgstr "谢～谢～惠～顾～"
-
-
-
-
 
 #. ID 8, Page 1, Line 3, Pos (44,16)
 msgid ""
@@ -115,10 +79,6 @@ msgstr ""
 "这座城的某处有宝物！\n"
 "\\.\\.我如此坚信着一直往这里跑，已经三年了。\n"
 "但是，连该怎么进去都不知道。"
-
-
-
-
 
 #. ID 9, Page 1, Line 3, Pos (19,17)
 msgid ""
@@ -131,10 +91,6 @@ msgstr ""
 "大约半年前开始就一直在那里做生意。\n"
 "而且我从没见过他离开湖。我看这里头肯定有什么。"
 
-
-
-
-
 #. ID 9, Page 1, Line 7, Pos (19,17)
 msgid ""
 "なんでそんなこと知ってるって？\n"
@@ -144,10 +100,6 @@ msgstr ""
 "你问我为什么知道这种事？\n"
 "那是因为我在这座湖训练了十年啊。"
 
-
-
-
-
 #. ID 9, Page 1, Line 10, Pos (19,17)
 msgid ""
 "ちなみに、そこの食事処は3年前からあるぜ。\n"
@@ -155,10 +107,6 @@ msgid ""
 msgstr ""
 "顺便一提，那边的餐饮店从三年前就有了。\n"
 "那家伙也总觉得有点可疑啊。"
-
-
-
-
 
 #. ID 11, Page 1, Line 3, Pos (38,12)
 msgid ""
@@ -171,33 +119,17 @@ msgstr ""
 "如果两人一起旅行到这座湖，就会结为连理。\n"
 "要对他保密哦。"
 
-
-
-
-
 #. ID 17, Page 1, Line 3, Pos (37,32)
 msgid "きゃっ・・・きゃっ・・・"
 msgstr "呀・・・呀・・・"
-
-
-
-
 
 #. ID 18, Page 1, Line 3, Pos (37,35)
 msgid "お嬢様！服が汚れてしまいますよー！"
 msgstr "大小姐！衣服会弄脏的哦～！"
 
-
-
-
-
 #. ID 19, Page 1, Line 6, Pos (19,8)
 msgid "あぶない！！"
 msgstr "危险！！"
-
-
-
-
 
 #. ID 19, Page 1, Line 9, Pos (19,8)
 msgid ""
@@ -208,19 +140,11 @@ msgstr ""
 "刚才真危险啊。其实，\n"
 "这附近还留着这座城的通风孔。"
 
-
-
-
-
 #. ID 19, Page 1, Line 12, Pos (19,8)
 msgid ""
 "うっかり足でも取られたら\n"
 "溺れてしまっていたかもしれないよ。"
 msgstr "要是不小心被绊住脚，说不定就溺水了。"
-
-
-
-
 
 #. ID 19, Page 1, Line 15, Pos (19,8)
 msgid ""
@@ -229,10 +153,6 @@ msgid ""
 msgstr ""
 "诶？\n"
 "你问能不能从通风孔潜入城里？"
-
-
-
-
 
 #. ID 19, Page 1, Line 17, Pos (19,8)
 msgid ""
@@ -243,27 +163,15 @@ msgstr ""
 "不，不行不行。格栅嵌得死死的，\n"
 "一个人根本过不去。"
 
-
-
-
-
 #. ID 19, Page 1, Line 21, Pos (19,8)
 msgid ""
 "それこそヘビやカエルでもなければ\n"
 "不可能だろうね。"
 msgstr "除非是蛇或青蛙，否则不可能吧。"
 
-
-
-
-
 #. ID 19, Page 2, Line 4, Pos (19,8)
 msgid "おっと！"
 msgstr "哎呀！"
-
-
-
-
 
 #. ID 19, Page 2, Line 11, Pos (19,8)
 msgid ""
@@ -273,19 +181,11 @@ msgstr ""
 "刚才差点在深处被绊住脚……\n"
 "水底下好像有什么……"
 
-
-
-
-
 #. ID 19, Page 3, Line 4, Pos (19,8)
 msgid ""
 "\\N[\\V[6]]は水中に沈んだ壁面に\n"
 "横穴が空いているのを発見した！"
 msgstr "\\N[\\V[6]]发现沉在水中的墙面上有一个横向的洞！"
-
-
-
-
 
 #. ID 19, Page 3, Line 6, Pos (19,8)
 #. Contains choice at line 3 (2 options)
@@ -296,10 +196,6 @@ msgstr ""
 "以我现在的样子……\n"
 "也许能潜进被水淹没的城里……"
 
-
-
-
-
 #. ID 19, Page 3, Line 8, Pos (19,8)
 #. Choice (2 options, embedded in a message)
 msgid ""
@@ -309,18 +205,10 @@ msgstr ""
 "试着潜入\n"
 "放弃"
 
-
-
-
-
 #. ID 21, Page 2, Line 3, Pos (37,9)
 #. Contains choice at line 2 (2 options)
 msgid "ここで釣りができそうだ。"
 msgstr "这里好像可以钓鱼。"
-
-
-
-
 
 #. ID 21, Page 2, Line 10, Pos (37,9)
 #. Choice (2 options, embedded in a message)
@@ -331,34 +219,18 @@ msgstr ""
 "钓鱼\n"
 "不是做这种事的时候！"
 
-
-
-
-
 #. ID 21, Page 2, Line 29, Pos (37,9)
 msgid "釣り竿を装備していない。"
 msgstr "没有装备钓竿。"
-
-
-
-
 
 #. ID 21, Page 2, Line 39, Pos (37,9)
 msgid "釣りを始めた。"
 msgstr "开始钓鱼了。"
 
-
-
-
-
 #. ID 23, Page 1, Line 3, Pos (25,10)
 #. ID 23, Page 2, Line 3, Pos (25,10)
 msgid "ふぅ・・・"
 msgstr "呼・・・"
-
-
-
-
 
 #. ID 23, Page 1, Line 4, Pos (25,10)
 #. ID 23, Page 2, Line 4, Pos (25,10)
@@ -368,10 +240,6 @@ msgid ""
 msgstr ""
 "哎呀，你也在旅行途中？\n"
 "我们彼此加油吧。"
-
-
-
-
 
 #. ID 23, Page 2, Line 6, Pos (25,10)
 msgid ""
@@ -383,10 +251,6 @@ msgstr ""
 "听说东方大陆东南方的一座大湖边\n"
 "有个奇怪的建筑哦。"
 
-
-
-
-
 #. ID 23, Page 2, Line 9, Pos (25,10)
 msgid ""
 "聞いた話では古代文明の時代に建てられた貯水塔の\n"
@@ -394,10 +258,6 @@ msgid ""
 msgstr ""
 "听人说，那好像被认为是古代文明时代建造的\n"
 "类似蓄水塔的设施。"
-
-
-
-
 
 #. ID 23, Page 2, Line 11, Pos (25,10)
 msgid ""
@@ -407,35 +267,19 @@ msgstr ""
 "里面似乎有魔物，而且好像还没有人去探索过，\n"
 "如果对自己的身手有自信，不如去看看？"
 
-
-
-
-
 #. ID 23, Page 2, Line 18, Pos (25,10)
 msgid ""
 "\n"
 "ワールドマップに目印を付けてもらった。"
 msgstr "已经请人在世界地图上标好了记号。"
 
-
-
-
-
 #. ID 23, Page 2, Line 25, Pos (25,10)
 msgid "◆古代文明の堰塔　の情報を得た！"
 msgstr "◆已获得古代文明的堰塔　的信息！"
 
-
-
-
-
 #. ID 23, Page 2, Line 31, Pos (25,10)
 msgid "ふふっ、もし行くなら気を付けてね。"
 msgstr "呵呵，如果要去的话要小心哦。"
-
-
-
-
 
 #. ID 23, Page 3, Line 3, Pos (25,10)
 msgid ""

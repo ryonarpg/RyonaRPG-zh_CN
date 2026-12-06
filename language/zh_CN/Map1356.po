@@ -12,10 +12,6 @@ msgstr ""
 "Plural-Forms: \n"
 "X-CreatedBy: LcfTrans\n"
 
-
-
-
-
 #. ID 28, Page 2, Line 5, Pos (11,7)
 msgid "ソウルポット８を手に入れた。"
 msgstr "获得了灵魂壶8。"

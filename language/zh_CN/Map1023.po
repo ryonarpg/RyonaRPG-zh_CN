@@ -8,11 +8,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: EasyRPG\n"
 
-
-
-
-
-
 msgid ""
 "足早に駆け抜けたくなる場所にこそ\n"
 "お宝が眠っていたりするもんさ。\n"

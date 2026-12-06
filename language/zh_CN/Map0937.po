@@ -12,10 +12,6 @@ msgstr ""
 "Plural-Forms: \n"
 "X-CreatedBy: LcfTrans\n"
 
-
-
-
-
 #. ID 62, Page 2, Line 12, Pos (1,9)
 msgid ""
 "\n"
@@ -25,19 +21,11 @@ msgstr ""
 "………。\n"
 "　附近有动静！"
 
-
-
-
-
 #. ID 197, Page 2, Line 3, Pos (8,23)
 msgid ""
 "\n"
 "…ここでは見える……。"
 msgstr "……在这里能看见……。"
-
-
-
-
 
 #. ID 198, Page 2, Line 3, Pos (28,36)
 msgid ""

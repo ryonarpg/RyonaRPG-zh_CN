@@ -12,10 +12,6 @@ msgstr ""
 "Plural-Forms: \n"
 "X-CreatedBy: LcfTrans\n"
 
-
-
-
-
 #. ID 12, Page 2, Line 3, Pos (12,7)
 msgid ""
 "魔界の悪魔達が侵攻を諦めたとは思えない\\!\n"
@@ -24,33 +20,17 @@ msgstr ""
 "无法认为魔界的恶魔们放弃了侵略\\!\n"
 "它们始终占据优势"
 
-
-
-
-
 #. ID 12, Page 2, Line 5, Pos (12,7)
 msgid "人間界に悪意がはびこっている"
 msgstr "人间界中恶意蔓延"
-
-
-
-
 
 #. ID 12, Page 2, Line 6, Pos (12,7)
 msgid "これも悪魔の仕業なのだろうか？"
 msgstr "这也是恶魔所为吗？"
 
-
-
-
-
 #. ID 12, Page 2, Line 7, Pos (12,7)
 msgid "人類の本性は悪魔と変わらないのではないだろうか？"
 msgstr "人类的本性难道不是与恶魔无异吗？"
-
-
-
-
 
 #. ID 23, Page 2, Line 5, Pos (43,5)
 msgid "ソウルポット８を手に入れた。"

@@ -12,18 +12,10 @@ msgstr ""
 "Plural-Forms: \n"
 "X-CreatedBy: LcfTrans\n"
 
-
-
-
-
 #. ID 18, Page 2, Line 3, Pos (8,14)
 #. Contains choice at line 2 (2 options)
 msgid "このダンジョンから出ますか？"
 msgstr "要离开这个地下城吗？"
-
-
-
-
 
 #. ID 18, Page 2, Line 4, Pos (8,14)
 #. Choice (2 options, embedded in a message)

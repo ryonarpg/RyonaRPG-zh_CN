@@ -12,18 +12,6 @@ msgstr ""
 "Plural-Forms: \n"
 "X-CreatedBy: LcfTrans\n"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 1, Page 1, Line 6, Pos (18,0)
 msgid ""
 "\\c[11]\n"
@@ -35,18 +23,6 @@ msgstr ""
 "　　　　　　　　 本游戏的视频\n"
 "　　　　　　　　　　投稿\n"
 "　　　　　　　　　 是被禁止的\\|"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 1, Page 1, Line 15, Pos (18,0)
 msgid ""
@@ -60,18 +36,6 @@ msgstr ""
 "　　　　　　　　怪诞血腥的表现\n"
 "　　　　　　　　　包含在内\\|"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 1, Page 1, Line 22, Pos (18,0)
 #. Contains choice at line 3 (2 options)
 msgid ""
@@ -80,18 +44,6 @@ msgid ""
 msgstr ""
 "\\c[3]　　　　本游戏包含性表现。\n"
 "　　　　　　　你是18岁以上吗？"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 1, Page 1, Line 24, Pos (18,0)
 #. Choice (2 options, embedded in a message)
@@ -102,36 +54,12 @@ msgstr ""
 "　　　　　　　　　　　是\n"
 "　　　　　　　　　　 否"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 1, Page 1, Line 52, Pos (18,0)
 #. ID 1, Page 2, Line 68, Pos (18,0)
 msgid ""
 "\n"
 "操作するキャラクターを選んでください。"
 msgstr "请选择要操作的角色。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 6, Page 1, Line 10, Pos (13,4)
 msgid ""
@@ -144,18 +72,6 @@ msgstr ""
 "Name :\\N[49]\n"
 "Class:和装女仆\n"
 "Type :战士型"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 6, Page 1, Line 14, Pos (13,4)
 #. ID 6, Page 3, Line 11, Pos (13,4)
@@ -187,18 +103,6 @@ msgid ""
 "初心者向け"
 msgstr "面向新手"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 6, Page 1, Line 16, Pos (13,4)
 msgid ""
 "\n"
@@ -209,18 +113,6 @@ msgstr ""
 "天赋　「女仆流节约术」\n"
 "　使用药水、以太、万能药时，\n"
 "　有一定概率防止消耗。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 6, Page 1, Line 20, Pos (13,4)
 #. Contains choice at line 3 (2 options)
@@ -348,18 +240,6 @@ msgid ""
 "\n"
 "このキャラでいいですか？"
 msgstr "用这个角色可以吗？"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 6, Page 1, Line 22, Pos (13,4)
 #. Choice (2 options, embedded in a message)
@@ -616,18 +496,6 @@ msgstr ""
 "是\n"
 "否"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 6, Page 1, Line 25, Pos (13,4)
 #. Contains choice at line 3 (2 options)
 #. ID 6, Page 3, Line 25, Pos (13,4)
@@ -755,18 +623,6 @@ msgid ""
 "名前を変更しますか？"
 msgstr "要更改名字吗？"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 6, Page 3, Line 7, Pos (13,4)
 msgid ""
 "\n"
@@ -779,18 +635,6 @@ msgstr ""
 "Class:魔导师之卵\n"
 "Type :魔法型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 6, Page 3, Line 13, Pos (13,4)
 msgid ""
 "\n"
@@ -802,36 +646,12 @@ msgstr ""
 "　使用攻击魔法时也会暴击，\n"
 "　并触发连续攻击。"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 6, Page 3, Line 17, Pos (13,4)
 msgid ""
 "\n"
 "杖、鎖鎌、鉄球、フレイル以外の武器を\n"
 "装備できない。"
 msgstr "无法装备杖、锁镰、铁球、链枷以外的武器。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 6, Page 5, Line 8, Pos (13,4)
 msgid ""
@@ -844,18 +664,6 @@ msgstr ""
 "Name :\\N[27]\n"
 "Class:半妖\n"
 "Type :魔法战士型"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 6, Page 5, Line 12, Pos (13,4)
 #. ID 6, Page 7, Line 19, Pos (13,4)
@@ -871,18 +679,6 @@ msgid ""
 "上級者向け"
 msgstr "面向高级玩家"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 6, Page 5, Line 14, Pos (13,4)
 msgid ""
 "\n"
@@ -891,18 +687,6 @@ msgid ""
 msgstr ""
 "天赋　「妖魔化」\n"
 "　进行妖魔化。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 6, Page 5, Line 17, Pos (13,4)
 msgid ""
@@ -914,18 +698,6 @@ msgstr ""
 "　妖魔化期间可以使用妖魔武具的能力，\n"
 "但即使打倒敌人也无法获得经验值。\n"
 "解除妖魔化后衰弱会加剧。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 6, Page 7, Line 12, Pos (13,4)
 msgid ""
@@ -939,18 +711,6 @@ msgstr ""
 "Class:机械师\n"
 "Type :其他型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 6, Page 7, Line 16, Pos (13,4)
 msgid ""
 "\n"
@@ -959,18 +719,6 @@ msgid ""
 msgstr ""
 "「砰！砰！\n"
 "　哒哒哒哒！」"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 6, Page 7, Line 21, Pos (13,4)
 msgid ""
@@ -984,18 +732,6 @@ msgstr ""
 "　偶尔不消耗弹药。\n"
 "　部分子弹装填数＝枪的弹药装填数。"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 6, Page 7, Line 25, Pos (13,4)
 msgid ""
 "　\n"
@@ -1006,35 +742,11 @@ msgstr ""
 "　攻击力、魔力偏低。攻击力成长会在一定值停止。\n"
 "装备品限制很强。"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 6, Page 7, Line 39, Pos (13,4)
 #. Condition (Actor Name = テトラ)
 msgctxt "actors.name"
 msgid "テトラ"
 msgstr "泰特拉"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 7, Page 1, Line 7, Pos (9,2)
 msgid ""
@@ -1048,18 +760,6 @@ msgstr ""
 "Class:帝国轻装步兵\n"
 "Type :战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 7, Page 1, Line 13, Pos (9,2)
 msgid ""
 "\n"
@@ -1070,18 +770,6 @@ msgstr ""
 "天赋　「灵光一闪」\n"
 "　有20%概率看破敌人的普通攻击，\n"
 "　使伤害变为0。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 7, Page 3, Line 9, Pos (9,2)
 msgid ""
@@ -1094,18 +782,6 @@ msgstr ""
 "Name :\\N[8]\n"
 "Class:贤者\n"
 "Type :魔法型"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 7, Page 3, Line 13, Pos (9,2)
 #. ID 8, Page 1, Line 12, Pos (9,4)
@@ -1133,18 +809,6 @@ msgid ""
 "中級者向け"
 msgstr "面向中级玩家"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 7, Page 3, Line 15, Pos (9,2)
 msgid ""
 "\n"
@@ -1154,35 +818,11 @@ msgstr ""
 "天赋　「悟道」\n"
 "　消耗MP变为通常的70%。"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 7, Page 3, Line 18, Pos (9,2)
 msgid ""
 "\n"
 "一部の剣、槍、鎧、盾を装備可能。"
 msgstr "可装备部分剑、枪、铠甲、盾。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 7, Page 5, Line 9, Pos (9,2)
 msgid ""
@@ -1196,18 +836,6 @@ msgstr ""
 "Class:光辉后裔\n"
 "Type :魔法战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 7, Page 5, Line 13, Pos (9,2)
 msgid ""
 "\n"
@@ -1218,18 +846,6 @@ msgstr ""
 "天赋　「鹰骑士」\n"
 "　不受水上惩罚。\n"
 "　回避部分陷阱的概率上升。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 7, Page 7, Line 2, Pos (9,2)
 msgid ""
@@ -1243,53 +859,17 @@ msgstr ""
 "Class:珠魅\n"
 "Type :普通人型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 7, Page 7, Line 6, Pos (9,2)
 msgid ""
 "\n"
 "廃人向け"
 msgstr "面向废人玩家"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 7, Page 7, Line 8, Pos (9,2)
 msgid ""
 "\n"
 "タレント　なし"
 msgstr "天赋　无"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 7, Page 7, Line 10, Pos (9,2)
 msgid ""
@@ -1300,18 +880,6 @@ msgid ""
 msgstr ""
 "所有能力值都非常低。无法装备强力武器、防具、\n"
 "魔法。无法装备大剑、斧、铠甲、重铠。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 8, Page 1, Line 8, Pos (9,4)
 msgid ""
@@ -1325,18 +893,6 @@ msgstr ""
 "Class:世界树守护者\n"
 "Type :战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 8, Page 1, Line 14, Pos (9,4)
 msgid ""
 "\n"
@@ -1346,18 +902,6 @@ msgstr ""
 "天赋　「艾克斯菲亚」\n"
 "　有1/3概率使受到的物理伤害\n"
 "　减少与防御力对应的数值。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 8, Page 3, Line 9, Pos (9,4)
 msgid ""
@@ -1371,18 +915,6 @@ msgstr ""
 "Class:诅咒师\n"
 "Type :魔法型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 8, Page 3, Line 15, Pos (9,4)
 msgid ""
 "\n"
@@ -1393,18 +925,6 @@ msgstr ""
 "天赋　「咒言精通」\n"
 "　可使用咒言・无效化诅咒效果\n"
 "　(寄生虫・机械装置・拘束具除外)"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 8, Page 5, Line 3, Pos (9,4)
 msgid ""
@@ -1418,35 +938,11 @@ msgstr ""
 "Class:挖掘者\n"
 "Type :魔法战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 8, Page 5, Line 7, Pos (9,4)
 msgid ""
 "\n"
 "○級者向け"
 msgstr "面向○级玩家"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 8, Page 5, Line 9, Pos (9,4)
 msgid ""
@@ -1458,18 +954,6 @@ msgstr ""
 "天赋　「骑士血脉」\n"
 "　杖是擅长武器，\n"
 "　属于晚成型，物理战斗力会成长。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 8, Page 7, Line 7, Pos (9,4)
 msgid ""
@@ -1483,35 +967,11 @@ msgstr ""
 "Class:骑空士\n"
 "Type :万能型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 8, Page 7, Line 13, Pos (9,4)
 msgid ""
 "\n"
 "タレント：歴戦の騎空士"
 msgstr "天赋：历战骑空士"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 8, Page 7, Line 15, Pos (9,4)
 msgid ""
@@ -1523,18 +983,6 @@ msgstr ""
 "优点：可装备的武具、魔法没有限制。\n"
 "重铠惩罚无效。擅长所有武器。"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 8, Page 7, Line 19, Pos (9,4)
 msgid ""
 "\n"
@@ -1544,18 +992,6 @@ msgid ""
 msgstr ""
 "缺点：升级所需经验值为1.5倍。\n"
 "性感适正点数较多。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 10, Page 1, Line 12, Pos (16,6)
 msgid ""
@@ -1569,18 +1005,6 @@ msgstr ""
 "Class:女格斗家\n"
 "Type :战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 10, Page 1, Line 18, Pos (16,6)
 msgid ""
 "\n"
@@ -1591,18 +1015,6 @@ msgstr ""
 "天赋　「斩岩流格斗术」\n"
 "　武器蓄力速度+1 暴击率+5%\n"
 "　擅长格斗武器。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 10, Page 3, Line 7, Pos (16,6)
 msgid ""
@@ -1616,18 +1028,6 @@ msgstr ""
 "Class:飞翼族\n"
 "Type :纯魔法型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 10, Page 3, Line 13, Pos (16,6)
 msgid ""
 "\n"
@@ -1636,18 +1036,6 @@ msgid ""
 msgstr ""
 "天赋　「 气力」\n"
 "　可将HP转换为MP。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 10, Page 5, Line 2, Pos (16,6)
 msgid ""
@@ -1661,18 +1049,6 @@ msgstr ""
 "Class:圣骑士\n"
 "Type :魔法战士・僧侣型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 10, Page 5, Line 8, Pos (16,6)
 msgid ""
 "\n"
@@ -1681,18 +1057,6 @@ msgid ""
 msgstr ""
 "天赋　「圣剑技」\n"
 "　装备剑、大剑时必杀技会变化。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 15, Page 1, Line 15, Pos (5,8)
 msgid ""
@@ -1706,18 +1070,6 @@ msgstr ""
 "Class:统制机构少尉\n"
 "Type :战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 15, Page 3, Line 7, Pos (5,8)
 msgid ""
 "\n"
@@ -1730,18 +1082,6 @@ msgstr ""
 "Class:吸血鬼\n"
 "Type :魔法型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 15, Page 3, Line 13, Pos (5,8)
 msgid ""
 "\n"
@@ -1752,18 +1092,6 @@ msgstr ""
 "天赋　「吸血鬼」「浮游」\n"
 "　　所需经验值变为通常的150%。\n"
 "　使随机陷阱无效。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 15, Page 3, Line 17, Pos (5,8)
 msgid ""
@@ -1776,18 +1104,6 @@ msgstr ""
 "　而且伤害也会增加。\n"
 "　即使受到吸收攻击，敌人的HP也不会恢复。"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 15, Page 3, Line 21, Pos (5,8)
 msgid ""
 "\n"
@@ -1796,18 +1112,6 @@ msgid ""
 msgstr ""
 "　不受镰刀的反噬。\n"
 "　不受部分诅咒装备的惩罚。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 15, Page 3, Line 24, Pos (5,8)
 msgid ""
@@ -1819,18 +1123,6 @@ msgstr ""
 "　神圣属性伤害200%。\n"
 "　无法装备火炎属性、银制、\n"
 "　或受祝福的武具。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 15, Page 5, Line 7, Pos (5,8)
 msgid ""
@@ -1844,18 +1136,6 @@ msgstr ""
 "Class:苍之剑士\n"
 "Type :魔法战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 15, Page 5, Line 13, Pos (5,8)
 msgid ""
 "\n"
@@ -1865,36 +1145,12 @@ msgstr ""
 "天赋　「苍之剑」\n"
 "　魔法剑威力上升，维持MP变为0。"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 22, Page 1, Line 8, Pos (19,0)
 #. Contains choice at line 3 (2 options)
 msgid ""
 "\n"
 "初期設定方法を選択してください。"
 msgstr "请选择初始设定方法。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 22, Page 1, Line 10, Pos (19,0)
 #. Choice (2 options, embedded in a message)
@@ -1905,35 +1161,11 @@ msgstr ""
 "\\>选项型　　　　　(首次游玩时推荐)\n"
 "\\>特殊菜单型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 22, Page 1, Line 12, Pos (19,0)
 msgid ""
 "\n"
 "難易度を選択してください。"
 msgstr "请选择难度。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 22, Page 1, Line 14, Pos (19,0)
 #. Choice (4 options)
@@ -1948,36 +1180,12 @@ msgstr ""
 "狂热模式　(困难)\n"
 "夏亚专用模式 (敌方能力值3倍)"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 22, Page 1, Line 33, Pos (19,0)
 #. Contains choice at line 3 (2 options)
 msgid ""
 "\n"
 "どこでもセーブをONにしますか？\\>\\c[4]（イージーモード）\\c[0]"
 msgstr "要开启随时随地存档吗？\\>\\c[4]（简单模式）\\c[0]"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 22, Page 1, Line 35, Pos (19,0)
 #. Choice (2 options, embedded in a message)
@@ -1992,36 +1200,12 @@ msgstr ""
 "ON\n"
 "OFF"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 22, Page 1, Line 48, Pos (19,0)
 #. Contains choice at line 3 (2 options)
 msgid ""
 "\n"
 "キャラクターの喋りON/OFF"
 msgstr "角色说话开/关"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 22, Page 1, Line 50, Pos (19,0)
 #. Choice (2 options, embedded in a message)
@@ -2032,36 +1216,12 @@ msgstr ""
 "开\\>(会损害游戏节奏)\n"
 "关"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 22, Page 1, Line 53, Pos (19,0)
 #. Contains choice at line 3 (2 options)
 msgid ""
 "\n"
 "顔グラフィックを表示しますか？"
 msgstr "要显示脸部图像吗？"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 22, Page 1, Line 63, Pos (19,0)
 #. Contains choice at line 3 (2 options)
@@ -2070,34 +1230,10 @@ msgid ""
 "歩行時の独白を表示しますか？"
 msgstr "要显示步行时的独白吗？"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 22, Page 1, Line 73, Pos (19,0)
 #. Contains choice at line 2 (2 options)
 msgid "\\>男モブの責め台詞"
 msgstr "\\>男性路人角色的责难台词"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 22, Page 1, Line 74, Pos (19,0)
 #. Choice (2 options, embedded in a message)
@@ -2108,53 +1244,17 @@ msgstr ""
 "\\>ON\n"
 "\\>OFF"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 22, Page 1, Line 84, Pos (19,0)
 msgid ""
 "\n"
 "セリフを表示する頻度を設定します（n/10）"
 msgstr "设置显示台词的频率（n/10）"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 22, Page 1, Line 89, Pos (19,0)
 msgid ""
 "\n"
 "セリフの表示速度を設定します"
 msgstr "设置台词的显示速度"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 22, Page 1, Line 92, Pos (19,0)
 #. Choice (2 options)
@@ -2165,18 +1265,6 @@ msgstr ""
 "通常显示\n"
 "瞬间显示"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 22, Page 1, Line 94, Pos (19,0)
 msgid ""
 "表示速度\n"
@@ -2185,18 +1273,6 @@ msgstr ""
 "显示速度\n"
 "　快 0←　→9 慢"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 22, Page 1, Line 99, Pos (19,0)
 msgid ""
 "表示後のウェイト\n"
@@ -2204,18 +1280,6 @@ msgid ""
 msgstr ""
 "显示后等待\n"
 "　短 0←　→6 长"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 22, Page 1, Line 111, Pos (19,0)
 msgid ""
@@ -2229,18 +1293,6 @@ msgstr ""
 "\\n[102]0123456789\\n[103]\n"
 "\\n[102]ABCDEFGHIJKLMNOPQRSTUVWXYZ\\n[103]\\n[104]\\^"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 22, Page 1, Line 115, Pos (19,0)
 #. Contains choice at line 3 (2 options)
 msgid ""
@@ -2248,35 +1300,11 @@ msgid ""
 "この速度でよろしいですか？"
 msgstr "这个速度可以吗？"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 22, Page 1, Line 131, Pos (19,0)
 msgid ""
 "\n"
 "立ち絵、バストアップ等を表示しますか？"
 msgstr "要显示立绘、半身像等吗？"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 22, Page 1, Line 133, Pos (19,0)
 #. Choice (3 options)
@@ -2289,18 +1317,6 @@ msgstr ""
 "否\n"
 "仅在特定情况下显示"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 22, Page 1, Line 142, Pos (19,0)
 #. ChangeHeroName (Actor 101)
 #. ID 22, Page 1, Line 143, Pos (19,0)
@@ -2311,18 +1327,6 @@ msgctxt "actors.name"
 msgid "OFF"
 msgstr "关"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 22, Page 1, Line 146, Pos (19,0)
 #. ChangeHeroName (Actor 101)
 #. ID 22, Page 1, Line 150, Pos (19,0)
@@ -2332,18 +1336,6 @@ msgstr "关"
 msgctxt "actors.name"
 msgid "ON"
 msgstr "开"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 22, Page 1, Line 157, Pos (19,0)
 #. Choice (4 options)
@@ -2358,18 +1350,6 @@ msgstr ""
 "\\>色情事件中　　　 \\n[103]\n"
 "\\>完成"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 22, Page 1, Line 198, Pos (19,0)
 #. Contains choice at line 3 (2 options)
 msgid ""
@@ -2378,18 +1358,6 @@ msgid ""
 msgstr ""
 "\n"
 "怀孕・分娩类事件"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 22, Page 1, Line 200, Pos (19,0)
 #. Choice (2 options, embedded in a message)
@@ -2400,34 +1368,10 @@ msgstr ""
 "有\n"
 "无"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 22, Page 1, Line 234, Pos (19,0)
 #. Contains choice at line 2 (2 options)
 msgid "操作説明を聞きますか？"
 msgstr "要听操作说明吗？"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 22, Page 1, Line 240, Pos (19,0)
 msgid ""
@@ -2439,18 +1383,6 @@ msgstr ""
 "[Z] : 武器攻击　　　[X] : 菜单\n"
 "Shift : 魔法　　　　方向键 : 移动"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 22, Page 1, Line 243, Pos (19,0)
 msgid ""
 "\n"
@@ -2459,18 +1391,6 @@ msgid ""
 msgstr ""
 "※魔法需要预先在特殊菜单中\n"
 "　装备好。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 22, Page 1, Line 246, Pos (19,0)
 msgid ""
@@ -2481,18 +1401,6 @@ msgstr ""
 "画面左上 :状态窗口\n"
 "H:玩家的HP。变为0则游戏结束。\n"
 "M:玩家的MP。使用魔法所需。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 22, Page 1, Line 249, Pos (19,0)
 msgid ""
@@ -2506,18 +1414,6 @@ msgstr ""
 "根据槽量，攻击时的威力会增加。\n"
 "积攒到最大会发动特殊攻击！"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 22, Page 1, Line 284, Pos (19,0)
 #. Choice (2 options)
 msgid ""
@@ -2526,18 +1422,6 @@ msgid ""
 msgstr ""
 "观看开场\n"
 "不观看开场"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 23, Page 1, Line 2, Pos (13,6)
 msgid ""
@@ -2550,18 +1434,6 @@ msgstr ""
 "Name :\\N[13]\n"
 "Class:上级妖魔\n"
 "Type :战士型"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 23, Page 1, Line 8, Pos (13,6)
 #. ID 31, Page 3, Line 8, Pos (9,8)
@@ -2576,18 +1448,6 @@ msgstr ""
 "　即使升级，除HP和MP外不会成长。\n"
 "　可以用妖魔武具复制敌人的能力。"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 23, Page 1, Line 12, Pos (13,6)
 #. ID 31, Page 3, Line 12, Pos (9,8)
 msgid ""
@@ -2599,18 +1459,6 @@ msgstr ""
 "天赋　「上级妖魔」\n"
 "　初期能力值高，可以装备所有武器防具。\n"
 "　所需经验值150％。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 23, Page 1, Line 16, Pos (13,6)
 #. ID 31, Page 3, Line 16, Pos (9,8)
@@ -2624,18 +1472,6 @@ msgstr ""
 "　擅长所有武器。\n"
 "　从一开始就拥有所有妖魔武具。"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 23, Page 1, Line 20, Pos (13,6)
 msgid ""
 "\n"
@@ -2644,18 +1480,6 @@ msgid ""
 msgstr ""
 "天赋　「宠姬」\n"
 "　性方面已开发。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 23, Page 3, Line 3, Pos (13,6)
 msgid ""
@@ -2669,18 +1493,6 @@ msgstr ""
 "Class:白魔道士\n"
 "Type :僧侣型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 23, Page 3, Line 9, Pos (13,6)
 msgid ""
 "\n"
@@ -2689,18 +1501,6 @@ msgid ""
 msgstr ""
 "天赋　「薄幸女主角」\n"
 "　容易被反派掳走。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 23, Page 5, Line 11, Pos (13,6)
 msgid ""
@@ -2714,18 +1514,6 @@ msgstr ""
 "Class:巫女\n"
 "Type :魔法战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 23, Page 5, Line 17, Pos (13,6)
 #. ID 48, Page 1, Line 18, Pos (1,2)
 msgid ""
@@ -2738,18 +1526,6 @@ msgstr ""
 "　在屋外能力值、自然恢复力提高\n"
 "　MP的自然恢复量较大"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 23, Page 5, Line 21, Pos (13,6)
 msgid ""
 "\n"
@@ -2761,18 +1537,6 @@ msgstr ""
 "无需原初蓝即可使用暴雪。\n"
 "武器属性为物理或魔法时，会变为冷气属性。"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 23, Page 5, Line 25, Pos (13,6)
 msgid ""
 "\n"
@@ -2782,35 +1546,11 @@ msgstr ""
 "冷气耐性高。\n"
 "冷气属性攻击的威力有少量加成。"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 23, Page 5, Line 28, Pos (13,6)
 msgid ""
 "\n"
 "大剣、盾、重鎧を装備できない"
 msgstr "无法装备大剑、盾、重铠"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 25, Page 1, Line 2, Pos (13,8)
 msgid ""
@@ -2824,18 +1564,6 @@ msgstr ""
 "Class:虎人\n"
 "Type :战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 25, Page 1, Line 8, Pos (13,8)
 msgid ""
 "\n"
@@ -2847,18 +1575,6 @@ msgstr ""
 "　所需经验值80%。可以使用上位魔法。\n"
 "　可以习得超级魔法、重力、核爆。"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 25, Page 1, Line 12, Pos (13,8)
 msgid ""
 "\n"
@@ -2868,18 +1584,6 @@ msgid ""
 msgstr ""
 "　无法装备铠甲、重铠。\n"
 "　杖、枪、格斗以外的武器熟练度难以提升。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 25, Page 3, Line 8, Pos (13,8)
 msgid ""
@@ -2893,35 +1597,11 @@ msgstr ""
 "Class:特务支援课\n"
 "Type :魔法型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 31, Page 1, Line 7, Pos (9,8)
 #. Condition (Actor Name = 乙音)
 msgctxt "actors.name"
 msgid "乙音"
 msgstr "乙音"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 31, Page 1, Line 8, Pos (9,8)
 msgid ""
@@ -2935,18 +1615,6 @@ msgstr ""
 "Class:里玄武头领\n"
 "Type :战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 31, Page 1, Line 14, Pos (9,8)
 msgid ""
 "\n"
@@ -2959,18 +1627,6 @@ msgstr ""
 "Class:里玄武头领\n"
 "Type :战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 31, Page 1, Line 22, Pos (9,8)
 msgid ""
 "\n"
@@ -2981,18 +1637,6 @@ msgstr ""
 "天赋　「电瞬」\n"
 "　防御方面较差，\n"
 "　但即使HP降低，移动速度也不会下降。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 31, Page 3, Line 2, Pos (9,8)
 msgid ""
@@ -3006,18 +1650,6 @@ msgstr ""
 "Class:上级妖魔\n"
 "Type :魔法型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 31, Page 3, Line 20, Pos (9,8)
 msgid ""
 "\n"
@@ -3026,18 +1658,6 @@ msgid ""
 msgstr ""
 "天赋　「原宠姬」\n"
 "　性方面已开发。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 31, Page 5, Line 10, Pos (9,8)
 msgid ""
@@ -3051,18 +1671,6 @@ msgstr ""
 "Class:邪恶猎人\n"
 "Type :魔法战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 31, Page 5, Line 16, Pos (9,8)
 msgid ""
 "\n"
@@ -3074,18 +1682,6 @@ msgstr ""
 "　火焰、阳光、快速、圣光、\n"
 "　火焰剑、圣剑可初期使用"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 31, Page 5, Line 20, Pos (9,8)
 msgid ""
 "\n"
@@ -3095,18 +1691,6 @@ msgid ""
 msgstr ""
 "　每满足以下3个条件中的任意一个（可重复）\n"
 "　　暴击＋6％、连续攻击概率＋3％"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 31, Page 5, Line 24, Pos (9,8)
 msgid ""
@@ -3118,36 +1702,12 @@ msgstr ""
 "　「武器属性为圣或炎时」\n"
 "　「装备银制武器时」「装备单手剑或小剑时」"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 31, Page 5, Line 28, Pos (9,8)
 msgid ""
 "\n"
 "\n"
 "　武器の溜め攻撃が早く出せる"
 msgstr "　武器蓄力攻击可以更快使出"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 31, Page 5, Line 31, Pos (9,8)
 msgid ""
@@ -3159,18 +1719,6 @@ msgstr ""
 "　对不死族造成的伤害增加\n"
 "　可以捕捉幽灵等没有实体的敌人"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 31, Page 5, Line 35, Pos (9,8)
 msgid ""
 "\n"
@@ -3180,18 +1728,6 @@ msgid ""
 msgstr ""
 "　无法使用防御系辅助魔法和消耗道具以外的恢复手\n"
 "　段。仅MP的自然恢复力高"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 31, Page 5, Line 39, Pos (9,8)
 msgid ""
@@ -3203,18 +1739,6 @@ msgstr ""
 "　对咒杀、吸收、冰属性有耐性，\n"
 "　　但对其他属性较弱。容易陷入状态异常"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 31, Page 5, Line 43, Pos (9,8)
 msgid ""
 "\n"
@@ -3225,18 +1749,6 @@ msgstr ""
 "　攻击力、魔力、MP会成长到非常高的等级，\n"
 "　　但防御力和精神完全不会提升。\n"
 "　不可装备强力防具"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 34, Page 1, Line 10, Pos (1,8)
 msgid ""
@@ -3250,18 +1762,6 @@ msgstr ""
 "Class:铠罗族\n"
 "Type :纯战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 34, Page 1, Line 16, Pos (1,8)
 msgid ""
 "\n"
@@ -3273,18 +1773,6 @@ msgstr ""
 "　耐久力、自然恢复力高。\n"
 "　毒状态会自然恢复，\n"
 "　肉体类状态异常的恢复率为通常2倍。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 34, Page 3, Line 2, Pos (1,8)
 msgid ""
@@ -3298,18 +1786,6 @@ msgstr ""
 "Class:舞娘\n"
 "Type :魔法型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 34, Page 3, Line 9, Pos (1,8)
 msgid ""
 "\n"
@@ -3318,18 +1794,6 @@ msgid ""
 msgstr ""
 "天赋　「舞娘」\n"
 "　魅力高。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 34, Page 3, Line 12, Pos (1,8)
 msgid ""
@@ -3341,18 +1805,6 @@ msgstr ""
 "天赋　「火焰魔术师」\n"
 "　火焰、超级魔法的威力上升，\n"
 "　消耗MP减少。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 34, Page 5, Line 12, Pos (1,8)
 msgid ""
@@ -3366,18 +1818,6 @@ msgstr ""
 "Class:旅行者\n"
 "Type :魔法战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 34, Page 5, Line 18, Pos (1,8)
 msgid ""
 "\n"
@@ -3388,18 +1828,6 @@ msgstr ""
 "天赋　「徒步旅行」\n"
 "　返回城镇时，根据在野外行走的距离等\n"
 "  获得经验值。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 34, Page 5, Line 22, Pos (1,8)
 msgid ""
@@ -3412,36 +1840,12 @@ msgstr ""
 "　毒会自然治愈。道具获得率2倍。\n"
 "　可以钓鱼。"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 34, Page 5, Line 26, Pos (1,8)
 msgid ""
 "\n"
 "\n"
 "　装備の制限が緩い。斧を装備可能。"
 msgstr "　装备限制较宽松。可以装备斧。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 36, Page 1, Line 6, Pos (16,4)
 msgid ""
@@ -3455,18 +1859,6 @@ msgstr ""
 "Class:武士\n"
 "Type :战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 36, Page 1, Line 12, Pos (16,4)
 msgid ""
 "\n"
@@ -3478,18 +1870,6 @@ msgstr ""
 "　攻击力非常高。\n"
 "　暴击及连续攻击的发生概率很高。"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 36, Page 1, Line 16, Pos (16,4)
 msgid ""
 "\n"
@@ -3500,18 +1880,6 @@ msgstr ""
 "以20%的概率使敌人的攻击无效 (攻击中除外)。\n"
 "无法熟练使用斧・小剑・弩。无法装备大部分防具。"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 36, Page 1, Line 20, Pos (16,4)
 msgid ""
 "\n"
@@ -3520,18 +1888,6 @@ msgid ""
 msgstr ""
 "装备东洋武器时，蓄力速度、暴击概率、\n"
 "连续攻击概率上升。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 36, Page 3, Line 10, Pos (16,4)
 msgid ""
@@ -3545,18 +1901,6 @@ msgstr ""
 "Class:阿利亚村姑\n"
 "Type :僧侣型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 36, Page 3, Line 14, Pos (16,4)
 msgid ""
 "\n"
@@ -3566,36 +1910,12 @@ msgstr ""
 "天赋　「尼迪亚人」\n"
 "　回复魔法的消耗MP变为通常的40%"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 36, Page 3, Line 17, Pos (16,4)
 msgid ""
 "\n"
 "一部の格闘武器を装備できるが、\n"
 "弓、小剣を装備できない"
 msgstr "可以装备一部分格斗武器，但不能装备弓、小剑"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 42, Page 1, Line 9, Pos (5,4)
 msgid ""
@@ -3609,18 +1929,6 @@ msgstr ""
 "Class:女忍者\n"
 "Type :魔法战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 42, Page 1, Line 15, Pos (5,4)
 msgid ""
 "\n"
@@ -3631,18 +1939,6 @@ msgstr ""
 "天赋　「女忍者与灵符师」\n"
 "　以1/5的概率回避所有攻击。\n"
 "　无法装备枪・弓・盾・铠・甲胄。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 42, Page 3, Line 7, Pos (5,4)
 msgid ""
@@ -3656,18 +1952,6 @@ msgstr ""
 "Class:水妖\n"
 "Type :魔法型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 42, Page 3, Line 18, Pos (5,4)
 msgid ""
 "\n"
@@ -3678,18 +1962,6 @@ msgstr ""
 "　不受水上及水中的惩罚。\n"
 "　在水中能力会提升。\n"
 "　在陆地上移动速度会降低。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 42, Page 5, Line 7, Pos (5,4)
 msgid ""
@@ -3703,18 +1975,6 @@ msgstr ""
 "Class:魔导战士\n"
 "Type :魔法战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 42, Page 5, Line 14, Pos (5,4)
 msgid ""
 "タレント　「トランス」\n"
@@ -3726,18 +1986,6 @@ msgstr ""
 "　发动后15秒内，获得武器・魔法伤害2倍、\n"
 "　倍速移动・消耗MP0的效果。\n"
 "　效果时间结束后，变为MP0・疲劳状态。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 42, Page 7, Line 8, Pos (5,4)
 msgid ""
@@ -3751,35 +1999,11 @@ msgstr ""
 "Class:佣人\n"
 "Type :魔法战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 42, Page 7, Line 14, Pos (5,4)
 msgid ""
 "\n"
 "タレント　「精気吸収」　"
 msgstr "天赋　「精气吸收」"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 42, Page 7, Line 16, Pos (5,4)
 msgid ""
@@ -3789,18 +2013,6 @@ msgid ""
 msgstr ""
 "　击破敌人时略微回复MP。\n"
 "　不受镰刀的反噬。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 43, Page 1, Line 14, Pos (9,6)
 msgid ""
@@ -3814,18 +2026,6 @@ msgstr ""
 "Class:枪手\n"
 "Type :战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 43, Page 1, Line 20, Pos (9,6)
 msgid ""
 "\n"
@@ -3836,18 +2036,6 @@ msgstr ""
 "天赋　「枪械精通」\n"
 "　使用枪时，伤害、暴击率、\n"
 "　蓄力速度增加。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 43, Page 3, Line 13, Pos (9,6)
 msgid ""
@@ -3861,18 +2049,6 @@ msgstr ""
 "Class:超能力少女\n"
 "Type :魔法型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 43, Page 3, Line 19, Pos (9,6)
 msgid ""
 "\n"
@@ -3883,18 +2059,6 @@ msgstr ""
 "天赋　「超能力」\n"
 "　根据装备武器的类型，\n"
 "  升级时的成长率会变化。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 43, Page 5, Line 8, Pos (9,6)
 msgid ""
@@ -3908,35 +2072,11 @@ msgstr ""
 "Class:导师守护者\n"
 "Type :魔法剑士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 43, Page 5, Line 14, Pos (9,6)
 msgid ""
 "\n"
 "タレント　「人形使い」(未実装)"
 msgstr "天赋　「人偶师」(未实装)"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 45, Page 1, Line 3, Pos (1,4)
 msgid ""
@@ -3950,18 +2090,6 @@ msgstr ""
 "Class:弓手\n"
 "Type :战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 45, Page 1, Line 9, Pos (1,4)
 msgid ""
 "\n"
@@ -3971,18 +2099,6 @@ msgstr ""
 "天赋　「箭矢制造」\n"
 "　可以消耗MP制作箭。"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 45, Page 1, Line 12, Pos (1,4)
 msgid ""
 "\n"
@@ -3991,18 +2107,6 @@ msgid ""
 msgstr ""
 "装备弓时，暴击率为2倍。装备弓时，\n"
 "攻击力进一步上升。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 45, Page 3, Line 8, Pos (1,4)
 msgid ""
@@ -4016,35 +2120,11 @@ msgstr ""
 "Class:圣天使\n"
 "Type :魔法型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 45, Page 3, Line 14, Pos (1,4)
 msgid ""
 "\n"
 "タレント　「ルカヴィ」「浮遊」　"
 msgstr "天赋　「卢卡维」「浮游」"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 45, Page 3, Line 16, Pos (1,4)
 msgid ""
@@ -4054,18 +2134,6 @@ msgid ""
 msgstr ""
 "　自动回避随机陷阱。\n"
 "　能力值虽高，但所需经验值150%。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 45, Page 5, Line 15, Pos (1,4)
 msgid ""
@@ -4079,18 +2147,6 @@ msgstr ""
 "Class:符文骑士\n"
 "Type :魔法战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 45, Page 5, Line 21, Pos (1,4)
 msgid ""
 "\n"
@@ -4100,18 +2156,6 @@ msgid ""
 msgstr ""
 "天赋　「魔封剑」\n"
 "　以20%的概率吸收魔法，并回复MP。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 45, Page 7, Line 3, Pos (1,4)
 msgid ""
@@ -4125,18 +2169,6 @@ msgstr ""
 "Class:符文骑士\n"
 "Type :魔法战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 45, Page 7, Line 7, Pos (1,4)
 msgid ""
 "\n"
@@ -4146,18 +2178,6 @@ msgid ""
 msgstr ""
 "天赋　「魔封剑」\n"
 "　以15%的概率吸收魔法，并回复MP。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 45, Page 7, Line 11, Pos (1,4)
 msgid ""
@@ -4169,18 +2189,6 @@ msgstr ""
 "所需经验值85%。可装备的武器、\n"
 "防具数量比通常更少。无法装备大剑、枪、部分铠、\n"
 "重铠、部分盾。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 45, Page 9, Line 2, Pos (1,4)
 msgid ""
@@ -4194,53 +2202,17 @@ msgstr ""
 "Class:素颜\n"
 "Type :万能型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 45, Page 9, Line 8, Pos (1,4)
 msgid ""
 "\n"
 "タレント　「すっぴん」　"
 msgstr "天赋　「素颜」"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 45, Page 9, Line 10, Pos (1,4)
 msgid ""
 "\n"
 "　全てのアイテムを装備できる。"
 msgstr "　可以装备所有道具。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 47, Page 1, Line 6, Pos (1,6)
 msgid ""
@@ -4254,18 +2226,6 @@ msgstr ""
 "Class:家庭教师\n"
 "Type :战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 47, Page 1, Line 12, Pos (1,6)
 msgid ""
 "\n"
@@ -4276,18 +2236,6 @@ msgstr ""
 "天赋　「家庭教师」\n"
 "　胸部\n"
 "　很大"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 47, Page 1, Line 16, Pos (1,6)
 msgid ""
@@ -4301,18 +2249,6 @@ msgstr ""
 "　防御・魔法防御2倍，\n"
 "　并几乎免疫所有状态异常。"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 47, Page 1, Line 20, Pos (1,6)
 msgid ""
 "　発動中はカルマ値が上昇していき、値が一定値以上\n"
@@ -4320,18 +2256,6 @@ msgid ""
 msgstr ""
 "　发动期间卡尔玛值会持续上升，\n"
 "　当值达到一定值以上时，发动期间会受到惩罚。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 47, Page 3, Line 9, Pos (1,6)
 msgid ""
@@ -4345,18 +2269,6 @@ msgstr ""
 "Class:富豪千金\n"
 "Type :魔法型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 47, Page 3, Line 15, Pos (1,6)
 msgid ""
 "\n"
@@ -4367,18 +2279,6 @@ msgstr ""
 "天赋　「长腿叔叔」\n"
 "　获得G、宝箱出现率提升。\n"
 "　地下城内存在的宝箱数量增加。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 47, Page 5, Line 2, Pos (1,6)
 msgid ""
@@ -4392,18 +2292,6 @@ msgstr ""
 "Class:沙兹\n"
 "Type :魔法战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 47, Page 5, Line 8, Pos (1,6)
 msgid ""
 "\n"
@@ -4415,35 +2303,11 @@ msgstr ""
 "　物理伤害120%。\n"
 "　不受水上的惩罚。"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 47, Page 5, Line 12, Pos (1,6)
 msgid ""
 "\n"
 "斧を装備可能。"
 msgstr "可以装备斧。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 48, Page 1, Line 12, Pos (1,2)
 msgid ""
@@ -4457,36 +2321,12 @@ msgstr ""
 "Class:巫女\n"
 "Type :战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 48, Page 1, Line 22, Pos (1,2)
 msgid ""
 "\n"
 "連続攻撃発生率が高い\n"
 "盾、重鎧を装備できない"
 msgstr "连续攻击发生率较高，无法装备盾、重铠"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 48, Page 3, Line 15, Pos (1,2)
 msgid ""
@@ -4500,18 +2340,6 @@ msgstr ""
 "Class:召唤士\n"
 "Type :魔法型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 48, Page 3, Line 21, Pos (1,2)
 msgid ""
 "\n"
@@ -4520,18 +2348,6 @@ msgid ""
 msgstr ""
 "天赋　「幻兽加护」\n"
 "　　魔法造成的伤害变为通常的120%。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 48, Page 5, Line 8, Pos (1,2)
 msgid ""
@@ -4545,18 +2361,6 @@ msgstr ""
 "Class:女神\n"
 "Type :魔法战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 48, Page 5, Line 14, Pos (1,2)
 msgid ""
 "\n"
@@ -4567,18 +2371,6 @@ msgstr ""
 "天赋　「女神」\n"
 "　能力值很高。\n"
 "　不易陷入状态异常。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 48, Page 5, Line 18, Pos (1,2)
 msgid ""
@@ -4592,18 +2384,6 @@ msgstr ""
 "　但伤害始终为8。\n"
 "　无法装备不净的武具。"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 48, Page 7, Line 15, Pos (1,2)
 msgid ""
 "\n"
@@ -4616,18 +2396,6 @@ msgstr ""
 "Class:妖精\n"
 "Type :妖精"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 48, Page 7, Line 21, Pos (1,2)
 msgid ""
 "\n"
@@ -4638,18 +2406,6 @@ msgstr ""
 "天赋　「浮游」\n"
 "　自动回避随机陷阱。\n"
 "　移动速度2倍"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 49, Page 1, Line 8, Pos (5,6)
 msgid ""
@@ -4663,18 +2419,6 @@ msgstr ""
 "Class:战士\n"
 "Type :纯战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 49, Page 1, Line 14, Pos (5,6)
 msgid ""
 "\n"
@@ -4683,18 +2427,6 @@ msgid ""
 msgstr ""
 "天赋　「武具熟练」\n"
 "　无视武具的惩罚效果。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 49, Page 3, Line 6, Pos (5,6)
 msgid ""
@@ -4708,18 +2440,6 @@ msgstr ""
 "Class:魔术师\n"
 "Type :魔法型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 49, Page 3, Line 12, Pos (5,6)
 msgid ""
 "\n"
@@ -4730,36 +2450,12 @@ msgstr ""
 "天赋　「精灵的援助」\n"
 "　可以不消耗原初蓝使用火焰・暴雪・雷电。"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 49, Page 3, Line 16, Pos (5,6)
 msgid ""
 "\n"
 "一部の格闘武器を装備できるが、\n"
 "小剣、弓を装備できない。"
 msgstr "可以装备部分格斗武器，但不能装备小剑、弓。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 49, Page 5, Line 8, Pos (5,6)
 msgid ""
@@ -4773,18 +2469,6 @@ msgstr ""
 "Class:宝物猎人\n"
 "Type :魔法战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 49, Page 5, Line 14, Pos (5,6)
 msgid ""
 "\n"
@@ -4794,18 +2478,6 @@ msgstr ""
 "天赋　「忍术」\n"
 "　必杀率、连续攻击率、宝物出现率、陷阱回\n"
 "　避率＋加成"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 50, Page 1, Line 13, Pos (5,2)
 msgid ""
@@ -4819,18 +2491,6 @@ msgstr ""
 "Class:亚马逊女战士\n"
 "Type :战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 50, Page 1, Line 19, Pos (5,2)
 msgid ""
 "\n"
@@ -4839,18 +2499,6 @@ msgid ""
 msgstr ""
 "天赋　「风之低语」\n"
 "　能力值很高。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 50, Page 3, Line 15, Pos (5,2)
 msgid ""
@@ -4864,18 +2512,6 @@ msgstr ""
 "Class:召唤士\n"
 "Type :魔法型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 50, Page 3, Line 22, Pos (5,2)
 msgid ""
 "\n"
@@ -4885,18 +2521,6 @@ msgid ""
 msgstr ""
 "天赋　「成长期」\n"
 "　升级所需经验值为通常的70%。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 50, Page 5, Line 9, Pos (5,2)
 msgid ""
@@ -4910,36 +2534,12 @@ msgstr ""
 "Class:侯爵之妹\n"
 "Type :魔法战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 50, Page 5, Line 16, Pos (5,2)
 msgid ""
 "\n"
 "タレント　「カリスマ」\n"
 "　？"
 msgstr "天赋　「魅力」　？"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 50, Page 7, Line 7, Pos (5,2)
 msgid ""
@@ -4953,18 +2553,6 @@ msgstr ""
 "Class:素颜\n"
 "Type :万能型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 50, Page 7, Line 14, Pos (5,2)
 msgid ""
 "\n"
@@ -4974,35 +2562,11 @@ msgstr ""
 "天赋　「素颜」\n"
 "　不存在装备品、技能的限制。"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 56, Page 3, Line 2, Pos (19,1)
 msgid ""
 "\n"
 "現在、このキャラクターは選択できません"
 msgstr "当前无法选择此角色"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 56, Page 4, Line 3, Pos (19,1)
 #. Contains choice at line 3 (2 options)
@@ -5041,18 +2605,6 @@ msgid ""
 "グラフィックの種類"
 msgstr "图像类型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 56, Page 4, Line 5, Pos (19,1)
 #. Choice (2 options, embedded in a message)
 #. ID 56, Page 4, Line 31, Pos (19,1)
@@ -5078,18 +2630,6 @@ msgstr ""
 "←\n"
 "→"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 56, Page 4, Line 18, Pos (19,1)
 #. Choice (2 options, embedded in a message)
 #. ID 56, Page 4, Line 57, Pos (19,1)
@@ -5101,18 +2641,6 @@ msgstr ""
 "旧\n"
 "新"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 56, Page 4, Line 55, Pos (19,1)
 #. Contains choice at line 3 (2 options)
 msgid ""
@@ -5120,35 +2648,11 @@ msgid ""
 "顔グラフィックの種類"
 msgstr "脸部图像类型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 56, Page 4, Line 107, Pos (19,1)
 msgid ""
 "\n"
 "\\N[22]は普通の子ですか？"
 msgstr "\\N[22]是普通女孩吗？"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 56, Page 4, Line 109, Pos (19,1)
 #. Choice (3 options)
@@ -5161,18 +2665,6 @@ msgstr ""
 "不，她有病。\n"
 "不知道。"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 56, Page 4, Line 124, Pos (19,1)
 #. Choice (2 options, embedded in a message)
 msgid ""
@@ -5181,18 +2673,6 @@ msgid ""
 msgstr ""
 "大\n"
 "小"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 56, Page 4, Line 137, Pos (19,1)
 #. Choice (2 options, embedded in a message)
@@ -5203,18 +2683,6 @@ msgstr ""
 "A（有上半身特写）\n"
 "B（无上半身特写）"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 56, Page 4, Line 150, Pos (19,1)
 #. Choice (2 options, embedded in a message)
 msgid ""
@@ -5223,18 +2691,6 @@ msgid ""
 msgstr ""
 "是胸部！\n"
 "是萝莉控！"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 56, Page 4, Line 189, Pos (19,1)
 #. Choice (2 options, embedded in a message)
@@ -5245,36 +2701,12 @@ msgstr ""
 "A（头发束起）\n"
 "B（头发放下）"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 56, Page 4, Line 205, Pos (19,1)
 #. Contains choice at line 3 (2 options)
 msgid ""
 "\n"
 "●の有無"
 msgstr "●的有无"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 56, Page 4, Line 207, Pos (19,1)
 #. Choice (2 options, embedded in a message)
@@ -5285,36 +2717,12 @@ msgstr ""
 "有\n"
 "无"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 56, Page 4, Line 218, Pos (19,1)
 #. Contains choice at line 3 (2 options)
 msgid ""
 "\n"
 "立ち絵目隠し"
 msgstr "立绘遮挡"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 56, Page 4, Line 220, Pos (19,1)
 #. Choice (2 options, embedded in a message)
@@ -5325,18 +2733,6 @@ msgstr ""
 "不遮挡\n"
 "遮挡"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 56, Page 4, Line 235, Pos (19,1)
 #. Choice (2 options, embedded in a message)
 msgid ""
@@ -5346,18 +2742,6 @@ msgstr ""
 "武器显示ON\n"
 "武器显示OFF"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 56, Page 4, Line 248, Pos (19,1)
 #. Choice (2 options, embedded in a message)
 msgid ""
@@ -5366,18 +2750,6 @@ msgid ""
 msgstr ""
 "←（制服A）\n"
 "→（制服B）"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 61, Page 1, Line 8, Pos (16,8)
 msgid ""
@@ -5391,18 +2763,6 @@ msgstr ""
 "Class:巫女\n"
 "Type :战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 61, Page 1, Line 14, Pos (16,8)
 msgid ""
 "\n"
@@ -5411,18 +2771,6 @@ msgid ""
 msgstr ""
 "天赋　「刚拳」\n"
 "　装备格斗系武器时暴击率上升。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 61, Page 3, Line 3, Pos (16,8)
 msgid ""
@@ -5436,18 +2784,6 @@ msgstr ""
 "Class:魅魔\n"
 "Type :魔法型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 61, Page 3, Line 9, Pos (16,8)
 msgid ""
 "\n"
@@ -5458,36 +2794,12 @@ msgstr ""
 "天赋　「魅魔」\n"
 "　受到的EX伤害会转换为HP和MP。"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 61, Page 3, Line 13, Pos (16,8)
 msgid ""
 "\n"
 "\n"
 "　？？？時でも能力が低下しない。"
 msgstr "　即使处于？？？时能力也不会下降。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 61, Page 3, Line 16, Pos (16,8)
 msgid ""
@@ -5500,18 +2812,6 @@ msgstr ""
 "　装备中的武器为格斗类型且为物理属性时，\n"
 "  会变为吸收属性。"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 61, Page 3, Line 20, Pos (16,8)
 msgid ""
 "\n"
@@ -5522,18 +2822,6 @@ msgstr ""
 "　装备中的武器为格斗类型时，\n"
 "　　对人类类型敌人的伤害增加。"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 61, Page 3, Line 24, Pos (16,8)
 msgid ""
 "\n"
@@ -5542,18 +2830,6 @@ msgid ""
 msgstr ""
 "天赋　「浮游」\n"
 "　自动回避随机陷阱。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 63, Page 1, Line 6, Pos (1,10)
 msgid ""
@@ -5567,18 +2843,6 @@ msgstr ""
 "Class:龙？\n"
 "Type :战士型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 63, Page 1, Line 12, Pos (1,10)
 msgid ""
 "\n"
@@ -5589,18 +2853,6 @@ msgstr ""
 "天赋　「龙之力」\n"
 "　可以使用攻击大范围的龙息，\n"
 "　多次使用后会进化为更强的吐息。"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 63, Page 3, Line 16, Pos (1,10)
 msgid ""
@@ -5614,18 +2866,6 @@ msgstr ""
 "Class:穿越者\n"
 "Type :魔法型"
 
-
-
-
-
-
-
-
-
-
-
-
-
 #. ID 63, Page 3, Line 22, Pos (1,10)
 msgid ""
 "\n"
@@ -5636,18 +2876,6 @@ msgstr ""
 "天赋　「才女之杖」\n"
 "　用杖进行普通攻击时\n"
 "　会用魔法将周围吹飞"
-
-
-
-
-
-
-
-
-
-
-
-
 
 #. ID 63, Page 3, Line 26, Pos (1,10)
 msgid ""
@@ -5660,14 +2888,6 @@ msgstr ""
 "　通过信赖并念动法杖来释放波动。\n"
 "　此杖攻击在沉默状态下也能发动，无MP消耗"
 
-
-
-
-
-
-
-
-
 msgid ""
 "\n"
 "Name :\\N[65]\n"
@@ -5678,14 +2898,6 @@ msgstr ""
 "Name :\\N[65]\n"
 "Class:忍之后裔\n"
 "Type :其他型"
-
-
-
-
-
-
-
-
 
 msgid ""
 "タレント　「古式忍術」　\n"
@@ -5698,14 +2910,6 @@ msgstr ""
 "但可装备固有忍术。\n"
 "无法装备杖、枪械、重型武器与重型防具。"
 
-
-
-
-
-
-
-
-
 msgid ""
 "独自の育成体系をもつ。\n"
 "精神と時の部屋から専用部屋へ移動し、\n"
@@ -5717,24 +2921,12 @@ msgstr ""
 "在那里学习忍术与被动技能。\n"
 "详情将在该房间内说明。"
 
-
-
-
-
-
-
-
-
 msgid ""
 "← (柔らかい)\n"
 "→ (バキバキ)"
 msgstr ""
 "← (柔软)\n"
 "→ (块块分明)"
-
-
-
-
 
 msgid ""
 "\n"

@@ -12,10 +12,6 @@ msgstr ""
 "Plural-Forms: \n"
 "X-CreatedBy: LcfTrans\n"
 
-
-
-
-
 #. ID 2, Page 2, Line 257, Pos (2,0)
 #. ID 3, Page 2, Line 104, Pos (3,0)
 #. ID 3, Page 2, Line 197, Pos (3,0)
@@ -29,10 +25,6 @@ msgstr ""
 #. ID 13, Page 3, Line 8, Pos (10,0)
 msgid "………？"
 msgstr "………？"
-
-
-
-
 
 #. ID 2, Page 2, Line 258, Pos (2,0)
 #. ID 3, Page 2, Line 105, Pos (3,0)
@@ -53,20 +45,12 @@ msgstr ""
 "………\n"
 "\\.\\.………！！"
 
-
-
-
-
 #. ID 2, Page 2, Line 272, Pos (2,0)
 #. ID 7, Page 2, Line 272, Pos (2,1)
 msgid ""
 "スライムは\\n[\\v[6]]の腸内に\n"
 "粘菌型寄生虫を送り込んだ！！"
 msgstr "史莱姆将黏菌型寄生虫送入了\\n[\\v[6]]的肠道内！！"
-
-
-
-
 
 #. ID 2, Page 2, Line 281, Pos (2,0)
 #. ID 3, Page 2, Line 125, Pos (3,0)
@@ -83,10 +67,6 @@ msgstr "史莱姆将黏菌型寄生虫送入了\\n[\\v[6]]的肠道内！！"
 msgid "\\n[\\v[6]]は寄生されてしまった！"
 msgstr "\\n[\\v[6]]被寄生了！"
 
-
-
-
-
 #. ID 2, Page 2, Line 289, Pos (2,0)
 #. ID 4, Page 3, Line 174, Pos (4,0)
 #. ID 7, Page 2, Line 289, Pos (2,1)
@@ -94,27 +74,15 @@ msgstr "\\n[\\v[6]]被寄生了！"
 msgid "\\n[\\v[6]]は新たな寄生虫を宿してしまった！"
 msgstr "\\n[\\v[6]]寄宿了新的寄生虫！"
 
-
-
-
-
 #. ID 2, Page 2, Line 322, Pos (2,0)
 #. ID 7, Page 2, Line 322, Pos (2,1)
 msgid "\\n[\\v[6]]は\\N[101]\\N[102]\\N[103]\\N[104]を奪われた！"
 msgstr "\\n[\\v[6]]被夺走了\\N[101]\\N[102]\\N[103]\\N[104]！"
 
-
-
-
-
 #. ID 2, Page 2, Line 325, Pos (2,0)
 #. ID 7, Page 2, Line 325, Pos (2,1)
 msgid "\\n[\\v[6]]は\\N[101]\\N[102]\\N[103]\\N[104]を脱がされた！"
 msgstr "\\n[\\v[6]]被脱去了\\N[101]\\N[102]\\N[103]\\N[104]！"
-
-
-
-
 
 #. ID 3, Page 2, Line 117, Pos (3,0)
 #. ID 3, Page 2, Line 210, Pos (3,0)
@@ -129,10 +97,6 @@ msgstr ""
 "混在敌人的责弄中，\n"
 "有什么东西侵入了\\n[\\v[6]]的尿道！"
 
-
-
-
-
 #. ID 4, Page 3, Line 94, Pos (4,0)
 #. ID 9, Page 3, Line 94, Pos (4,1)
 msgid ""
@@ -143,10 +107,6 @@ msgstr ""
 "\\n[103]\\n[102]我…这、还是第一次……明明…\n"
 "\\n[103]\\n[104]\\^"
 
-
-
-
-
 #. ID 4, Page 3, Line 103, Pos (4,0)
 #. ID 9, Page 3, Line 103, Pos (4,1)
 msgid ""
@@ -156,10 +116,6 @@ msgstr ""
 "\\n[102]呀…啊……那、那里……！\\n[103]\\n[102]进、\n"
 "进到…屁股…洞…里…去了……\\n[103]\\n[104]\\^"
 
-
-
-
-
 #. ID 4, Page 3, Line 157, Pos (4,0)
 #. ID 9, Page 3, Line 157, Pos (4,1)
 msgid ""
@@ -168,10 +124,6 @@ msgid ""
 msgstr ""
 "混在被注入的敌人体液中，\n"
 "有什么东西侵入了\\n[\\v[6]]的肠道！！"
-
-
-
-
 
 #. ID 12, Page 2, Line 10, Pos (8,0)
 msgid ""
@@ -183,10 +135,6 @@ msgstr ""
 "启动机械士兵方阵。\\!\n"
 "全体人员，请立即避难。"
 
-
-
-
-
 #. ID 13, Page 3, Line 20, Pos (10,0)
 msgid ""
 "下水の中の何かが\\n[\\v[6]]の肛門に張り付き、\n"
@@ -195,28 +143,16 @@ msgstr ""
 "下水道中的某物贴在了\\n[\\v[6]]的肛门上，\n"
 "侵入了肠道！"
 
-
-
-
-
 #. ID 13, Page 3, Line 47, Pos (10,0)
 msgid ""
 "下水の中から新たな寄生虫が\\n[\\v[6]]の\n"
 "腸内へ潜り込む！"
 msgstr "新的寄生虫从下水道中潜入了\\n[\\v[6]]的肠道！"
 
-
-
-
-
 #. ID 13, Page 3, Line 76, Pos (10,0)
 #. ID 13, Page 3, Line 99, Pos (10,0)
 msgid "………"
 msgstr "………"
-
-
-
-
 
 #. ID 13, Page 3, Line 77, Pos (10,0)
 msgid ""
@@ -226,10 +162,6 @@ msgstr ""
 "…感觉不舒服。\\!\n"
 "看来病毒从伤口感染了。"
 
-
-
-
-
 #. ID 13, Page 3, Line 100, Pos (10,0)
 msgid ""
 "…体が熱い。\\!\n"
@@ -238,35 +170,19 @@ msgstr ""
 "…身体发热。\\!\n"
 "看来病毒从伤口感染了。"
 
-
-
-
-
 #. ID 58, Page 3, Line 7, Pos (24,16)
 msgid "………\\.\\^"
 msgstr "………\\.\\^"
 
-
-
-
-
 #. ID 58, Page 3, Line 8, Pos (24,16)
 msgid "………何も起きない。\\.\\^"
 msgstr "………什么也没发生。\\.\\^"
-
-
-
-
 
 #. ID 58, Page 3, Line 23, Pos (24,16)
 msgid ""
 "吐きだされた肉蟲が\\n[\\v[6]]の\n"
 "身体にへばり付いた！"
 msgstr "被吐出的肉虫贴在了\\n[\\v[6]]的身体上！"
-
-
-
-
 
 #. ID 58, Page 3, Line 32, Pos (24,16)
 msgid ""
@@ -276,17 +192,9 @@ msgstr ""
 "………但是，\n"
 "\\n[\\v[6]]的身体似乎已经没有寄生的余地了。"
 
-
-
-
-
 #. ID 58, Page 3, Line 34, Pos (24,16)
 msgid "蟲はそのままどこかへと去っていった。"
 msgstr "虫就那样去了某处。"
-
-
-
-
 
 #. ID 58, Page 3, Line 42, Pos (24,16)
 msgid ""
@@ -296,26 +204,14 @@ msgstr ""
 "但寄生虫不久便从被橡胶服包裹的\\n[\\v[6]]的身体\n"
 "上离开了。"
 
-
-
-
-
 #. ID 58, Page 3, Line 50, Pos (24,16)
 msgid "\\n[\\v[6]]は蟲に寄生されてしまった！"
 msgstr "\\n[\\v[6]]被虫寄生了！"
-
-
-
-
 
 #. ID 74, Page 2, Line 3, Pos (44,29)
 #. Contains choice at line 2 (2 options)
 msgid "ここで釣りができそうだ。"
 msgstr "这里似乎能钓鱼。"
-
-
-
-
 
 #. ID 74, Page 2, Line 10, Pos (44,29)
 #. Choice (2 options, embedded in a message)
@@ -326,17 +222,9 @@ msgstr ""
 "钓鱼\n"
 "不、什么…"
 
-
-
-
-
 #. ID 74, Page 2, Line 29, Pos (44,29)
 msgid "釣り竿を装備していない。"
 msgstr "没有装备钓竿。"
-
-
-
-
 
 #. ID 74, Page 2, Line 39, Pos (44,29)
 msgid "釣りを始めた。"

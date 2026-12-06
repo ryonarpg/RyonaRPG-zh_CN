@@ -12,14 +12,6 @@ msgstr ""
 "Plural-Forms: \n"
 "X-CreatedBy: LcfTrans\n"
 
-
-
-
-
-
-
-
-
 #. ID 15, Page 2, Line 5, Pos (3,4)
 #. ID 16, Page 2, Line 5, Pos (4,4)
 #. ID 17, Page 2, Line 5, Pos (5,4)
@@ -27,24 +19,12 @@ msgstr ""
 msgid "!!"
 msgstr "!!"
 
-
-
-
-
-
-
-
-
 #. ID 15, Page 2, Line 18, Pos (3,4)
 #. ID 16, Page 2, Line 18, Pos (4,4)
 #. ID 17, Page 2, Line 18, Pos (5,4)
 #. ID 18, Page 2, Line 18, Pos (2,4)
 msgid "先に\\n[\\v[1058]]を安全な場所へ運ぼう。"
 msgstr "先把\\n[\\v[1058]]运到安全的地方吧。"
-
-
-
-
 
 msgid ""
 "ミード酒って独特な風味が癖になるよね。\n"

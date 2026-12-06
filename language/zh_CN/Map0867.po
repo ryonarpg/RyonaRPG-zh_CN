@@ -12,10 +12,6 @@ msgstr ""
 "Plural-Forms: \n"
 "X-CreatedBy: LcfTrans\n"
 
-
-
-
-
 #. ID 13, Page 3, Line 3, Pos (10,7)
 #. ID 13, Page 6, Line 3, Pos (10,7)
 #. ID 13, Page 9, Line 3, Pos (10,7)
@@ -25,10 +21,6 @@ msgid ""
 "何も入っていない……"
 msgstr "里面什么也没有……"
 
-
-
-
-
 #. ID 13, Page 4, Line 2, Pos (10,7)
 #. ChangeHeroName (Actor 101)
 #. ID 13, Page 7, Line 2, Pos (10,7)
@@ -36,10 +28,6 @@ msgstr "里面什么也没有……"
 msgctxt "actors.name"
 msgid "使用済"
 msgstr "已使用"
-
-
-
-
 
 #. ID 13, Page 4, Line 6, Pos (10,7)
 #. ChangeHeroName (Actor 101)
@@ -49,10 +37,6 @@ msgctxt "actors.name"
 msgid "１回だけ使用"
 msgstr "仅可使用1次"
 
-
-
-
-
 #. ID 13, Page 4, Line 7, Pos (10,7)
 #. ChangeHeroName (Actor 102)
 #. ID 13, Page 7, Line 7, Pos (10,7)
@@ -61,20 +45,12 @@ msgctxt "actors.name"
 msgid "可能"
 msgstr "可能"
 
-
-
-
-
 #. ID 13, Page 4, Line 12, Pos (10,7)
 #. Contains choice at line 2 (3 options)
 #. ID 13, Page 7, Line 12, Pos (10,7)
 #. Contains choice at line 2 (3 options)
 msgid "何を行いますか？"
 msgstr "要做什么？"
-
-
-
-
 
 #. ID 13, Page 4, Line 13, Pos (10,7)
 #. Choice (3 options, embedded in a message)
@@ -89,10 +65,6 @@ msgstr ""
 "存档（\\c[9]可无限次使用\\c[0]）\n"
 "什么都不做"
 
-
-
-
-
 #. ID 13, Page 4, Line 16, Pos (10,7)
 #. ID 13, Page 7, Line 16, Pos (10,7)
 msgid ""
@@ -100,25 +72,13 @@ msgid ""
 "何も起きなかった……"
 msgstr "什么也没有发生……"
 
-
-
-
-
 #. ID 13, Page 8, Line 10, Pos (10,7)
 msgid "\\N[101]\\N[102]\\N[103]\\N[104]を２個手に入れた。"
 msgstr "获得了2个\\N[101]\\N[102]\\N[103]\\N[104]。"
 
-
-
-
-
 #. ID 13, Page 8, Line 19, Pos (10,7)
 msgid "\\N[101]\\N[102]\\N[103]\\N[104]を５個手に入れた。"
 msgstr "获得了5个\\N[101]\\N[102]\\N[103]\\N[104]。"
-
-
-
-
 
 #. ID 13, Page 10, Line 3, Pos (10,7)
 msgid ""
@@ -130,10 +90,6 @@ msgstr ""
 "「以前，这里还没荒废时的事啦。\n"
 "　有一位跳瀑布的名人哦。"
 
-
-
-
-
 #. ID 13, Page 10, Line 6, Pos (10,7)
 msgid ""
 "　その人が言うには、\n"
@@ -143,10 +99,6 @@ msgstr ""
 "　据那个人说，\\c[9]　只要时机刚好地按下「Z键」\n"
 "　\\c[0]，\n"
 "　就不会受到伤害。"
-
-
-
-
 
 #. ID 13, Page 10, Line 9, Pos (10,7)
 msgid ""
