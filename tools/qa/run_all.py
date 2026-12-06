@@ -78,7 +78,7 @@ def main():
                 if st and st[0] in BAD_START:
                     if not (e['ctx'] == 'actors.name' and e['msgid'].strip().startswith('、')):
                         line_start += 1
-                elif i > 0 and st and st[0] in ('！', '？'):
+                elif i > 0 and st and st[0] in ('！', '？') and re.sub(r'[！？\u3000 」』]+', '', st):
                     prev_st = lines[i - 1].strip()
                     is_prev_speaker = prev_st.startswith('\\>') or bool(re.match(r'^(\\[cC]\[\d+\])?【[^】]+】(\\[cC]\[\d+\])?$', prev_st))
                     mi_same = i < len(mi_lines) and mi_lines[i].strip()[:1] in ('！', '？')

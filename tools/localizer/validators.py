@@ -137,7 +137,7 @@ def validate(mid, tr, ctx='', has_face=False):
                 add('info', 'line_start_ellipsis', '第 %d 行以省略号开头' % i, i)
             elif not (ctx == 'actors.name' and st[0] == '、'):
                 add('error', 'line_start_punct', '第 %d 行以标点开头：%s' % (i, st[0]), i)
-        elif i > 1 and st and st[0] in ('！', '？'):
+        elif i > 1 and st and st[0] in ('！', '？') and re.sub(r'[！？\u3000 」』]+', '', st):
             prev_st = lines[i - 2].strip()
             is_prev_speaker = prev_st.startswith('\\>') or bool(re.match(r'^(\\[cC]\[\d+\])?【[^】]+】(\\[cC]\[\d+\])?$', prev_st))
             mid_same = i - 1 < len(mid_lines) and mid_lines[i - 1].strip()[:1] in ('！', '？')

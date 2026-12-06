@@ -1505,13 +1505,17 @@ msgstr ""
 msgid ""
 "\\n[\\v[6]]\n"
 "「はぁ……はぁ……"
-msgstr "\\n[\\v[6]]「哈啊……哈啊……"
+msgstr ""
+"\\n[\\v[6]]\n"
+"「哈啊……哈啊……"
 
 #. ID 79, Page 1, Line 15, Pos (0,21)
 msgid ""
 "\\n[\\v[6]]\n"
 "「やっと着いた…"
-msgstr "\\n[\\v[6]]「终于到了…"
+msgstr ""
+"\\n[\\v[6]]\n"
+"「终于到了…"
 
 #. ID 79, Page 1, Line 21, Pos (0,21)
 msgid ""
@@ -1583,7 +1587,9 @@ msgstr ""
 msgid ""
 "\\n[\\v[6]]\n"
 "「くっ……ぅ……"
-msgstr "\\n[\\v[6]]「唔……呜……"
+msgstr ""
+"\\n[\\v[6]]\n"
+"「唔……呜……"
 
 #. ID 79, Page 1, Line 82, Pos (0,21)
 msgid ""
@@ -1597,7 +1603,9 @@ msgstr ""
 msgid ""
 "\\n[\\v[6]]\n"
 "「どうにかして探さないと……"
-msgstr "\\n[\\v[6]]「得想办法找到才行……"
+msgstr ""
+"\\n[\\v[6]]\n"
+"「得想办法找到才行……"
 
 #. ID 79, Page 1, Line 92, Pos (0,21)
 msgid ""
