@@ -2536,9 +2536,7 @@ msgid ""
 "\n"
 "タレント　「カリスマ」\n"
 "　？"
-msgstr ""
-"天赋　「魅力」\n"
-"　？"
+msgstr "天赋　「魅力」　？"
 
 #. ID 50, Page 7, Line 7, Pos (5,2)
 msgid ""

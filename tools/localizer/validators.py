@@ -113,6 +113,7 @@ def validate(mid, tr, ctx='', has_face=False):
         add('error', 'multiline_description', '说明栏为单行显示，不能包含换行符', 0)
 
     lines = tr.split('\n')
+    mid_lines = mid.split('\n')
     if is_single_line_desc and '\n' in tr:
         joined_cells = cells(tr.replace('\n', ''))
         if joined_cells > 50:
@@ -127,14 +128,20 @@ def validate(mid, tr, ctx='', has_face=False):
             continue
         if c > 50:
             add('error', 'width_error', '第 %d 行 %d 单元，超过 50 上限' % (i, c), i)
-        elif has_face and c > 38:
-            add('warning', 'face_width_warn', '带头像消息第 %d 行 %d 单元，超过 38 单元上限' % (i, c), i)
+        elif has_face and c > 36:
+            add('warning', 'face_width_warn', '带头像消息第 %d 行 %d 单元，超过 36 单元上限' % (i, c), i)
         elif c > 46:
             add('warning', 'width_warn', '第 %d 行 %d 单元，超过 46 建议值（仍在 50 内）' % (i, c), i)
         if st and st[0] in BAD_START:
             if st[0] == '…':
                 add('info', 'line_start_ellipsis', '第 %d 行以省略号开头' % i, i)
             elif not (ctx == 'actors.name' and st[0] == '、'):
+                add('error', 'line_start_punct', '第 %d 行以标点开头：%s' % (i, st[0]), i)
+        elif i > 1 and st and st[0] in ('！', '？'):
+            prev_st = lines[i - 2].strip()
+            is_prev_speaker = prev_st.startswith('\\>') or bool(re.match(r'^(\\[cC]\[\d+\])?【[^】]+】(\\[cC]\[\d+\])?$', prev_st))
+            mid_same = i - 1 < len(mid_lines) and mid_lines[i - 1].strip()[:1] in ('！', '？')
+            if not is_prev_speaker and not mid_same:
                 add('error', 'line_start_punct', '第 %d 行以标点开头：%s' % (i, st[0]), i)
         if st and st[-1] in BAD_END:
             add('error', 'line_end_open', '第 %d 行以开引号/括号结尾：%s' % (i, st[-1]), i)
