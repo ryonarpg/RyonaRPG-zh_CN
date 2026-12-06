@@ -114,8 +114,6 @@ def save_paletted(im, palette, path):
 
 made = 0
 for iid, name, desc in items:
-    if iid > 1900:
-        continue
     zh_name = translate(name)
     zh_desc = translate(desc)
     # Name image

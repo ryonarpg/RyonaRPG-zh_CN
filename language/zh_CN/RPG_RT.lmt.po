@@ -5779,3 +5779,15 @@ msgstr "1441_费洛梅多斯"
 #. ID 1443
 msgid "1442 監獄"
 msgstr "1442 监狱"
+
+#. 0000
+msgid "RyonaRPG  ver. 2022/08"
+msgstr "RyonaRPG  ver. 2022/08"
+
+#. 1443
+msgid "1443 りんご忍術用空間"
+msgstr "1443 林檎忍术用空间"
+
+#. 1444
+msgid "忍術隠し部屋"
+msgstr "忍术隐藏房间"

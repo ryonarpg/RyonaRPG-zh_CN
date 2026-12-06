@@ -1,0 +1,12 @@
+﻿msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+
+#. ID 0034, Page 0003
+msgid ""
+"木を隠すなら森の中。\n"
+"箱を隠すなら滝の裏ってね。"
+msgstr ""
+"藏木于林。\n"
+"藏箱于瀑布之后呢。"

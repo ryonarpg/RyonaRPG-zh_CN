@@ -15,3 +15,7 @@ msgstr ""
 #. ID 57, Page 1, Line 11, Pos (2,7)
 msgid "小さな鍵を手に入れた"
 msgstr "获得了小钥匙"
+
+#. ID 0012, Page 0003
+msgid "こういう床にロマンを感じるんだよなあ"
+msgstr "对这种地板莫名觉得很浪漫啊"

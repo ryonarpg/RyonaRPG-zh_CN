@@ -18836,3 +18836,823 @@ msgstr "default_term"
 msgctxt "terms.easyrpg_battle2k3_item"
 msgid "default_term"
 msgstr "default_term"
+
+#. 0065
+msgctxt "actors.name"
+msgid "りんご"
+msgstr "林檎"
+
+#. 0065
+msgctxt "actors.title"
+msgid "忍の末裔"
+msgstr "忍者后裔"
+
+#. 0039
+msgctxt "skills.name"
+msgid "古式忍術"
+msgstr "古式忍术"
+
+#. 0039
+msgctxt "skills.description"
+msgid "従来の魔法装備不可。固有の魔法体系が装備可能。"
+msgstr "无法装备常规魔法。可装备固有魔法体系。"
+
+#. 0961
+msgctxt "items.name"
+msgid "聖石の欠片"
+msgstr "圣石碎片"
+
+#. 0961
+msgctxt "items.description"
+msgid "[格闘]古代の悪魔をその身に呼び降ろす。アルテマ専用"
+msgstr "[格斗]将古代恶魔降临己身。阿尔蒂玛专用"
+
+#. 0962
+msgctxt "items.name"
+msgid "褪せた聖石"
+msgstr "褪色圣石"
+
+#. 0962
+msgctxt "items.description"
+msgid "[格闘]異界の悪魔をその身に呼び降ろす。アルテマ専用"
+msgstr "[格斗]将异界恶魔降临己身。阿尔蒂玛专用"
+
+#. 0963
+msgctxt "items.name"
+msgid "聖石の欠片【魔杖】"
+msgstr "圣石碎片【魔杖】"
+
+#. 0963
+msgctxt "items.description"
+msgid "[杖]古代の悪魔をその身に呼び降ろす。アルテマ専用"
+msgstr "[杖]将古代恶魔降临己身。阿尔蒂玛专用"
+
+#. 0964
+msgctxt "items.name"
+msgid "褪せた聖石【魔杖】"
+msgstr "褪色圣石【魔杖】"
+
+#. 0964
+msgctxt "items.description"
+msgid "[杖]異界の悪魔をその身に呼び降ろす。アルテマ専用"
+msgstr "[杖]将异界恶魔降临己身。阿尔蒂玛专用"
+
+#. 1090
+msgctxt "items.name"
+msgid "九鬼正宗"
+msgstr "九鬼正宗"
+
+#. 1090
+msgctxt "items.description"
+msgid "[短剣]名工「正宗」の短刀。海を制する力を持つという"
+msgstr "[短剑]名匠「正宗」的短刀。据说拥有制海之力"
+
+#. 1091
+msgctxt "items.name"
+msgid "日緋色金"
+msgstr "日绯色金"
+
+#. 1091
+msgctxt "items.description"
+msgid "[格闘]幻の金属で作られた篭手。増力聖"
+msgstr "[格斗]用梦幻金属制成的护手。增力圣"
+
+#. 1092
+msgctxt "items.name"
+msgid "飛刃【巫覡】"
+msgstr "飞刃【巫觋】"
+
+#. 1092
+msgctxt "items.description"
+msgid "[鎖鎌]一対の霊石が編み込まれた鎖鎌。増炎雷氷"
+msgstr "[锁镰]编织了一对灵石的锁镰。增炎雷冰"
+
+#. 1728
+msgctxt "items.name"
+msgid "ラピスラズリ"
+msgstr "青金石"
+
+#. 1728
+msgctxt "items.description"
+msgid "[素]試練と幸運を象徴する夜の宝石"
+msgstr "[素]象征试炼与幸运的夜之宝石"
+
+#. 1729
+msgctxt "items.name"
+msgid "トルマリン"
+msgstr "碧玺"
+
+#. 1729
+msgctxt "items.description"
+msgid "[素]調停と守護を象徴する虹の宝石"
+msgstr "[素]象征调停与守护的虹之宝石"
+
+#. 1901
+msgctxt "items.name"
+msgid "1901ここから固有忍術"
+msgstr "1901从这里开始是固有忍术"
+
+#. 1902
+msgctxt "items.name"
+msgid "火遁"
+msgstr "火遁"
+
+#. 1902
+msgctxt "items.description"
+msgid "[通]炎属性の魔法ダメージ(MP:5,溜め10%)"
+msgstr "[通]炎属性魔法伤害(MP:5,蓄力10%)"
+
+#. 1903
+msgctxt "items.name"
+msgid "氷遁"
+msgstr "冰遁"
+
+#. 1903
+msgctxt "items.description"
+msgid "[通]氷属性の魔法ダメージ(MP:5,溜め10%)"
+msgstr "[通]冰属性魔法伤害(MP:5,蓄力10%)"
+
+#. 1904
+msgctxt "items.name"
+msgid "雷遁"
+msgstr "雷遁"
+
+#. 1904
+msgctxt "items.description"
+msgid "[通]雷属性の魔法ダメージ(MP:5,溜め10%)"
+msgstr "[通]雷属性魔法伤害(MP:5,蓄力10%)"
+
+#. 1905
+msgctxt "items.name"
+msgid "溶遁"
+msgstr "溶遁"
+
+#. 1905
+msgctxt "items.description"
+msgid "[通]水属性の魔法ダメージ(MP:10,溜め15%)"
+msgstr "[通]水属性魔法伤害(MP:10,蓄力15%)"
+
+#. 1906
+msgctxt "items.name"
+msgid "金遁"
+msgstr "金遁"
+
+#. 1906
+msgctxt "items.description"
+msgid "[通]無属性魔法。獲得G増加(MP:10,溜め15%)"
+msgstr "[通]无属性魔法。获得G增加(MP:10,蓄力15%)"
+
+#. 1907
+msgctxt "items.name"
+msgid "閃遁"
+msgstr "闪遁"
+
+#. 1907
+msgctxt "items.description"
+msgid "[通]聖属性の魔法ダメージ。溜め専用(MP:－,溜め15%)"
+msgstr "[通]圣属性魔法伤害。蓄力专用(MP:-,蓄力15%)"
+
+#. 1908
+msgctxt "items.name"
+msgid "土遁"
+msgstr "土遁"
+
+#. 1908
+msgctxt "items.description"
+msgid "[通]物理属性の魔法ダメージ。(MP:15,溜め40%)"
+msgstr "[通]物理属性魔法伤害。(MP:15,蓄力40%)"
+
+#. 1909
+msgctxt "items.name"
+msgid "血遁"
+msgstr "血遁"
+
+#. 1909
+msgctxt "items.description"
+msgid "[通]溜無⇒吸収属性、溜⇒無属性(MP10,溜め10%+自傷)"
+msgstr "[通]未蓄⇒吸收、蓄⇒无属性(MP10,蓄力10%+自伤)"
+
+#. 1910
+msgctxt "items.name"
+msgid "日遁"
+msgstr "日遁"
+
+#. 1910
+msgctxt "items.description"
+msgid "[通]聖属性の魔法ダメージ(MP:30,溜め25%)"
+msgstr "[通]圣属性魔法伤害(MP:30,蓄力25%)"
+
+#. 1911
+msgctxt "items.name"
+msgid "月遁"
+msgstr "月遁"
+
+#. 1911
+msgctxt "items.description"
+msgid "[通]力属性の魔法ダメージ(MP:30,溜め25%)"
+msgstr "[通]力属性魔法伤害(MP:30,蓄力25%)"
+
+#. 1912
+msgctxt "items.name"
+msgid "星遁"
+msgstr "星遁"
+
+#. 1912
+msgctxt "items.description"
+msgid "[通]無属性の魔法ダメージ(MP:50,溜め50%)"
+msgstr "[通]无属性魔法伤害(MP:50,蓄力50%)"
+
+#. 1913
+msgctxt "items.name"
+msgid "冥遁"
+msgstr "冥遁"
+
+#. 1913
+msgctxt "items.description"
+msgid "[通]力属性の範囲魔法ダメージ(MP:50,溜め50%)"
+msgstr "[通]力属性范围魔法伤害(MP:50,蓄力50%)"
+
+#. 1914
+msgctxt "items.name"
+msgid "影遁"
+msgstr "影遁"
+
+#. 1914
+msgctxt "items.description"
+msgid "[通]力属性の魔法ダメージ(MP:15,溜め40%)"
+msgstr "[通]力属性魔法伤害(MP:15,蓄力40%)"
+
+#. 1915
+msgctxt "items.name"
+msgid "魂遁"
+msgstr "魂遁"
+
+#. 1915
+msgctxt "items.description"
+msgid "[通]成長する忍術。無属性　(MP:50,溜め50%)"
+msgstr "[通]成长型忍术。无属性 (MP:50,蓄力50%)"
+
+#. 1930
+msgctxt "items.name"
+msgid "付与系忍術"
+msgstr "赋予系忍术"
+
+#. 1931
+msgctxt "items.name"
+msgid "開門"
+msgstr "开门"
+
+#. 1931
+msgctxt "items.description"
+msgid "[付]物理攻撃120%(MP:2%)"
+msgstr "[付]物理攻击120%(MP:2%)"
+
+#. 1932
+msgctxt "items.name"
+msgid "一隻眼"
+msgstr "独眼"
+
+#. 1932
+msgctxt "items.description"
+msgid "[付]クリティカル率が増加する(MP:2%)"
+msgstr "[付]暴击率提升(MP:2%)"
+
+#. 1933
+msgctxt "items.name"
+msgid "吸魂"
+msgstr "吸魂"
+
+#. 1933
+msgctxt "items.description"
+msgid "[付]敵を倒すたびHPが回復(MP:2%)"
+msgstr "[付]每击败敌人回复HP(MP:2%)"
+
+#. 1940
+msgctxt "items.name"
+msgid "反応系忍術"
+msgstr "反应系忍术"
+
+#. 1941
+msgctxt "items.name"
+msgid "残影"
+msgstr "残影"
+
+#. 1941
+msgctxt "items.description"
+msgid "[反]物理回避率アップ(MP:5%)"
+msgstr "[反]物理回避率提升(MP:5%)"
+
+#. 1942
+msgctxt "items.name"
+msgid "空蝉"
+msgstr "空蝉"
+
+#. 1942
+msgctxt "items.description"
+msgid "[反]魔法回避アップ(MP:5%)"
+msgstr "[反]魔法回避提升(MP:5%)"
+
+#. 1943
+msgctxt "items.name"
+msgid "理法【火】"
+msgstr "理法【火】"
+
+#. 1943
+msgctxt "items.description"
+msgid "[反]炎耐性一段階アップ（MP:2%)"
+msgstr "[反]炎抗性提升一阶段(MP:2%)"
+
+#. 1944
+msgctxt "items.name"
+msgid "理法【凍】"
+msgstr "理法【冻】"
+
+#. 1944
+msgctxt "items.description"
+msgid "[反]氷耐性一段階アップ（MP:2%)"
+msgstr "[反]冰抗性提升一阶段(MP:2%)"
+
+#. 1945
+msgctxt "items.name"
+msgid "理法【雷】"
+msgstr "理法【雷】"
+
+#. 1945
+msgctxt "items.description"
+msgid "[反]雷耐性一段階アップ（MP:2%)"
+msgstr "[反]雷抗性提升一阶段(MP:2%)"
+
+#. 1946
+msgctxt "items.name"
+msgid "色即是空"
+msgstr "色即是空"
+
+#. 1946
+msgctxt "items.description"
+msgid "[反]炎氷雷属性耐性一段階アップ（MP:10%)"
+msgstr "[反]炎冰雷抗性提升一阶段(MP:10%)"
+
+#. 1947
+msgctxt "items.name"
+msgid "雪代"
+msgstr "雪代"
+
+#. 1947
+msgctxt "items.description"
+msgid "[反]敵からダメージを受けた際にMPを回復する（MP:5%)"
+msgstr "[反]受到敌人伤害时回复MP(MP:5%)"
+
+#. 1948
+msgctxt "items.name"
+msgid "夕凪"
+msgstr "夕凪"
+
+#. 1948
+msgctxt "items.description"
+msgid "[反]被弾時に短時間無敵状態を付与する（MP:5%)"
+msgstr "[反]受击时赋予短时间无敌(MP:5%)"
+
+#. 1960
+msgctxt "items.name"
+msgid "補助系忍術"
+msgstr "辅助系忍术"
+
+#. 1961
+msgctxt "items.name"
+msgid "風遁"
+msgstr "风遁"
+
+#. 1961
+msgctxt "items.description"
+msgid "[補]移動速度アップ(MP:3)"
+msgstr "[补]移动速度提升(MP:3)"
+
+#. 1962
+msgctxt "items.name"
+msgid "水遁"
+msgstr "水遁"
+
+#. 1962
+msgctxt "items.description"
+msgid "[補]水上、水中のペナルティ無効(MP:5%)"
+msgstr "[补]无效化水上、水中惩罚(MP:5%)"
+
+#. 1963
+msgctxt "items.name"
+msgid "木遁"
+msgstr "木遁"
+
+#. 1963
+msgctxt "items.description"
+msgid "[補]HP継続回復効果(MP:3%)"
+msgstr "[补]HP持续回复效果(MP:3%)"
+
+#. 1965
+msgctxt "items.name"
+msgid "宵待月"
+msgstr "宵待月"
+
+#. 1965
+msgctxt "items.description"
+msgid "[補]HP非MAX時、被物理/魔法ダメージ軽減(MP:7%)"
+msgstr "[补]HP非满时减轻物/魔伤害(MP:7%)"
+
+#. 1966
+msgctxt "items.name"
+msgid "天満月"
+msgstr "天满月"
+
+#. 1966
+msgctxt "items.description"
+msgid "[補]HPMAX時、被物理/魔法ダメージ軽減(MP:7%)"
+msgstr "[补]HP满时减轻物/魔伤害(MP:7%)"
+
+#. 1967
+msgctxt "items.name"
+msgid "麒麟児"
+msgstr "麒麟儿"
+
+#. 1967
+msgctxt "items.description"
+msgid "[補]全ステータスダウン、獲得経験値増加(MP:7%)"
+msgstr "[补]全能力下降，获得经验值增加(MP:7%)"
+
+#. 1970
+msgctxt "items.name"
+msgid "追憶の結晶"
+msgstr "追忆结晶"
+
+#. 1970
+msgctxt "items.description"
+msgid "[他]歴代の忍者の戦技と心得が込められた結晶"
+msgstr "[他]蕴含历代忍者战技与心得的结晶"
+
+#. 1972
+msgctxt "items.name"
+msgid "荊棘【毒】"
+msgstr "荆棘【毒】"
+
+#. 1972
+msgctxt "items.description"
+msgid "[補]自身を毒状態にし、魔法攻防アップ(MP:2%)"
+msgstr "[补]自身陷入毒状态，提升魔攻防(MP:2%)"
+
+#. 1973
+msgctxt "items.name"
+msgid "荊棘【暗闇】"
+msgstr "荆棘【黑暗】"
+
+#. 1973
+msgctxt "items.description"
+msgid "[補]自身を暗闇状態にし、魔法攻防アップ(MP:1%)"
+msgstr "[补]自身陷入黑暗状态，提升魔攻防(MP:1%)"
+
+#. 1974
+msgctxt "items.name"
+msgid "荊棘【出血】"
+msgstr "荆棘【出血】"
+
+#. 1974
+msgctxt "items.description"
+msgid "[補]自身を出血状態にし、魔法攻防アップ(MP:1%)"
+msgstr "[补]自身陷入出血状态，提升魔攻防(MP:1%)"
+
+#. 2000
+msgctxt "items.name"
+msgid "2000ここまで固有忍術"
+msgstr "2000到此为止是固有忍术"
+
+#. 2001
+msgctxt "items.name"
+msgid "2001ここからカタログ"
+msgstr "2001从这里开始是目录"
+
+#. 2002
+msgctxt "items.name"
+msgid "耳ピアスカタログ"
+msgstr "耳环目录"
+
+#. 2002
+msgctxt "items.description"
+msgid "女性の耳を彩るピアスを描いたカタログ"
+msgstr "绘有装饰女性耳朵的耳环的目录"
+
+#. 2003
+msgctxt "items.name"
+msgid "乳首ピアスカタログ1"
+msgstr "乳环目录1"
+
+#. 2003
+msgctxt "items.description"
+msgid "女性の乳首を妖しく彩るピアスを描いたカタログ"
+msgstr "绘有妖艳点缀女性乳头的乳环的目录"
+
+#. 2004
+msgctxt "items.name"
+msgid "乳首ピアスカタログ2"
+msgstr "乳环目录2"
+
+#. 2004
+msgctxt "items.description"
+msgid "女性の乳首を弄ぶ悪趣味なピアスを描いたカタログ"
+msgstr "绘有玩弄女性乳头的恶趣味乳环的目录"
+
+#. 2005
+msgctxt "items.name"
+msgid "シールカタログ1"
+msgstr "贴纸目录1"
+
+#. 2005
+msgctxt "items.description"
+msgid "様々な形をしたシールのカタログ"
+msgstr "各种形状贴纸的目录"
+
+#. 2006
+msgctxt "items.name"
+msgid "シールカタログ2"
+msgstr "贴纸目录2"
+
+#. 2006
+msgctxt "items.description"
+msgid "変わった形や素材を使用したシールのカタログ"
+msgstr "使用奇特形状与材质贴纸的目录"
+
+#. 2007
+msgctxt "items.name"
+msgid "テープカットカタログ"
+msgstr "胶带服饰目录"
+
+#. 2007
+msgctxt "items.description"
+msgid "裸体にテープを貼る痴的なファッションカタログ"
+msgstr "在裸体上贴胶带的痴态时尚目录"
+
+#. 2008
+msgctxt "items.name"
+msgid "水着Aカタログ1"
+msgstr "泳装A目录1"
+
+#. 2008
+msgctxt "items.description"
+msgid "可愛らしいデザインの水着カタログ"
+msgstr "设计可爱的泳装目录"
+
+#. 2009
+msgctxt "items.name"
+msgid "水着Aカタログ2"
+msgstr "泳装A目录2"
+
+#. 2009
+msgctxt "items.description"
+msgid "機能性を重視した水着カタログ"
+msgstr "注重功能性的泳装目录"
+
+#. 2010
+msgctxt "items.name"
+msgid "水着Aカタログ3"
+msgstr "泳装A目录3"
+
+#. 2010
+msgctxt "items.description"
+msgid "大人の女性を演出する水着のカタログ"
+msgstr "展现成熟女性魅力的泳装目录"
+
+#. 2011
+msgctxt "items.name"
+msgid "水着Aカタログ4"
+msgstr "泳装A目录4"
+
+#. 2011
+msgctxt "items.description"
+msgid "ボディラインを魅せる水着のカタログ"
+msgstr "展现身体线条的泳装目录"
+
+#. 2012
+msgctxt "items.name"
+msgid "水着Aカタログ5"
+msgstr "泳装A目录5"
+
+#. 2012
+msgctxt "items.description"
+msgid "露出が激しい水着のカタログ"
+msgstr "暴露度极高的泳装目录"
+
+#. 2013
+msgctxt "items.name"
+msgid "水着Aカタログ6"
+msgstr "泳装A目录6"
+
+#. 2013
+msgctxt "items.description"
+msgid "裸より恥ずかしいかもしれない水着のカタログ"
+msgstr "或许比全裸更令人羞耻的泳装目录"
+
+#. 2014
+msgctxt "items.name"
+msgid "水着Aカタログ7"
+msgstr "泳装A目录7"
+
+#. 2014
+msgctxt "items.description"
+msgid "本来の用途ではない材質で作られた水着のカタログ"
+msgstr "用非常规材质制作的泳装目录"
+
+#. 2015
+msgctxt "items.name"
+msgid "水着Aカタログ8"
+msgstr "泳装A目录8"
+
+#. 2015
+msgctxt "items.description"
+msgid "動物をモチーフにした水着のカタログ"
+msgstr "以动物为主题的泳装目录"
+
+#. 2016
+msgctxt "items.name"
+msgid "水着Bカタログ1"
+msgstr "泳装B目录1"
+
+#. 2016
+msgctxt "items.description"
+msgid "ワンピース型の水着カタログ"
+msgstr "连体式泳装目录"
+
+#. 2017
+msgctxt "items.name"
+msgid "水着Bカタログ2"
+msgstr "泳装B目录2"
+
+#. 2017
+msgctxt "items.description"
+msgid "モノキニタイプの水着カタログ"
+msgstr "镂空连体式泳装目录"
+
+#. 2018
+msgctxt "items.name"
+msgid "水着Bカタログ3"
+msgstr "泳装B目录3"
+
+#. 2018
+msgctxt "items.description"
+msgid "カットが多く露出が激しいワンピース型水着カタログ"
+msgstr "剪裁大胆且高度暴露的连体泳装目录"
+
+#. 2019
+msgctxt "items.name"
+msgid "水着Bカタログ4"
+msgstr "泳装B目录4"
+
+#. 2019
+msgctxt "items.description"
+msgid "裸より恥ずかしいワンピース型水着カタログ"
+msgstr "比全裸更令人羞耻的连体泳装目录"
+
+#. 2020
+msgctxt "items.name"
+msgid "D水着カタログ1"
+msgstr "D泳装目录1"
+
+#. 2020
+msgctxt "items.description"
+msgid "ただでさえあぶない水着をさらに冒険するカタログ"
+msgstr "在原本就危险泳装上更进一步的目录"
+
+#. 2021
+msgctxt "items.name"
+msgid "D水着カタログ2"
+msgstr "D泳装目录2"
+
+#. 2021
+msgctxt "items.description"
+msgid "これを着る者はまごうことなき冒険者な水着カタログ"
+msgstr "穿上它便是货真价实冒险者的泳装目录"
+
+#. 2022
+msgctxt "items.name"
+msgid "D水着カタログ3"
+msgstr "D泳装目录3"
+
+#. 2022
+msgctxt "items.description"
+msgid "危険に挑み続けたデザイナーによる水着カタログ"
+msgstr "不断挑战极限的设计师打造的泳装目录"
+
+#. 2023
+msgctxt "items.name"
+msgid "下着カタログ1"
+msgstr "内衣目录1"
+
+#. 2023
+msgctxt "items.description"
+msgid "部屋でゆったり過ごすための下着のカタログ"
+msgstr "适合在房间悠闲度过的内衣目录"
+
+#. 2024
+msgctxt "items.name"
+msgid "下着カタログ2"
+msgstr "内衣目录2"
+
+#. 2024
+msgctxt "items.description"
+msgid "装飾が可愛らしい下着のカタログ"
+msgstr "装饰可爱的内衣目录"
+
+#. 2025
+msgctxt "items.name"
+msgid "下着カタログ3"
+msgstr "内衣目录3"
+
+#. 2025
+msgctxt "items.description"
+msgid "美しさと可愛らしさを追求する下着のカタログ"
+msgstr "追求美感与可爱的内衣目录"
+
+#. 2026
+msgctxt "items.name"
+msgid "下着カタログ4"
+msgstr "内衣目录4"
+
+#. 2026
+msgctxt "items.description"
+msgid "挑発的なデザインの下着のカタログ"
+msgstr "挑逗风格设计的内衣目录"
+
+#. 2027
+msgctxt "items.name"
+msgid "下着カタログ5"
+msgstr "内衣目录5"
+
+#. 2027
+msgctxt "items.description"
+msgid "露出が激しい下着のカタログ"
+msgstr "高度暴露的内衣目录"
+
+#. 2028
+msgctxt "items.name"
+msgid "下着カタログ6"
+msgstr "内衣目录6"
+
+#. 2028
+msgctxt "items.description"
+msgid "裸よりも恥ずかしいかもしれない下着のカタログ"
+msgstr "或许比全裸更令人羞耻的内衣目录"
+
+#. 2029
+msgctxt "items.name"
+msgid "レオタードカタログ1"
+msgstr "紧身衣目录1"
+
+#. 2029
+msgctxt "items.description"
+msgid "様々な素材で拵えたレオタードのカタログ"
+msgstr "用各种材质制成的紧身衣目录"
+
+#. 2030
+msgctxt "items.name"
+msgid "レオタードカタログ2"
+msgstr "紧身衣目录2"
+
+#. 2030
+msgctxt "items.description"
+msgid "肢体をより美しく見せるレオタードのカタログ"
+msgstr "更显身材优美的紧身衣目录"
+
+#. 2031
+msgctxt "items.name"
+msgid "レオタードカタログ3"
+msgstr "紧身衣目录3"
+
+#. 2031
+msgctxt "items.description"
+msgid "角度をきつくして鼠径部を魅せるレオタードのカタログ"
+msgstr "高叉凸显腹股沟线条的紧身衣目录"
+
+#. 2032
+msgctxt "items.name"
+msgid "レオタードカタログ4"
+msgstr "紧身衣目录4"
+
+#. 2032
+msgctxt "items.description"
+msgid "扇情的なデザインのレオタードカタログ"
+msgstr "煽情设计的紧身衣目录"
+
+#. 2033
+msgctxt "items.name"
+msgid "普段着カタログ1"
+msgstr "常服目录1"
+
+#. 2033
+msgctxt "items.description"
+msgid "普段の衣装を気分で変えたい人のためのカタログ"
+msgstr "适合想随心情更换日常服装者的目录"
+
+#. 2034
+msgctxt "items.name"
+msgid "普段着カタログ2"
+msgstr "常服目录2"
+
+#. 2034
+msgctxt "items.description"
+msgid "学生服のカタログ。…普段着？"
+msgstr "学生服目录。…常服？"

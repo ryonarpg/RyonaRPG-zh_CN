@@ -1,0 +1,14 @@
+﻿msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+
+#. ID 0057, Page 0003
+msgid ""
+"こういうところの温泉ってさ\n"
+"入ったらもう出れんよね。\n"
+"わしがいい例だでな。"
+msgstr ""
+"这种地方的温泉啊，\n"
+"泡进去就再也出不来了呢。\n"
+"老夫就是最好的例子啦。"
