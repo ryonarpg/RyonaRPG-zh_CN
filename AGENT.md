@@ -4,10 +4,10 @@
 
 ## 0. 当前状态
 
-- 游戏原版：**Classic Japanese `Dev0164`**（在 `core0163` 底包上覆盖 `Dev0164` 增量更新）。
-- 当前 `RPG_RT.ldb` SHA-256：`fd281b7df052508697c3499eed4f3ba06f23b2fa41a4c9395005a7ad9a126387`。
-- 翻译版本：`0.3.0`（Release tag 命名规则 `v{core}.{up}.{翻译}`）。
-- 文本：48,206 条，0 空译；图片覆盖 5,744 项。
+- 游戏原版：**Classic Japanese `Core0165`**（已内置 `Dev0164`）。
+- 当前 `RPG_RT.ldb` SHA-256：`584e86d43a359609d37ac7e17fb44c0c625386900627d707c6c75e57f6651767`。
+- 翻译版本：`0.4.0`（Release tag 命名规则 `v{core}.{up}.{翻译}`）。
+- 文本：48,208 条，0 空译；图片覆盖 5,744 项。
 - 当前行宽：硬上限 50 半角单元（0 行 >50）；带 `10130` 头像消息硬上限 **36 半角单元**（0 行 >36）；`items.description` / `skills.description` 严格单行禁 `\n`（0 条多行）。
 - 英文 Classic 参考：`RyonaRPG-classic-en-a8d5ca191a4c.zip`（2026-09-13，Git `a8d5ca191a4c`），**不是本补丁基础版本**。
 
