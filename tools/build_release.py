@@ -1,3 +1,4 @@
+import argparse
 import json
 import os
 import shutil
@@ -6,38 +7,56 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LANG = ROOT / 'language' / 'zh_CN'
-DIST = ROOT / 'dist'
 
 
-def version():
-    ref = os.environ.get('GITHUB_REF_NAME', '').strip()
-    if ref:
-        return ref[1:] if ref.startswith('v') else ref
-    return json.loads((ROOT / 'compat.json').read_text(encoding='utf-8')).get('translation_version', 'dev')
+def checked_version(root, tag=None):
+    """Return the archive version without the Git tag's leading v."""
+    meta = json.loads((root / 'compat.json').read_text(encoding='utf-8'))
+    version = meta['translation_version']
+    # The version becomes part of a directory name on Windows and Linux.
+    if not isinstance(version, str) or not version.strip() or any(c in version for c in '/\\:\0'):
+        raise ValueError('translation_version 不能为空或包含路径分隔符')
+    expected = 'v' + version
+    if tag is not None and tag != expected:
+        raise ValueError(f'发布标签应为 {expected}，实际为 {tag!r}')
+    return version
 
 
-def main():
-    if not LANG.is_dir():
+def build(root, version):
+    lang = root / 'language' / 'zh_CN'
+    if not lang.is_dir():
         raise SystemExit('missing language/zh_CN')
-    ver = version()
-    staging = DIST / ('RyonaRPG-zh_CN-%s' % ver)
+    staging = root / 'dist' / ('RyonaRPG-zh_CN-' + version)
     if staging.exists():
         shutil.rmtree(staging)
     staging.mkdir(parents=True)
-    shutil.copytree(LANG, staging / 'language' / 'zh_CN')
+    shutil.copytree(lang, staging / 'language' / 'zh_CN')
     for name in ('启动中文版.bat', '安装说明.txt'):
-        shutil.copy2(ROOT / 'launcher' / name, staging / name)
+        shutil.copy2(root / 'launcher' / name, staging / name)
     for name in ('compat.json', 'README.md', 'NOTICE.md', 'CHANGELOG.md'):
-        p = ROOT / name
-        if p.exists():
-            shutil.copy2(p, staging / name)
-    zip_path = DIST / ('RyonaRPG-zh_CN-%s.zip' % ver)
+        if (root / name).is_file():
+            shutil.copy2(root / name, staging / name)
+    zip_path = staging.parent / (staging.name + '.zip')
     with zipfile.ZipFile(zip_path, 'w', compression=zipfile.ZIP_DEFLATED) as z:
         for p in sorted(staging.rglob('*')):
             if p.is_file():
-                z.write(p, p.relative_to(DIST))
+                z.write(p, p.relative_to(staging.parent))
     print('built', zip_path)
+
+
+def main():
+    parser = argparse.ArgumentParser(description='检查汉化版本并构建本地发布包')
+    github_tag = os.environ.get('GITHUB_REF_NAME', '') if os.environ.get('GITHUB_REF_TYPE') == 'tag' else None
+    parser.add_argument('--tag', default=github_tag, help='核对预期的 Git 标签，不创建标签')
+    parser.add_argument('--check-only', action='store_true', help='只检查版本，不打包')
+    args = parser.parse_args()
+    try:
+        version = checked_version(ROOT, args.tag)
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        sys.exit(f'版本检查失败，{exc}')
+    print(f'版本检查通过 v{version}')
+    if not args.check_only:
+        build(ROOT, version)
 
 
 if __name__ == '__main__':

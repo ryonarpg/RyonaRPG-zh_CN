@@ -4,9 +4,9 @@
 
 ## 0. 当前状态
 
-- 游戏原版：**Classic Japanese `Core0165`**（已内置 `Dev0164`）。
+- 适用原版 `Core0165`（Classic Japanese，已内置 `Dev0164`）。
 - 当前 `RPG_RT.ldb` SHA-256：`584e86d43a359609d37ac7e17fb44c0c625386900627d707c6c75e57f6651767`。
-- 翻译版本：`0.4.0`（Release tag 命名规则 `v{core}.{up}.{翻译}`）。
+- 当前汉化版本 `vCore0165.0`。
 - 文本：48,208 条，0 空译；图片覆盖 5,744 项。
 - 当前行宽：硬上限 50 半角单元（0 行 >50）；带 `10130` 头像消息硬上限 **36 半角单元**（0 行 >36）；`items.description` / `skills.description` 严格单行禁 `\n`（0 条多行）。
 - 英文 Classic 参考：`RyonaRPG-classic-en-a8d5ca191a4c.zip`（2026-09-13，Git `a8d5ca191a4c`），**不是本补丁基础版本**。
@@ -121,17 +121,19 @@ python tools/images/build.py check --game-dir "D:\Games\RyonaRPG" --edb "D:\dump
 
 ## 6. 发布与部署
 
-- 修改版本：同时更新 `compat.json` 的 `translation_version` 和 `CHANGELOG.md`。
+- 按 `v<原版版本>.<汉化修订号>` 命名。`compat.json` 的 `translation_version` 省略开头的 `v`。同步更新本页、`README.md` 和 `CHANGELOG.md` 首个版本标题，详见 `docs/UPDATE_GAME.md` 第 9 节。
 - 校验游戏版本：`compat.json` 的 `game_ldb_sha256` 必须与目标 `RPG_RT.ldb` 一致；不一致先警告并 QA。
 - 游戏本体更新：按 `docs/UPDATE_GAME.md` 处理；先用 `python tools/update_check.py --game-dir <新> --old-game-dir <旧>` 或编辑器 `/update` 判断 LDB/LMT/地图/图片变化。
 - 本地构建：
 
 ```bash
+python tools/build_release.py --check-only
+python -m unittest discover -s tools/qa
 python tools/qa/run_all.py
 python tools/build_release.py
 ```
 
-- 发布：推送 `v*` tag，GitHub Actions 运行 `validate` + `release`，生成 `RyonaRPG-zh_CN-<version>.zip` 并创建 Release。
+- 分支推送和 PR 仅运行校验。正式发布时推送 `v*` 标签。工作流运行测试和 QA，打包时核对标签与 `translation_version`，仅上传对应的 ZIP。原版命名和文档格式由维护者核对。
 - tag 一旦已有 Release 资产，不要再移动；修复发新补丁版本。
 - 部署到游戏：
 

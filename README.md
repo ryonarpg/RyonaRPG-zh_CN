@@ -4,10 +4,10 @@
 
 ## 对应原版版本
 
-- **日文原版**：Classic Japanese，`Core0165`（已内置 `Dev0164`）。
+- 适用原版 `Core0165`（Classic Japanese，已内置 `Dev0164`）。
 - 本补丁使用该版本的 `RPG_RT.ldb`；校验哈希见 `compat.json`。
 - 英文 Classic 仅作参考：`RyonaRPG-classic-en-a8d5ca191a4c.zip`（2026-09-13，Git `a8d5ca191a4c`，SHA-256 `738919261550ac649f6367b7cac7168f68fed04d21f1d4c33426460404774b3c`），**不是本补丁的基础版本**。
-- 当前翻译版本：`0.4.0`（Release tag 命名规则 `v{core}.{up}.{翻译}`）。
+- 当前汉化版本 `vCore0165.0`。
 - 游戏本体更新后的重基线流程见 [docs/UPDATE_GAME.md](docs/UPDATE_GAME.md)；可先用 `python tools/update_check.py --game-dir <新目录> --old-game-dir <旧目录>` 判断变化范围。
 
 ## 目录
@@ -77,23 +77,18 @@ python tools/images/build.py validate --game-dir "D:\Games\RyonaRPG"
 
 ## 发布
 
-打 `v*` 标签后，GitHub Actions 会运行 QA 并生成：
+版本标签采用 `v<原版版本>.<汉化修订号>`。例如 `vCore0165.0` 适用于日文原版 `Core0165`，同一原版的下一次汉化修订为 `vCore0165.1`。切换原版后从 `.0` 起算。保留原版名称中的 `Core`、`Dev` 等前缀。
 
-```text
-RyonaRPG-zh_CN-vX.Y.Z.zip
-├─ 启动中文版.bat
-├─ 安装说明.txt
-├─ compat.json
-└─ language/zh_CN/...
-```
-
-也可以本地构建：
+本地检查与打包均不会创建标签或发布 Release。
 
 ```bash
+python tools/build_release.py --check-only
+python -m unittest discover -s tools/qa
+python tools/qa/run_all.py
 python tools/build_release.py
 ```
 
-产物在 `dist/`，不进入 Git。
+构建产物保存在 `dist/`。压缩包名和包内根目录都省略标签开头的 `v`，例如 `RyonaRPG-zh_CN-Core0165.0.zip`。正式发布流程见[更新指南](docs/UPDATE_GAME.md)。
 
 ## 其他使用者如何配置游戏本体
 
@@ -101,7 +96,7 @@ python tools/build_release.py
 
 **方式 A：直接使用 release**
 
-下载 release 中的 `RyonaRPG-zh_CN-vX.Y.Z.zip`，解压到游戏根目录，双击“启动中文版.bat”。
+建议优先下载与已安装原版匹配的汉化包。包名标明汉化适配的原版，其他版本也可安装，但可能出现漏译或图片错位。将包内版本目录中的文件复制到游戏根目录，双击“启动中文版.bat”。
 
 **方式 B：从仓库部署**
 
