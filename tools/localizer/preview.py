@@ -5,6 +5,8 @@ import re
 
 from PIL import Image, ImageDraw, ImageFont
 
+from validators import NAME_TOKEN, display_name
+
 W, H = 320, 80
 PAD_X, PAD_Y, LINE_H = 8, 4, 16
 
@@ -15,8 +17,7 @@ CODE = re.compile(
 
 
 def preview_text(s):
-    s = re.sub(r'\\[nN]\[\\[vV]\[\d+\]\]', '[名字]', s)
-    s = re.sub(r'\\[nN]\[\d+\]', '[名字]', s)
+    s = NAME_TOKEN.sub(lambda m: display_name(m) or '[名字]', s)
     s = re.sub(r'\[\\[vV]\[\d+\]\]', '[值]', s)
     s = re.sub(r'\\[vV]\[\d+\]', '[值]', s)
     s = CODE.sub('', s)
