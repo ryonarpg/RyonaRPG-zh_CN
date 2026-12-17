@@ -203,7 +203,7 @@ python tools/images/minigame_overrides.py --game-dir "D:\Games\RyonaRPG-new" --c
 
 ## 9. 更新元数据与版本
 
-以日文原版的完整版本名为基准，保留大小写、`Core` 或 `Dev` 前缀和四位数字。首次适配某个原版时，汉化修订号从 `0` 起算。此后每次发布该原版的汉化更新，修订号加一，不加前导零。历史标签和已发布资产保持原样。
+命名时沿用日文原版的完整版本名，保留大小写、前缀和前导零。首次适配某个原版时，汉化修订号从 `0` 起算。此后每次发布该原版的汉化更新，修订号加一，不加前导零。历史标签和已发布资产保持原样。
 
 | 位置 | 首次适配 | 同一原版修订 | 切换到另一原版的示例 |
 |---|---|---|---|
@@ -214,7 +214,7 @@ python tools/images/minigame_overrides.py --game-dir "D:\Games\RyonaRPG-new" --c
 
 1. 在 `compat.json` 维护上表字段。更换原版时，重新核对 `game_ldb_sha256`，更新原版说明、参考版本和 `AGENT.md` 中的哈希。
 2. 更新 `README.md`、`AGENT.md` 的「适用原版」和「当前汉化版本」。在 `CHANGELOG.md` 顶部添加二级标题，例如 `## vCore0165.0`，可在版本后用空格分隔日期。必要时更新 `docs/PRESERVED_JAPANESE.md` 的适用版本。
-3. 可用 `python tools/build_release.py --check-only --tag vCore0165.0` 预检拟发布的标签。把示例替换为目标版本。检查不会创建标签、打包或联网。
+3. 可用 `python tools/build_release.py --check-only --tag vCore0165.0` 预检拟发布的标签。把示例替换为目标版本。预检仅核对标签与 `translation_version` 是否对应，不创建标签、打包或联网。原版适配信息和文档由维护者审阅。
 
 ## 10. 部署与实机验证
 
@@ -254,7 +254,7 @@ python tools/build_release.py
 
 提交改动并推送分支，走 PR 审核。分支推送、PR 和本地构建均不会发布。
 
-确认发布后，才在目标提交上创建并推送对应标签。`vCore*.*` 和 `vDev*.*` 标签会触发发布工作流。工作流先核对标签和仓库版本，再运行单元测试、全库 QA 和构建，全部通过后才会创建 Release 并上传该版本的 ZIP。已有 Release 资产的标签不要移动。
+确认发布后，才在目标提交上创建并推送对应标签。`v*` 标签会触发发布工作流。单元测试和全库 QA 通过后，构建脚本核对标签与 `translation_version`。两者不一致时停止打包。构建成功后才会创建 Release 并上传该版本的 ZIP。已有 Release 资产的标签不要移动。
 
 回滚：
 
