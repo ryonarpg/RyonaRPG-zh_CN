@@ -1608,7 +1608,7 @@ msgstr ""
 
 #. ID 16, Page 17, Line 699, Pos (24,15)
 msgid "その声……みどりさん？"
-msgstr "那个声音……绿小姐？"
+msgstr "那个声音……绿？"
 
 #. ID 16, Page 17, Line 701, Pos (24,15)
 msgid ""
@@ -1865,7 +1865,7 @@ msgstr ""
 msgid ""
 "みどりさん１人を\n"
 "残していけませんよ……"
-msgstr "不能把绿小姐一个人留下啊……"
+msgstr "不能把绿一个人留下啊……"
 
 #. ID 16, Page 17, Line 928, Pos (24,15)
 msgid ""
@@ -2006,4 +2006,4 @@ msgstr "前方正在清扫。"
 
 #. ID 66, Page 1, Line 2, Pos (9,24)
 msgid "……みどりさん。"
-msgstr "……绿小姐。"
+msgstr "……绿。"

@@ -146,7 +146,7 @@ msgstr "ZZZZzzz"
 
 #. ID 15, Page 1, Line 6, Pos (19,29)
 msgid "メイドさん、いいよな……"
-msgstr "女仆小姐，真好啊……"
+msgstr "女仆，真好啊……"
 
 #. ID 15, Page 1, Line 10, Pos (19,29)
 msgid "バニーって、いいよな……"
