@@ -1,9 +1,12 @@
 from collections import Counter
+from functools import lru_cache
 import gzip
 import json
 from pathlib import Path
 import re
 import unicodedata
+
+import po_store
 
 DEFAULT_FACE_MAP = Path(__file__).resolve().parents[1] / 'qa' / 'face_messages.json.gz'
 _FACE_CACHE = None
@@ -63,15 +66,54 @@ def literal_var_tokens(text):
     return out
 
 
+def char_width(ch):
+    # EasyRPG's CJK bitmap font uses a full cell for U+2026 (East Asian Width A).
+    return 2 if ch == '…' or unicodedata.east_asian_width(ch) in ('W', 'F') else 1
+
+
+# The 65 playable actors in Core0165 have localized names up to five full cells.
+# Count every occurrence, including party leader and indirect IDs with leading zeros.
+NAME_PLACEHOLDER = '［角色名］'
+NAME_TOKEN = re.compile(r'\\n\[(?:\\v\[\d+\]|(\d+))\]', re.I)
+
+
+@lru_cache(maxsize=1)
+def _actor_names(path, mtime_ns):
+    entries, _ = po_store.parse_entries(path.read_text(encoding='utf-8-sig'))
+    names = {}
+    for entry in entries:
+        if entry['ctx'] == 'actors.name':
+            for comment in entry['comments']:
+                match = re.fullmatch(r'#\. (?:ID )?(\d+)', comment)
+                if match:
+                    names[int(match[1])] = entry['msgstr']
+    return names
+
+
+def display_name(match):
+    actor_id = int(match[1] or 0)
+    if actor_id == 0:
+        return NAME_PLACEHOLDER
+    if actor_id > 65:
+        # IDs 101+ store runtime text, not playable names.
+        return ''
+    path = Path(po_store.LANG_DIR) / 'RPG_RT.ldb.po'
+    if not path.exists():
+        return NAME_PLACEHOLDER
+    return _actor_names(path, path.stat().st_mtime_ns).get(actor_id) or NAME_PLACEHOLDER
+
 
 def token_width(tok):
     if tok[0] == '$':
         return 2
     if tok[0] == '\\':
+        name = NAME_TOKEN.fullmatch(tok)
+        if name:
+            return sum(char_width(ch) for ch in display_name(name))
         return 0
     if tok[0] == '[':
         return 2
-    return 2 if unicodedata.east_asian_width(tok[0]) in ('W', 'F') else 1
+    return char_width(tok[0])
 
 
 def cells(s):
@@ -83,7 +125,7 @@ def cells(s):
             n += token_width(m.group(0))
             i = m.end()
             continue
-        n += 2 if unicodedata.east_asian_width(s[i]) in ('W', 'F') else 1
+        n += char_width(s[i])
         i += 1
     return n
 

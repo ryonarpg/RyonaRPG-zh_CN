@@ -4,10 +4,10 @@
 
 ## 对应原版版本
 
-- **日文原版**：Classic Japanese，`Dev0164`（在 `core0163` 底包上覆盖 `Dev0164` 增量更新）。
+- **日文原版**：Classic Japanese，`Core0165`（已内置 `Dev0164`）。
 - 本补丁使用该版本的 `RPG_RT.ldb`；校验哈希见 `compat.json`。
 - 英文 Classic 仅作参考：`RyonaRPG-classic-en-a8d5ca191a4c.zip`（2026-09-13，Git `a8d5ca191a4c`，SHA-256 `738919261550ac649f6367b7cac7168f68fed04d21f1d4c33426460404774b3c`），**不是本补丁的基础版本**。
-- 当前翻译版本：`0.3.0`（Release tag 命名规则 `v{core}.{up}.{翻译}`，下一目标标签 `v0.3.0`）。
+- 当前翻译版本：`0.4.0`（Release tag 命名规则 `v{core}.{up}.{翻译}`）。
 - 游戏本体更新后的重基线流程见 [docs/UPDATE_GAME.md](docs/UPDATE_GAME.md)；可先用 `python tools/update_check.py --game-dir <新目录> --old-game-dir <旧目录>` 判断变化范围。
 
 ## 目录

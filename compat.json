@@ -2,18 +2,18 @@
   "game": "RyonaRPG 2026 日本語版",
   "game_edition": "Classic Japanese",
   "game_language": "ja",
-  "game_version": "Dev0164",
-  "game_version_note": "Japanese maintenance edition Dev0164.",
+  "game_version": "Core0165",
+  "game_version_note": "Japanese maintenance edition Core0165, including Dev0164.",
   "source_language": "ja",
   "translation_language": "zh_CN",
-  "translation_version": "0.3.0",
+  "translation_version": "0.4.0",
   "language_path": "language/zh_CN",
-  "game_ldb_sha256": "fd281b7df052508697c3499eed4f3ba06f23b2fa41a4c9395005a7ad9a126387",
+  "game_ldb_sha256": "584e86d43a359609d37ac7e17fb44c0c625386900627d707c6c75e57f6651767",
   "reference_releases": {
     "classic_japanese": {
       "project": "Classic Japanese",
-      "release": "core0163",
-      "note": "Japanese maintenance edition based on core0163."
+      "release": "Core0165",
+      "note": "Cumulative Japanese maintenance edition based on Core0163 with Dev0164 included."
     },
     "classic_english": {
       "archive": "RyonaRPG-classic-en-a8d5ca191a4c.zip",
@@ -23,5 +23,5 @@
       "note": "English Classic reference only; not the base of this patch."
     }
   },
-  "notes": "本补丁基于日文 Classic Japanese Dev0164；更新游戏本体后请重新核对 RPG_RT.ldb 哈希并重跑 QA。"
+  "notes": "本补丁适用于已内置 Dev0164 的日文 Classic Japanese Core0165。"
 }

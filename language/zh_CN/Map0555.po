@@ -121,8 +121,7 @@ msgid ""
 "　こんなところ……で……………"
 msgstr ""
 "倒在地上的少女\\s[2]「呜……不……我……\n"
-"　在这种地方…\n"
-"……"
+"　在这种地方………"
 
 #. ID 48, Page 2, Line 11, Pos (10,16)
 #. Contains choice at line 3 (2 options)

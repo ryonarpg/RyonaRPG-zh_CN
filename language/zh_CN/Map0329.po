@@ -59,7 +59,9 @@ msgstr "………"
 
 #. ID 42, Page 2, Line 40, Pos (24,2)
 msgid "＊\\n[\\v[6]]は……魔物の王の配下となった。"
-msgstr "＊\\n[\\v[6]]成为了……魔物之王的部下。"
+msgstr ""
+"＊\\n[\\v[6]]成为了……\n"
+"魔物之王的部下。"
 
 #. ID 42, Page 2, Line 41, Pos (24,2)
 msgid ""

@@ -10,7 +10,7 @@ SEVERITY_ORDER = {'error': 0, 'warning': 1, 'info': 2}
 ISSUE_LABELS = {
     'empty': '空译',
     'width_error': '行宽超过 50',
-    'face_width_warn': '带头像行宽超过 38',
+    'face_width_warn': '带头像行宽超过 36',
     'width_warn': '行宽 47–50',
     'line_start_punct': '行首标点',
     'line_start_ellipsis': '行首省略号',
