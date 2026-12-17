@@ -64,6 +64,11 @@ def literal_var_tokens(text):
 
 
 
+def char_width(ch):
+    # EasyRPG's CJK bitmap font uses a full cell for U+2026 (East Asian Width A).
+    return 2 if ch == '…' or unicodedata.east_asian_width(ch) in ('W', 'F') else 1
+
+
 def token_width(tok):
     if tok[0] == '$':
         return 2
@@ -71,7 +76,7 @@ def token_width(tok):
         return 0
     if tok[0] == '[':
         return 2
-    return 2 if unicodedata.east_asian_width(tok[0]) in ('W', 'F') else 1
+    return char_width(tok[0])
 
 
 def cells(s):
@@ -83,7 +88,7 @@ def cells(s):
             n += token_width(m.group(0))
             i = m.end()
             continue
-        n += 2 if unicodedata.east_asian_width(s[i]) in ('W', 'F') else 1
+        n += char_width(s[i])
         i += 1
     return n
 

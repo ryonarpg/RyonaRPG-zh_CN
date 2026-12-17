@@ -2,7 +2,6 @@ import json
 import os
 import re
 import sys
-import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -16,18 +15,7 @@ BAD_START = set('，。、；：」』）】')
 LANG = Path(po_store.LANG_DIR)
 
 
-def cells(line):
-    n = 0
-    i = 0
-    while i < len(line):
-        m = po_store.CODE_TOKEN.match(line, i)
-        if m:
-            n += 2 if m.group(0).startswith('$') else 0
-            i = m.end()
-            continue
-        n += 2 if unicodedata.east_asian_width(line[i]) in ('W', 'F') else 1
-        i += 1
-    return n
+cells = validators.cells
 
 
 def main():
