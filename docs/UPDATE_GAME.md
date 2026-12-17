@@ -203,20 +203,18 @@ python tools/images/minigame_overrides.py --game-dir "D:\Games\RyonaRPG-new" --c
 
 ## 9. 更新元数据与版本
 
-修改：
+以日文原版的完整版本名为基准，保留大小写、`Core` 或 `Dev` 前缀和四位数字。首次适配某个原版时，汉化修订号从 `0` 起算。此后每次发布该原版的汉化更新，修订号加一，不加前导零。历史标签和已发布资产保持原样。
 
-- `compat.json`
-  - `game_version`
-  - `game_ldb_sha256`
-  - `translation_version`
-- `CHANGELOG.md`
-- 必要时更新 `docs/PRESERVED_JAPANESE.md` 的适用版本
+| 位置 | 首次适配 | 同一原版修订 | 切换到另一原版的示例 |
+|---|---|---|---|
+| `game_version` 和 `reference_releases.classic_japanese.release` | `Core0165` | `Core0165` | `Dev0166` |
+| `translation_version` | `Core0165.0` | `Core0165.1` | `Dev0166.0` |
+| Git 标签、文档中的当前汉化版本 | `vCore0165.0` | `vCore0165.1` | `vDev0166.0` |
+| 压缩包 | `RyonaRPG-zh_CN-Core0165.0.zip` | `RyonaRPG-zh_CN-Core0165.1.zip` | `RyonaRPG-zh_CN-Dev0166.0.zip` |
 
-版本号按 `x.y.z`：
-
-- `x`：游戏 core 版本变化，需要重做翻译基线；
-- `y`：游戏 up/内容更新；
-- `z`：游戏本体未更新，仅翻译修正。
+1. 在 `compat.json` 维护上表字段。更换原版时，重新核对 `game_ldb_sha256`，更新原版说明、参考版本和 `AGENT.md` 中的哈希。
+2. 更新 `README.md`、`AGENT.md` 的「适用原版」和「当前汉化版本」。在 `CHANGELOG.md` 顶部添加二级标题，例如 `## vCore0165.0`，可在版本后用空格分隔日期。必要时更新 `docs/PRESERVED_JAPANESE.md` 的适用版本。
+3. 可用 `python tools/build_release.py --check-only --tag vCore0165.0` 预检拟发布的标签。把示例替换为目标版本。检查不会创建标签、打包或联网。
 
 ## 10. 部署与实机验证
 
@@ -248,11 +246,15 @@ python tools/deploy_to_game.py \
 ## 11. 提交、发布与回滚
 
 ```bash
+python tools/build_release.py --check-only
+python -m unittest discover -s tools/qa
 python tools/qa/run_all.py
 python tools/build_release.py
 ```
 
-提交 PO、图片、manifest、`compat.json`、`CHANGELOG.md`，推送后打新 tag。已有 Release 资产的 tag 不要移动；修复发新的补丁版本。
+提交改动并推送分支，走 PR 审核。分支推送、PR 和本地构建均不会发布。
+
+确认发布后，才在目标提交上创建并推送对应标签。`vCore*.*` 和 `vDev*.*` 标签会触发发布工作流。工作流先核对标签和仓库版本，再运行单元测试、全库 QA 和构建，全部通过后才会创建 Release 并上传该版本的 ZIP。已有 Release 资产的标签不要移动。
 
 回滚：
 
@@ -268,6 +270,7 @@ python tools/build_release.py
 - [ ] 新增/变更条目按完整消息翻译
 - [ ] `run_all.py` + `misalign` 通过
 - [ ] 受影响图片 check/build，manifest 完整
-- [ ] 更新 `compat.json`、`CHANGELOG.md`、版本号
+- [ ] 更新兼容信息、文档和版本号，运行版本检查与单元测试
 - [ ] dry-run 部署，EasyRPG 实机回归
-- [ ] 提交、打 tag、发布
+- [ ] 提交、推送分支并审核
+- [ ] 确认发布时单独推送版本标签
