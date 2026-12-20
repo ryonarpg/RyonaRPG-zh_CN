@@ -163,7 +163,7 @@ msgstr ""
 
 #. ID 13, Page 2, Line 162, Pos (13,3)
 msgid "汝、刻は人の身に於いて悠久ならぬことを悟るべし"
-msgstr "你应当领悟：刻于人身并不永恒。"
+msgstr "汝当领悟，时光在凡人之躯并非永恒。"
 
 #. ID 13, Page 2, Line 195, Pos (13,3)
 #. ChangeHeroName (Actor 115)

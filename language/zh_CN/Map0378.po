@@ -109,7 +109,7 @@ msgstr "非常暖和呢，姐姐大人！"
 #. ID 42, Page 1, Line 19, Pos (3,18)
 #. ID 43, Page 1, Line 19, Pos (4,18)
 msgid "あった……かい……"
-msgstr "暖……和……吗……"
+msgstr "暖……和……"
 
 #. ID 6, Page 2, Line 28, Pos (3,13)
 #. ID 42, Page 1, Line 25, Pos (3,18)
@@ -198,7 +198,7 @@ msgstr "好吃……姐姐大人……谢谢。"
 
 #. ID 12, Page 1, Line 85, Pos (15,11)
 msgid "おねぇ…ちゃん……"
-msgstr "姐姐……大人……"
+msgstr "姐……姐姐……"
 
 #. ID 12, Page 1, Line 90, Pos (15,11)
 msgid "このへんたい……"

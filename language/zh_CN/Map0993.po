@@ -140,7 +140,9 @@ msgstr "获得了水晶碎片。"
 msgid ""
 "ここから地上に戻れるようだ。\n"
 "脱出しますか?"
-msgstr "似乎可以从这里返回地面。要脱出吗？"
+msgstr ""
+"似乎可以从这里返回地面。\n"
+"要逃脱吗？"
 
 #. ID 58, Page 2, Line 5, Pos (20,14)
 #. Choice (2 options, embedded in a message)

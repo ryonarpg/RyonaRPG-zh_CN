@@ -38,7 +38,7 @@ msgstr ""
 
 #. ID 3, Page 3, Line 4, Pos (30,6)
 msgid "そうか……ここに住むことを選んだか。"
-msgstr "这样啊……你选择住在这里吗。"
+msgstr "这样啊……你选择了住在这里啊。"
 
 #. ID 3, Page 3, Line 12, Pos (30,6)
 msgid ""

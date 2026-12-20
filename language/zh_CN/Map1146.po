@@ -22,7 +22,9 @@ msgstr "打不开。"
 msgid ""
 "石製のレバーがある。\n"
 "側面にはχの文字が彫り込まれている。"
-msgstr "有一个石制杆。侧面雕刻着χ的文字。"
+msgstr ""
+"有一个石制的拉杆。\n"
+"侧面雕刻着χ的文字。"
 
 #. ID 36, Page 2, Line 5, Pos (38,55)
 #. Contains choice at line 2 (2 options)

@@ -43,7 +43,7 @@ msgstr ""
 
 #. ID 10, Page 2, Line 16, Pos (8,3)
 msgid "離乳食のような味がする。"
-msgstr "有股像离乳食一样的味道。"
+msgstr "有股像断奶食品一样的味道。"
 
 #. ID 10, Page 2, Line 21, Pos (8,3)
 msgid "なんだか余計にお腹が空いた気がする。"

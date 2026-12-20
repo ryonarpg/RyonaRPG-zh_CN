@@ -104,7 +104,7 @@ msgstr "手记下面有什么……"
 
 #. ID 43, Page 2, Line 27, Pos (3,19)
 msgid "＊[リモートコントローラ]を手に入れた"
-msgstr "＊获得了[远程控制器]"
+msgstr "＊获得了[遥控器]"
 
 #. ID 43, Page 2, Line 29, Pos (3,19)
 msgid "（特殊技能からの操作が可能です）"

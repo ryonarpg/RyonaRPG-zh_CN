@@ -33,7 +33,9 @@ msgstr "在山里袭击人的坏家伙"
 msgid ""
 "\\$500Gで攻略情報を聞くことができます\n"
 "聞きますか？"
-msgstr "用\\$500G可以打听攻略情报。要打听吗？"
+msgstr ""
+"用\\$500G可以打听攻略情报\n"
+"要打听吗？"
 
 #. ID 53, Page 2, Line 9, Pos (12,2)
 #. Choice (2 options, embedded in a message)

@@ -221,7 +221,7 @@ msgstr "杀人蚁"
 
 #. ID 6, Page 1, Line 3, Pos (4,1)
 msgid "エロダコ"
-msgstr "色章鱼"
+msgstr "色情章鱼"
 
 #. ID 7, Page 1, Line 3, Pos (5,1)
 msgid "フェイ"
@@ -249,7 +249,7 @@ msgstr "兵蚁"
 
 #. ID 13, Page 1, Line 3, Pos (1,5)
 msgid "フィーンズホーン"
-msgstr "菲恩兹霍恩"
+msgstr "恶魔之角"
 
 #. ID 14, Page 1, Line 3, Pos (2,6)
 msgid "エクスキューショナー"
@@ -281,7 +281,7 @@ msgstr "闪电妖精"
 
 #. ID 21, Page 1, Line 3, Pos (4,14)
 msgid "イエロー・モルド"
-msgstr "黄霉"
+msgstr "黄霉菌"
 
 #. ID 22, Page 1, Line 3, Pos (5,13)
 msgid "メイジ"
@@ -297,7 +297,7 @@ msgstr "洞穴蠕虫"
 
 #. ID 25, Page 1, Line 3, Pos (3,14)
 msgid "ガーディアン"
-msgstr "守卫者"
+msgstr "守护者"
 
 #. ID 26, Page 1, Line 3, Pos (4,4)
 msgid "戦士"
@@ -465,7 +465,7 @@ msgstr "史莱姆"
 
 #. ID 67, Page 1, Line 3, Pos (7,3)
 msgid "リップス"
-msgstr "嘴唇"
+msgstr "利普斯"
 
 #. ID 68, Page 1, Line 3, Pos (2,2)
 msgid "ゼリー"

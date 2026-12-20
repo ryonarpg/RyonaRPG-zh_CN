@@ -19,7 +19,7 @@ msgid ""
 "やめておく"
 msgstr ""
 "跳下去\n"
-"先别跳"
+"还是算了"
 
 #. ID 62, Page 2, Line 3, Pos (24,22)
 msgid ""

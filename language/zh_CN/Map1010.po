@@ -24,7 +24,7 @@ msgstr "以这具身体无法扳动拉杆……。"
 #. ID 87, Page 2, Line 8, Pos (80,26)
 #. Contains choice at line 2 (2 options)
 msgid "レバーを見つけた。操作しますか?"
-msgstr "找到了拉杆。要操作吗?"
+msgstr "找到了拉杆。要操作吗？"
 
 #. ID 46, Page 2, Line 10, Pos (16,26)
 #. Choice (2 options, embedded in a message)

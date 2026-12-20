@@ -50,4 +50,4 @@ msgstr ""
 
 #. ID 14, Page 2, Line 18, Pos (4,3)
 msgid "魔法陣は近接攻撃で打ち消すことができる"
-msgstr "魔法阵可以用近接攻击打消"
+msgstr "魔法阵可以用近战攻击抵消"

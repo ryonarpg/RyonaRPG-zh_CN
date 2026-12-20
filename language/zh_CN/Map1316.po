@@ -33,7 +33,9 @@ msgstr "姿态可疑的月面居民"
 msgid ""
 "\\$1500Gで攻略情報を聞くことができます\n"
 "聞きますか？"
-msgstr "花\\$1500G可以听取攻略情报。要听吗？"
+msgstr ""
+"花\\$1500G可以听取攻略情报\n"
+"要听吗？"
 
 #. ID 30, Page 2, Line 9, Pos (3,4)
 #. Choice (2 options, embedded in a message)

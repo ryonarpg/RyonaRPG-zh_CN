@@ -17,7 +17,7 @@ msgid ""
 "名前：マッドマン\n"
 "種族：人男"
 msgstr ""
-"名字：泥人\n"
+"名字：狂人\n"
 "种族：人男"
 
 #. ID 16, Page 2, Line 6, Pos (11,17)
@@ -35,7 +35,9 @@ msgstr ""
 msgid ""
 "\\$2000Gで攻略情報を聞くことができます\n"
 "聞きますか？"
-msgstr "\\$2000G可以听取攻略情报。要听吗？"
+msgstr ""
+"\\$2000G可以听取攻略情报\n"
+"要听吗？"
 
 #. ID 16, Page 2, Line 10, Pos (11,17)
 #. Choice (2 options, embedded in a message)

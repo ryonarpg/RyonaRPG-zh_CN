@@ -45,7 +45,9 @@ msgstr ""
 msgid ""
 "市民は、幸福です\n"
 "幸福は、義務です"
-msgstr "市民是幸福的，幸福是义务。"
+msgstr ""
+"市民是幸福的\n"
+"幸福是义务"
 
 #. ID 40, Page 2, Line 5, Pos (19,4)
 #. Choice (3 options)

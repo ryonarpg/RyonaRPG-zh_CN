@@ -60,7 +60,7 @@ msgstr "是空的。"
 msgid ""
 "\n"
 "お金を100手に入れた。"
-msgstr "获得了100金钱。"
+msgstr "获得了100G。"
 
 #. ID 8, Page 1, Line 10, Pos (24,6)
 #. ID 15, Page 1, Line 10, Pos (26,8)
@@ -109,7 +109,7 @@ msgstr "中大奖了～"
 msgid ""
 "\n"
 "お金を10手に入れた。"
-msgstr "获得了10金钱。"
+msgstr "获得了10G。"
 
 #. ID 11, Page 1, Line 5, Pos (25,7)
 #. ID 16, Page 1, Line 5, Pos (24,9)
@@ -175,25 +175,25 @@ msgstr "\\n[\\v[6]]被虫寄生了！"
 msgid ""
 "\n"
 "お金を1000手に入れた。"
-msgstr "获得了1000金钱。"
+msgstr "获得了1000G。"
 
 #. ID 25, Page 1, Line 7, Pos (26,11)
 msgid ""
 "\n"
 "お金を5000手に入れた。"
-msgstr "获得了5000金钱。"
+msgstr "获得了5000G。"
 
 #. ID 31, Page 1, Line 7, Pos (28,12)
 msgid ""
 "\n"
 "お金を10000手に入れた。"
-msgstr "获得了10000金钱。"
+msgstr "获得了10000G。"
 
 #. ID 38, Page 1, Line 7, Pos (31,13)
 msgid ""
 "\n"
 "お金を1手に入れた。"
-msgstr "获得了1金钱。"
+msgstr "获得了1G。"
 
 #. ID 47, Page 1, Line 7, Pos (32,6)
 #. ID 48, Page 1, Line 7, Pos (33,6)
@@ -203,7 +203,7 @@ msgstr "获得了1金钱。"
 msgid ""
 "\n"
 "お金を\\v[1201]手に入れた。"
-msgstr "获得了\\v[1201]金钱。"
+msgstr "获得了\\v[1201]G。"
 
 #. ID 58, Page 1, Line 3, Pos (29,28)
 #. Contains choice at line 3 (2 options)

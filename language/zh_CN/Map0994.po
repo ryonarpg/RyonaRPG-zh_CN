@@ -36,7 +36,9 @@ msgstr ""
 msgid ""
 "この先\n"
 "魔術師団研究本部"
-msgstr "前方是魔术师团研究本部"
+msgstr ""
+"前方\n"
+"魔术师团研究本部"
 
 #. ID 32, Page 2, Line 8, Pos (49,34)
 msgid ""

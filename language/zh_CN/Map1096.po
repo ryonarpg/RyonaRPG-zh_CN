@@ -16,7 +16,9 @@ msgstr ""
 msgid ""
 "横穴が開いているが、奥は狭くなっており\n"
 "そのうえ水没している。"
-msgstr "有个横向洞穴，但里面变窄，而且还被水淹没了。"
+msgstr ""
+"有个横向洞穴，但里面变窄了，\n"
+"而且还被水淹没了。"
 
 #. ID 62, Page 2, Line 13, Pos (18,17)
 #. Contains choice at line 2 (2 options)

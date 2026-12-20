@@ -61,7 +61,7 @@ msgstr "一动不动……。"
 #. ID 86, Page 2, Line 3, Pos (56,25)
 #. ID 105, Page 2, Line 3, Pos (58,25)
 msgid "何か落ちている……"
-msgstr "有什么东西掉着……"
+msgstr "有什么东西掉在地上……"
 
 #. ID 86, Page 2, Line 4, Pos (56,25)
 msgid "金塊を手に入れた。"

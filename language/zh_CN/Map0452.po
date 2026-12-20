@@ -34,12 +34,12 @@ msgstr "…门似乎被锁上了"
 #. ID 29, Page 2, Line 7, Pos (26,14)
 #. ID 30, Page 2, Line 7, Pos (19,7)
 msgid "施錠 ヲ シマス"
-msgstr "将 上锁"
+msgstr "上锁"
 
 #. ID 21, Page 2, Line 16, Pos (19,8)
 #. ID 23, Page 2, Line 16, Pos (26,15)
 msgid "トビラ ヲ ヒラキマス"
-msgstr "门 将 打开"
+msgstr "打开门"
 
 #. ID 21, Page 2, Line 25, Pos (19,8)
 #. ID 23, Page 2, Line 25, Pos (26,15)
@@ -154,7 +154,7 @@ msgstr ""
 "这里是处理本工厂产生的废液的设施。\\!\n"
 "由于未经处理的废液被集中排放，\n"
 "直接以肉身进入非常危险。\\!\n"
-"因此，建议穿着橡胶防护服。"
+"因此，建议穿着橡胶紧身衣。"
 
 #. ID 33, Page 2, Line 16, Pos (23,2)
 msgid ""

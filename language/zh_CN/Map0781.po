@@ -115,7 +115,7 @@ msgstr "「痛痛痛……」"
 msgid ""
 "\n"
 "「普通におろしてよ……」"
-msgstr "「正常地放我下来啊……」"
+msgstr "「好好把我放下来啊……」"
 
 #. ID 6, Page 2, Line 64, Pos (10,3)
 msgid ""

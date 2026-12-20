@@ -87,4 +87,4 @@ msgstr "……嗯，今天也很有精神！"
 #. ID 28, Page 1, Line 3, Pos (67,34)
 #. ID 29, Page 1, Line 3, Pos (63,34)
 msgid "おいおい、こっちは男子側だぜ"
-msgstr "喂喂，这边是男厕那边哦"
+msgstr "喂喂，这边可是男厕那一侧哦"

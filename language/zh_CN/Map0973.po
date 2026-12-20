@@ -14,7 +14,7 @@ msgstr ""
 
 #. ID 92, Page 2, Line 3, Pos (24,40)
 msgid "何か落ちている……"
-msgstr "有什么东西掉着……"
+msgstr "有什么东西掉在地上……"
 
 #. ID 92, Page 2, Line 5, Pos (24,40)
 msgid "変なものを手に入れた。"

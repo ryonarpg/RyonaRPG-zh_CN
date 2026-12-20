@@ -404,7 +404,7 @@ msgstr ""
 
 #. ID 17, Page 3, Line 22, Pos (15,11)
 msgid "なんだね？君たちは。"
-msgstr "什么事？你们是。"
+msgstr "你们有什么事？"
 
 #. ID 17, Page 3, Line 28, Pos (15,11)
 msgid ""

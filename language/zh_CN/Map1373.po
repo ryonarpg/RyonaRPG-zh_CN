@@ -103,8 +103,8 @@ msgid ""
 "強い連帯感を持っており、\n"
 "仲間のために命をかけて戦う"
 msgstr ""
-"拥有强烈的连带感，为了伙伴不惜性命战\n"
-"斗"
+"拥有强烈的连带感，\n"
+"为了伙伴不惜性命地战斗"
 
 #. ID 35, Page 2, Line 3, Pos (5,30)
 #. Contains choice at line 3 (2 options)
