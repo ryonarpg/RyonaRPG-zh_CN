@@ -54,16 +54,21 @@ class ReleaseTest(unittest.TestCase):
             meta = json.loads(archive.read(name + '/compat.json'))
             self.assertEqual(meta['translation_version'], 'Core0165.0')
 
-    def test_version_does_not_depend_on_game_or_docs(self):
-        self.set_version('Special-2027.12')
-        self.invoke('--check-only', '--tag', 'vSpecial-2027.12')
+    def test_tag_overrides_compat_version(self):
+        self.invoke('--tag', 'vCore0165.2')
+        name = 'RyonaRPG-zh_CN-Core0165.2'
+        with zipfile.ZipFile(self.root / 'dist' / (name + '.zip')) as archive:
+            self.assertTrue(all(p.startswith(name + '/') for p in archive.namelist()))
+            meta = json.loads(archive.read(name + '/compat.json'))
+            self.assertEqual(meta['translation_version'], 'Core0165.2')
 
-    def test_incorrect_tag_blocks_build(self):
-        self.invoke('--tag', 'vCore0165.1', valid=False)
-        self.invoke(ref_type='tag', ref_name='vDev0164.0', valid=False)
+    def test_github_tag_env_overrides_compat_version(self):
+        self.invoke('--check-only', ref_type='tag', ref_name='vDev0164.0')
 
     def test_unsafe_archive_paths(self):
         for version in ('', '../other', r'..\other', 'C:other'):
             with self.subTest(version=version):
                 self.set_version(version)
                 self.invoke(valid=False)
+        self.set_version('Core0165.0')
+        self.invoke('--tag', 'v../evil', valid=False)

@@ -11,14 +11,14 @@ ROOT = Path(__file__).resolve().parent.parent
 
 def checked_version(root, tag=None):
     """Return the archive version without the Git tag's leading v."""
-    meta = json.loads((root / 'compat.json').read_text(encoding='utf-8'))
-    version = meta['translation_version']
+    if tag:
+        version = tag[1:] if tag.startswith('v') else tag
+    else:
+        meta = json.loads((root / 'compat.json').read_text(encoding='utf-8'))
+        version = meta['translation_version']
     # The version becomes part of a directory name on Windows and Linux.
     if not isinstance(version, str) or not version.strip() or any(c in version for c in '/\\:\0'):
-        raise ValueError('translation_version 不能为空或包含路径分隔符')
-    expected = 'v' + version
-    if tag is not None and tag != expected:
-        raise ValueError(f'发布标签应为 {expected}，实际为 {tag!r}')
+        raise ValueError('版本号不能为空或包含路径分隔符')
     return version
 
 
@@ -36,6 +36,13 @@ def build(root, version):
     for name in ('compat.json', 'README.md', 'NOTICE.md', 'CHANGELOG.md'):
         if (root / name).is_file():
             shutil.copy2(root / name, staging / name)
+    compat_out = staging / 'compat.json'
+    if compat_out.is_file():
+        meta = json.loads(compat_out.read_text(encoding='utf-8'))
+        if meta.get('translation_version') != version:
+            meta['translation_version'] = version
+            compat_out.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + '\n',
+                                  encoding='utf-8', newline='\n')
     zip_path = staging.parent / (staging.name + '.zip')
     with zipfile.ZipFile(zip_path, 'w', compression=zipfile.ZIP_DEFLATED) as z:
         for p in sorted(staging.rglob('*')):
