@@ -134,7 +134,7 @@ python tools/qa/run_all.py
 python tools/build_release.py
 ```
 
-- 分支推送和 PR 仅运行校验。正式发布时推送 `v*` 标签。工作流运行测试和 QA，打包时核对标签与 `translation_version`，仅上传对应的 ZIP。原版命名和文档格式由维护者核对。
+- 分支推送和 PR 仅运行校验。正式发布时推送 `v*` 标签。工作流运行测试和 QA，打包时直接以 Git 标签（去掉开头 `v`）作为发布包版本号，并同步写入包内 `compat.json`，仅上传对应的 ZIP。
 - tag 一旦已有 Release 资产，不要再移动；修复发新补丁版本。
 - 部署到游戏：
 
