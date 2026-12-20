@@ -17,7 +17,9 @@ msgstr ""
 msgid ""
 "デバッグ:\n"
 "演出を飛ばしますか？"
-msgstr "调试：要跳过演出吗？"
+msgstr ""
+"调试：\n"
+"要跳过演出吗？"
 
 #. ID 24, Page 3, Line 8, Pos (0,5)
 #. Choice (2 options, embedded in a message)
@@ -35,4 +37,6 @@ msgstr ""
 msgid ""
 "ここからダンジョンの入口に戻れるようだ。\n"
 "脱出しますか?"
-msgstr "看来可以从这里返回地下城入口。要离开吗？"
+msgstr ""
+"看来可以从这里返回地下城入口。\n"
+"要离开吗？"

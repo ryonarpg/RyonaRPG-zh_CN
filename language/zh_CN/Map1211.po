@@ -24,14 +24,18 @@ msgstr ""
 msgid ""
 "水辺の妖怪\n"
 "きゅうりが大好き"
-msgstr "水边的妖怪最喜欢黄瓜"
+msgstr ""
+"水边的妖怪\n"
+"最喜欢黄瓜"
 
 #. ID 28, Page 2, Line 8, Pos (14,4)
 #. Contains choice at line 3 (2 options)
 msgid ""
 "\\$2000Gで攻略情報を聞くことができます\n"
 "聞きますか？"
-msgstr "可以用\\$2000G听取攻略信息要听吗？"
+msgstr ""
+"可以用\\$2000G听取攻略信息\n"
+"要听吗？"
 
 #. ID 28, Page 2, Line 10, Pos (14,4)
 #. Choice (2 options, embedded in a message)
@@ -53,20 +57,24 @@ msgid ""
 "しかもなかなか頭が良いので、\n"
 "ちょっとした地形なら回り込んでくる"
 msgstr ""
-"而且相当聪明，稍微复杂的地形就会绕过\n"
-"来"
+"而且相当聪明，\n"
+"稍微复杂的地形就会绕过来"
 
 #. ID 28, Page 2, Line 20, Pos (14,4)
 msgid ""
 "でも魔法には弱いのだ\\!\n"
 "特に雷属性がよく効くよ"
-msgstr "但是怕魔法！尤其雷属性很有效哦"
+msgstr ""
+"但是怕魔法\\!\n"
+"尤其雷属性很有效哦"
 
 #. ID 28, Page 2, Line 22, Pos (14,4)
 msgid ""
 "転ばされないように気をつけて\\!\n"
 "尻子玉を抜かれてしまうよ"
-msgstr "小心别被绊倒！会被拔掉尻子玉哦"
+msgstr ""
+"小心别被绊倒\\!\n"
+"会被拔掉尻子玉哦"
 
 #. ID 28, Page 2, Line 24, Pos (14,4)
 msgid ""

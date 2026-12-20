@@ -64,7 +64,7 @@ msgstr "＊生诞之美哉"
 
 #. ID 93, Page 2, Line 3, Pos (42,30)
 msgid "＊運命の正しきかな"
-msgstr "＊命运之正哉"
+msgstr "＊命运之公正哉"
 
 #. ID 94, Page 2, Line 3, Pos (44,30)
 msgid "＊死の聖なるかな"

@@ -25,7 +25,9 @@ msgstr ""
 msgid ""
 "チェーンフレイルが入っている。\n"
 "チェーンフレイルを装備しますか？"
-msgstr "里面放着链枷。要装备链枷吗？"
+msgstr ""
+"里面放着链枷。\n"
+"要装备链枷吗？"
 
 #. ID 15, Page 2, Line 17, Pos (9,5)
 #. Choice (2 options, embedded in a message)

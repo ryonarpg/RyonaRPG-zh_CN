@@ -27,7 +27,9 @@ msgstr ""
 msgid ""
 "チェーンフレイルが入っている。\n"
 "チェーンフレイルを装備しますか？"
-msgstr "里面装有链枷。要装备链枷吗？"
+msgstr ""
+"里面装有链枷。\n"
+"要装备链枷吗？"
 
 #. ID 63, Page 2, Line 6, Pos (22,41)
 #. Choice (2 options, embedded in a message)
@@ -51,7 +53,9 @@ msgstr ""
 msgid ""
 "モーニングスターが入っている。\n"
 "モーニングスターを装備しますか？"
-msgstr "里面装有晨星锤。要装备晨星锤吗？"
+msgstr ""
+"里面装有晨星锤。\n"
+"要装备晨星锤吗？"
 
 #. ID 77, Page 2, Line 12, Pos (25,36)
 msgid ""

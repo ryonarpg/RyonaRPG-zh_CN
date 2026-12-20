@@ -52,7 +52,7 @@ msgstr ""
 #. ID 45, Page 3, Line 3, Pos (25,15)
 #. ID 49, Page 3, Line 3, Pos (27,15)
 msgid "＊何かが入っていたらしい機械だ"
-msgstr "＊似乎放过什么东西的机器"
+msgstr "＊似乎是装过什么东西的机器"
 
 #. ID 45, Page 2, Line 4, Pos (25,15)
 #. ID 49, Page 2, Line 4, Pos (27,15)

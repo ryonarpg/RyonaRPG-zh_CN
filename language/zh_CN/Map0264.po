@@ -98,7 +98,7 @@ msgstr ""
 
 #. ID 51, Page 2, Line 78, Pos (1,1)
 msgid "\\S[3]「無様に泣きわめきなさい。」"
-msgstr "\\S[3]「就丑陋地哭喊吧。」"
+msgstr "\\S[3]「就狼狈地哭喊吧。」"
 
 #. ID 51, Page 2, Line 104, Pos (1,1)
 msgid ""

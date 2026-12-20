@@ -70,7 +70,9 @@ msgstr "\"χ柱开关杆　↓→\""
 msgid ""
 " デバッグ用イベント\n"
 "レバー ON＆OFF"
-msgstr " 调试用事件杆 ON＆OFF"
+msgstr ""
+" 调试用事件\n"
+"拉杆 ON＆OFF"
 
 #. ID 61, Page 3, Line 3, Pos (23,41)
 #. Contains choice at line 2 (2 options)
@@ -125,7 +127,9 @@ msgstr "宝玉2"
 msgid ""
 " デバッグ用イベント\n"
 "水位変更（0-2）"
-msgstr " 调试用事件水位变更（0-2）"
+msgstr ""
+" 调试用事件\n"
+"水位变更（0-2）"
 
 msgid ""
 "こういうパズルダンジョン、すごいよね。\n"

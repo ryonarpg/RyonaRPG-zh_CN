@@ -30,8 +30,8 @@ msgid ""
 "\\$3000Gで攻略情報を聞くことができます\n"
 "聞きますか？"
 msgstr ""
-"花费\\$3000G可以听取攻略情报。要听\n"
-"吗？"
+"花费\\$3000G可以听取攻略情报。\n"
+"要听吗？"
 
 #. ID 29, Page 2, Line 9, Pos (6,6)
 #. Choice (2 options, embedded in a message)

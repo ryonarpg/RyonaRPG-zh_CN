@@ -52,14 +52,18 @@ msgstr "欢迎光临。"
 msgid ""
 "当店では試着室を設けております。\n"
 "ご自由にご利用ください。"
-msgstr "本店设有试衣间。请自由使用。"
+msgstr ""
+"本店设有试衣间。\n"
+"请自由使用。"
 
 #. ID 4, Page 1, Line 6, Pos (18,11)
 #. Contains choice at line 3 (2 options)
 msgid ""
 "お買い上げになる際は、\n"
 "私のところまで商品をお持ちください。"
-msgstr "购买时，请把商品拿到我这里来。"
+msgstr ""
+"购买时，\n"
+"请把商品拿到我这里来。"
 
 #. ID 4, Page 1, Line 10, Pos (18,11)
 #. Choice (2 options, embedded in a message)
@@ -116,7 +120,9 @@ msgstr ""
 msgid ""
 "\\S[2]\n"
 "着替えられない"
-msgstr "\\S[2]无法换衣服"
+msgstr ""
+"\\S[2]\n"
+"无法换衣服"
 
 #. ID 5, Page 1, Line 14, Pos (17,3)
 msgid ""
@@ -132,7 +138,9 @@ msgstr ""
 msgid ""
 "\n"
 "装備が呪われていて着替えられない！"
-msgstr "装备被诅咒了，无法换衣服！"
+msgstr ""
+"\n"
+"装备被诅咒了，无法换衣服！"
 
 #. ID 7, Page 1, Line 4, Pos (2,6)
 #. Choice (4 options)

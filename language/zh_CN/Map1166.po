@@ -16,7 +16,9 @@ msgstr ""
 msgid ""
 "天空の塔\n"
 "天高くそびえる塔のダンジョン"
-msgstr "天空之塔 高耸入云的塔之迷宫"
+msgstr ""
+"天空之塔\n"
+"高耸入云的塔之迷宫"
 
 #. ID 27, Page 2, Line 5, Pos (26,24)
 msgid ""

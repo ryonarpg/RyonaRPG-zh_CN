@@ -46,7 +46,7 @@ msgstr "好像没有药店，我有点进退两难。"
 
 #. ID 18, Page 1, Line 3, Pos (27,12)
 msgid "弓はないのかしら。"
-msgstr "没有弓吗。"
+msgstr "没有弓吗？"
 
 #. ID 19, Page 1, Line 3, Pos (2,10)
 msgid "銃はないでござるか？"

@@ -120,7 +120,7 @@ msgid ""
 "…けど、こんな田舎町じゃなあ。\n"
 "首都アバロソ(仮名)にでも行ってみようかな。"
 msgstr ""
-"……不过，待在這種乡下小镇也不行啊。\n"
+"……不过，待在这种乡下小镇也不行啊。\n"
 "要不去首都阿巴罗索（暂名）看看好了。"
 
 #. ID 18, Page 3, Line 3, Pos (16,7)
@@ -272,7 +272,7 @@ msgstr "等你变成母狗了再跟我说话！"
 
 #. ID 27, Page 2, Line 3, Pos (15,5)
 msgid "やあ！"
-msgstr "呀！"
+msgstr "嗨！"
 
 #. ID 27, Page 2, Line 4, Pos (15,5)
 #. Contains choice at line 2 (3 options)

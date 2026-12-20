@@ -23,7 +23,9 @@ msgstr ""
 msgid ""
 "\n"
 "閉じ込められた！"
-msgstr "被关住了！"
+msgstr ""
+"\n"
+"被关住了！"
 
 #. ID 69, Page 2, Line 3, Pos (0,1)
 msgid "遺骨を手に入れた。"

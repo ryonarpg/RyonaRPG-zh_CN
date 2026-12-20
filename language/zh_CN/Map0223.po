@@ -20,19 +20,25 @@ msgstr "完全恢复了！"
 msgid ""
 "\n"
 "頭の中で声が響いた…"
-msgstr "脑海中响起了声音…"
+msgstr ""
+"\n"
+"脑海中响起了声音…"
 
 #. ID 13, Page 2, Line 10, Pos (7,12)
 msgid ""
 "\n"
 "生き延びよ"
-msgstr "活下去吧"
+msgstr ""
+"\n"
+"活下去吧"
 
 #. ID 13, Page 2, Line 26, Pos (7,12)
 msgid ""
 "\n"
 "\\V[391]の魂を捧げよ"
-msgstr "献上\\V[391]的灵魂吧"
+msgstr ""
+"\n"
+"献上\\V[391]的灵魂吧"
 
 #. ID 19, Page 2, Line 4, Pos (8,12)
 #. ID 19, Page 4, Line 3, Pos (8,12)

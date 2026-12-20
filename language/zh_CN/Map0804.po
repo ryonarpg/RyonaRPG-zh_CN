@@ -16,7 +16,9 @@ msgstr ""
 msgid ""
 "聖剣カリバーンを手に入れた。\n"
 "\\!と、箱の底に書かれている。"
-msgstr "获得了圣剑卡里巴恩。\\!箱底如此写着。"
+msgstr ""
+"获得了圣剑卡里巴恩。\n"
+"\\!箱底如此写着。"
 
 #. ID 40, Page 2, Line 3, Pos (1,8)
 #. Contains choice at line 2 (2 options)

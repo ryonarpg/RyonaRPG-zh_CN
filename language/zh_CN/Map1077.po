@@ -17,7 +17,9 @@ msgstr ""
 msgid ""
 "デバッグ:\n"
 "演出を飛ばしますか？"
-msgstr "调试：要跳过演出吗？"
+msgstr ""
+"调试：\n"
+"要跳过演出吗？"
 
 #. ID 24, Page 3, Line 8, Pos (0,5)
 #. Choice (2 options, embedded in a message)

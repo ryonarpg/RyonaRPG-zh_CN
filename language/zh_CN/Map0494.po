@@ -92,4 +92,4 @@ msgstr ""
 
 #. ID 20, Page 1, Line 3, Pos (13,23)
 msgid "人間牧場"
-msgstr "人间牧场"
+msgstr "人类牧场"

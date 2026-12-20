@@ -16,7 +16,9 @@ msgstr ""
 msgid ""
 "\n"
 "ヒャッハー！女だ、犯っちまおうぜーーー！！"
-msgstr "呀哈！是女人，把她干了吧——！！"
+msgstr ""
+"\n"
+"呀哈！是女人，把她干了吧——！！"
 
 #. ID 17, Page 2, Line 3, Pos (23,2)
 msgid ""
@@ -40,7 +42,7 @@ msgstr ""
 
 #. ID 17, Page 2, Line 10, Pos (23,2)
 msgid "裏に隠し階段を見つけた！"
-msgstr "在背面发现了隐藏楼梯！"
+msgstr "在后面发现了隐藏楼梯！"
 
 #. ID 18, Page 2, Line 4, Pos (1,1)
 msgid "な…なんて凶暴な女だ！もう放っておけ！"

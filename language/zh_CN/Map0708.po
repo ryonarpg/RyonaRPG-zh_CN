@@ -30,7 +30,9 @@ msgstr ""
 msgid ""
 "ありゃありゃりゃ……\n"
 "どうしようかなこれ"
-msgstr "哎呀呀呀……这个该怎么办呢"
+msgstr ""
+"哎呀呀呀……\n"
+"这个该怎么办呢"
 
 #. ID 4, Page 5, Line 7, Pos (3,0)
 #. ID 24, Page 2, Line 21, Pos (13,0)

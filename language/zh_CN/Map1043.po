@@ -16,7 +16,9 @@ msgstr ""
 msgid ""
 "↑地下迷宮\n"
 "←管理小屋"
-msgstr "↑地下迷宫←管理小屋"
+msgstr ""
+"↑地下迷宫\n"
+"←管理小屋"
 
 #. ID 61, Page 2, Line 3, Pos (10,14)
 #. Contains choice at line 2 (2 options)

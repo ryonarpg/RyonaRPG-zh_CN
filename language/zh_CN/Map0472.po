@@ -47,7 +47,9 @@ msgstr "……啊……唔……"
 msgid ""
 "＊まだ息がある。\n"
 "助けますか？"
-msgstr "＊还有气息。要救吗？"
+msgstr ""
+"＊还有气息。\n"
+"要救吗？"
 
 #. ID 65, Page 2, Line 10, Pos (6,28)
 #. Choice (2 options, embedded in a message)
