@@ -16,7 +16,9 @@ msgstr ""
 msgid ""
 "？？？\n"
 "「……うぅ～ん……」"
-msgstr "？？？「……唔～嗯……」"
+msgstr ""
+"？？？\n"
+"「……唔～嗯……」"
 
 #. ID 48, Page 1, Line 27, Pos (3,0)
 msgid ""

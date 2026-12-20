@@ -124,7 +124,9 @@ msgstr "「嘿嘻……嘿嘻嘻」"
 msgid ""
 "\\n[\\v[6]]\n"
 "(薄汚い乞食か…）"
-msgstr "\\n[\\v[6]](肮脏的乞丐吗…）"
+msgstr ""
+"\\n[\\v[6]]\n"
+"(肮脏的乞丐吗…）"
 
 #. ID 27, Page 2, Line 5, Pos (57,76)
 #. Choice (2 options, embedded in a message)

@@ -348,13 +348,17 @@ msgstr "看招！"
 msgid ""
 "\\N[\\V[6]]\n"
 "っ！"
-msgstr "\\N[\\V[6]]呃！"
+msgstr ""
+"\\N[\\V[6]]\n"
+"呃！"
 
 #. ID 3, Page 4, Line 30, Pos (12,7)
 msgid ""
 "\\N[\\V[6]]\n"
 "くっ！ん"
-msgstr "\\N[\\V[6]]唔！嗯"
+msgstr ""
+"\\N[\\V[6]]\n"
+"唔！嗯"
 
 #. ID 3, Page 4, Line 34, Pos (12,7)
 msgid "ハァハァ"
@@ -364,13 +368,17 @@ msgstr "哈啊哈啊"
 msgid ""
 "\\N[\\V[6]]\n"
 "ぐっ！　くぅん！"
-msgstr "\\N[\\V[6]]唔！　呜嗯！"
+msgstr ""
+"\\N[\\V[6]]\n"
+"唔！　呜嗯！"
 
 #. ID 3, Page 4, Line 41, Pos (12,7)
 msgid ""
 "\\N[\\V[6]]\n"
 "ぅぐ！"
-msgstr "\\N[\\V[6]]唔咕！"
+msgstr ""
+"\\N[\\V[6]]\n"
+"唔咕！"
 
 #. ID 3, Page 4, Line 48, Pos (12,7)
 msgid "…このくらいにしとこうかの"

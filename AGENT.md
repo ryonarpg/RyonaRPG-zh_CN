@@ -6,7 +6,7 @@
 
 - 适用原版 `Core0165`（Classic Japanese，已内置 `Dev0164`）。
 - 当前 `RPG_RT.ldb` SHA-256：`584e86d43a359609d37ac7e17fb44c0c625386900627d707c6c75e57f6651767`。
-- 当前汉化版本 `vCore0165.0`。
+- 当前汉化版本 `vCore0165.1`。
 - 文本：48,208 条，0 空译；图片覆盖 5,744 项。
 - 当前行宽：硬上限 50 半角单元（0 行 >50）；带 `10130` 头像消息硬上限 **36 半角单元**（0 行 >36）；`items.description` / `skills.description` 严格单行禁 `\n`（0 条多行）。
 - 英文 Classic 参考：`RyonaRPG-classic-en-a8d5ca191a4c.zip`（2026-09-13，Git `a8d5ca191a4c`），**不是本补丁基础版本**。
@@ -63,7 +63,8 @@ python tools/qa/run_all.py
 - 0 个 `\n`/`\N` 后不接 `[` 的裸角色名代码；
 - 0 个未转义的角色编号文本（`actor_code_literal`，例如把 `\n[102]` 写成 `[102]`）；
 - 0 弯引号、0 个 `。。`/`，，`；
-- 0 处“标题 + 危険度”、`Name/Class/Type`、`・/※` 列表、字段标签或 `【说话人】` 标签被合并且丢失分行（`layout_merge_*`；`bracket_title` 和 `control_lines` 用 CLI `layout` 单独审阅，后者保留源文 `\>` 行结构）；
+- 地图标题统一写成 `[地点名]`，下一行保留危险度及原文星级或问号。即使原文没有方括号也要分行。
+- 独立的说话人名、匿名标记、角色名代码和 `【说话人】` 标签应与台词分行。`Name/Class/Type`、`・/※` 列表及字段标签也要保留分行。使用 CLI `layout` 单独审阅 `bracket_title` 和 `control_lines`，后者保留源文 `\>` 行结构。
 - 0 处选人天赋说明行超过 40 半角单元（`layout_talent_width`；角色选择界面有头像，消息窗可用宽度小于普通对话）；
 - 0 个同一方向连续 3 个及以上候选的整段错位（`misalign_runs`，允许间隔 2 条；用 `tools/qa/tm_reference.json.gz` 行级 TM 检测译文是否实际对应相邻源文；2 个连续或单条候选只作警告，不阻塞）；
 - `_img_manifest.json` 中 5,311 个图片全部存在。

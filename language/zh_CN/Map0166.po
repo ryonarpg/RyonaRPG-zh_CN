@@ -47,7 +47,7 @@ msgstr "获得了药水和以太。"
 
 #. ID 32, Page 2, Line 3, Pos (12,46)
 msgid "ティアラを手に入れた。"
-msgstr "获得了头冠。"
+msgstr "获得了冠冕。"
 
 #. ID 33, Page 2, Line 3, Pos (3,10)
 msgid "ヤリを手に入れた。"

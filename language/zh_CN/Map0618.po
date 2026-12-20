@@ -32,7 +32,7 @@ msgstr "解开了魔神身上绑着的绳子。"
 
 #. ID 35, Page 5, Line 13, Pos (11,11)
 msgid "魔導革紐を手に入れた。"
-msgstr "获得了魔导革绳。"
+msgstr "获得了魔导皮绳。"
 
 #. ID 35, Page 5, Line 20, Pos (11,11)
 msgid ""

@@ -167,35 +167,39 @@ msgid ""
 "[ドクノーの滝・ドクノー湿原]\n"
 "危険度　★★"
 msgstr ""
-"[多库诺瀑布·多库诺湿原]\n"
+"[多克诺瀑布·多克诺湿原]\n"
 "危险度　★★"
 
 #. ID 12, Page 1, Line 5, Pos (3,13)
 #. Contains choice at line 2 (2 options)
 msgid "[ドクノーの滝・ドクノー湿原]に入りますか？"
-msgstr "要进入[多库诺瀑布·多库诺湿原]吗？"
+msgstr "要进入[多克诺瀑布·多克诺湿原]吗？"
 
 #. ID 13, Page 1, Line 3, Pos (9,7)
 msgid ""
 "野盗の森\n"
 "危険度　★★"
-msgstr "土匪之森危险度　★★"
+msgstr ""
+"[土匪之森]\n"
+"危险度　★★"
 
 #. ID 13, Page 1, Line 5, Pos (9,7)
 #. Contains choice at line 2 (2 options)
 msgid "野盗の森に入りますか？"
-msgstr "要进入土匪之森吗？"
+msgstr "要进入[土匪之森]吗？"
 
 #. ID 13, Page 2, Line 3, Pos (9,7)
 msgid ""
 "悪魔の森\n"
 "危険度　★★★"
-msgstr "恶魔之森危险度　★★★"
+msgstr ""
+"[恶魔之森]\n"
+"危险度　★★★"
 
 #. ID 13, Page 2, Line 5, Pos (9,7)
 #. Contains choice at line 2 (2 options)
 msgid "悪魔の森に入りますか？"
-msgstr "要进入恶魔之森吗？"
+msgstr "要进入[恶魔之森]吗？"
 
 #. ID 14, Page 1, Line 3, Pos (1,6)
 #. Contains choice at line 2 (2 options)
@@ -206,34 +210,40 @@ msgstr "要返回中央大陆吗？"
 msgid ""
 "古代の図書館\n"
 "危険度　★★"
-msgstr "古代图书馆危险度　★★"
+msgstr ""
+"[古代图书馆]\n"
+"危险度　★★"
 
 #. ID 15, Page 1, Line 5, Pos (10,12)
 #. Contains choice at line 2 (2 options)
 msgid "古代の図書館に入りますか？"
-msgstr "要进入古代图书馆吗？"
+msgstr "要进入[古代图书馆]吗？"
 
 #. ID 16, Page 1, Line 3, Pos (17,13)
 msgid ""
 "ピラミッド\n"
 "危険度　★★★☆"
-msgstr "金字塔危险度　★★★☆"
+msgstr ""
+"[金字塔]\n"
+"危险度　★★★☆"
 
 #. ID 16, Page 1, Line 5, Pos (17,13)
 #. Contains choice at line 2 (2 options)
 msgid "ピラミッドに入りますか？"
-msgstr "要进入金字塔吗？"
+msgstr "要进入[金字塔]吗？"
 
 #. ID 17, Page 1, Line 3, Pos (6,1)
 msgid ""
 "地下迷宮\n"
 "危険度　★★★"
-msgstr "地下迷宫危险度　★★★"
+msgstr ""
+"[地下迷宫]\n"
+"危险度　★★★"
 
 #. ID 17, Page 1, Line 5, Pos (6,1)
 #. Contains choice at line 2 (2 options)
 msgid "地下迷宮に入りますか？"
-msgstr "要进入地下迷宫吗？"
+msgstr "要进入[地下迷宫]吗？"
 
 #. ID 18, Page 1, Line 4, Pos (11,1)
 #. Contains choice at line 3 (2 options)
@@ -285,13 +295,13 @@ msgid ""
 "[ローメイの迷宮]\n"
 "危険度　★★★"
 msgstr ""
-"[罗梅迷宫]\n"
+"[罗梅的迷宫]\n"
 "危险度　★★★"
 
 #. ID 21, Page 1, Line 5, Pos (13,5)
 #. Contains choice at line 2 (2 options)
 msgid "[ローメイの迷宮]に入りますか？"
-msgstr "要进入[罗梅迷宫]吗？"
+msgstr "要进入[罗梅的迷宫]吗？"
 
 #. ID 22, Page 1, Line 3, Pos (12,8)
 msgid ""

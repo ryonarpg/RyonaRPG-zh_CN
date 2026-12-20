@@ -14,4 +14,4 @@ msgstr ""
 
 #. ID 112, Page 2, Line 3, Pos (17,21)
 msgid "処女一番絞りを手に入れた。"
-msgstr "获得了处女一番榨。"
+msgstr "获得了处女初榨。"

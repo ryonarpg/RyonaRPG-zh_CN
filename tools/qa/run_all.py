@@ -146,7 +146,7 @@ def main():
 
     errors = (empty + over50 + face_over36 + multiline_desc + line_start + split + bare_name + missing_actor + actor_literal +
               curly + dup + layout_danger + layout_class + layout_bullet +
-              layout_field + layout_talent + len(missing_images) + misalign_error)
+              layout_field + layout_speaker + layout_talent + len(missing_images) + misalign_error)
     if errors:
         print('QA FAILED: %d issue(s)' % errors)
         return 1

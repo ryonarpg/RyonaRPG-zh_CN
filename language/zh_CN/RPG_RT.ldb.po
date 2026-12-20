@@ -8356,7 +8356,7 @@ msgstr "[剑]拥有非常高暴击率的魔法之剑。"
 #. ID 466
 msgctxt "items.name"
 msgid "ダマクラカスソード"
-msgstr "达摩克利斯之剑"
+msgstr "仿大马士革剑"
 
 #. ID 466
 msgctxt "items.description"
@@ -12653,7 +12653,7 @@ msgstr "雌犬名牌"
 #. ID 910
 msgctxt "items.description"
 msgid "RAYONの女主人がつけてくれた名札。"
-msgstr "RAYON的女主人为我戴上的名牌。"
+msgstr "雷昂村的女主人为我戴上的名牌。"
 
 #. ID 911
 msgctxt "items.description"

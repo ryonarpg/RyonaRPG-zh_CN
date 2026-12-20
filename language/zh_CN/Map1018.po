@@ -306,4 +306,4 @@ msgstr "一尊极其精巧的黄金雕像伫立在那里……"
 #. ID 189, Page 3, Line 11, Pos (132,24)
 #. ID 189, Page 4, Line 11, Pos (132,24)
 msgid "黄金像を手に入れた。"
-msgstr "获得了黄金雕像。"
+msgstr "获得了黄金像。"
