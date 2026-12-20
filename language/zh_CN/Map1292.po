@@ -30,7 +30,9 @@ msgstr "会干偷盗勾当的那种坏家伙"
 msgid ""
 "\\$600Gで攻略情報を聞くことができます\n"
 "聞きますか？"
-msgstr "用\\$600G可以打听攻略情报。要打听吗？"
+msgstr ""
+"用\\$600G可以打听攻略情报。\n"
+"要打听吗？"
 
 #. ID 31, Page 2, Line 9, Pos (17,4)
 #. Choice (2 options, embedded in a message)

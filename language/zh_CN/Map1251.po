@@ -33,7 +33,9 @@ msgstr "土做的魔法人偶"
 msgid ""
 "\\$500Gで攻略情報を聞くことができます\n"
 "聞きますか？"
-msgstr "可以用\\$500G听取攻略信息要听吗？"
+msgstr ""
+"可以用\\$500G听取攻略信息\n"
+"要听吗？"
 
 #. ID 44, Page 2, Line 9, Pos (6,4)
 #. Choice (2 options, embedded in a message)

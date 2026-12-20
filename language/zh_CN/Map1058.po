@@ -19,7 +19,9 @@ msgstr ""
 msgid ""
 "モーニングスターが入っている。\n"
 "モーニングスターを装備しますか？"
-msgstr "里面装有晨星锤。要装备晨星锤吗？"
+msgstr ""
+"里面装有晨星锤。\n"
+"要装备晨星锤吗？"
 
 #. ID 65, Page 2, Line 6, Pos (7,21)
 #. Choice (2 options, embedded in a message)

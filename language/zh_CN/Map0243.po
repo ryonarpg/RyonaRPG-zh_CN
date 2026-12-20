@@ -16,7 +16,9 @@ msgstr ""
 msgid ""
 "ふふ…\n"
 "いらっしゃい…"
-msgstr "呵呵……欢迎……"
+msgstr ""
+"呵呵……\n"
+"欢迎……"
 
 #. ID 44, Page 2, Line 3, Pos (12,28)
 msgid "奥へ行きたいなら…ピアノを捜しなさい…"

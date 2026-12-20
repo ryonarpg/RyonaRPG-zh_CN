@@ -18,7 +18,9 @@ msgstr ""
 msgid ""
 "\n"
 "からっぽ！"
-msgstr "空的！"
+msgstr ""
+"\n"
+"空的！"
 
 #. ID 149, Page 2, Line 3, Pos (7,21)
 #. Contains choice at line 2 (2 options)

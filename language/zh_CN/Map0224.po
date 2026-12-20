@@ -130,7 +130,9 @@ msgstr ""
 msgid ""
 "**拷問部屋**\n"
 "**          現在使用中**"
-msgstr "**拷问室****          使用中**"
+msgstr ""
+"**拷问室**\n"
+"**          使用中**"
 
 #. ID 44, Page 1, Line 13, Pos (17,2)
 msgid ""
@@ -172,7 +174,9 @@ msgstr "全身都是被鞭子抽打过的痕迹。"
 msgid ""
 "\n"
 "～業務日誌～"
-msgstr "～业务日志～"
+msgstr ""
+"\n"
+"～业务日志～"
 
 #. ID 154, Page 1, Line 4, Pos (6,7)
 msgid ""

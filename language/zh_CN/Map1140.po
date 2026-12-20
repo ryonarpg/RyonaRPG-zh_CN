@@ -22,7 +22,9 @@ msgstr "不能再往前走了！"
 msgid ""
 "暗くてよく見えないが\n"
 "箱のようなものがある"
-msgstr "太暗了看不清楚，但有个像箱子一样的东西"
+msgstr ""
+"太暗了看不清楚，\n"
+"但有个像箱子一样的东西"
 
 #. ID 28, Page 2, Line 6, Pos (3,5)
 #. Contains choice at line 2 (2 options)
@@ -51,7 +53,9 @@ msgstr ""
 msgid ""
 "暗くてよく見えないが\n"
 "スイッチのようなものがある"
-msgstr "太暗了看不清楚，但有个像开关一样的东西"
+msgstr ""
+"太暗了看不清楚，\n"
+"但有个像开关一样的东西"
 
 #. ID 28, Page 3, Line 6, Pos (3,5)
 #. Contains choice at line 2 (2 options)

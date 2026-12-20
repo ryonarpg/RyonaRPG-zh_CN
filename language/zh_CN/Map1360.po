@@ -178,7 +178,7 @@ msgstr "加油吧加油吧！"
 
 #. ID 18, Page 1, Line 22, Pos (37,21)
 msgid "◆魔王宮　の情報を得た！"
-msgstr "◆获得了魔王宫　的情报！"
+msgstr "◆获得了魔王宫的情报！"
 
 #. ID 18, Page 2, Line 5, Pos (37,21)
 msgid "なんだか途方もない話"

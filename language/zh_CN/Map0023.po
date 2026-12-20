@@ -16,7 +16,9 @@ msgstr ""
 msgid ""
 "おおっと！\n"
 "\\.テレポーター"
-msgstr "哎呀！\\.传送器"
+msgstr ""
+"哎呀！\n"
+"\\.传送器"
 
 #. ID 12, Page 2, Line 3, Pos (13,7)
 #. Contains choice at line 2 (2 options)
@@ -233,7 +235,10 @@ msgid ""
 "…まあ、せっかくだし\n"
 "\n"
 "お尻を高く突き出して！"
-msgstr "……算了，难得有机会，把屁股高高撅起来！"
+msgstr ""
+"……算了，难得有机会，\n"
+"\n"
+"把屁股高高撅起来！"
 
 #. ID 12, Page 5, Line 11, Pos (13,7)
 #. Choice (2 options)

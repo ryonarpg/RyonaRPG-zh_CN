@@ -17,7 +17,9 @@ msgstr ""
 msgid ""
 "古い記憶の断片を見つけた\n"
 "読みますか？"
-msgstr "发现了古老记忆的碎片。要阅读吗？"
+msgstr ""
+"发现了古老记忆的碎片。\n"
+"要阅读吗？"
 
 #. ID 4, Page 1, Line 5, Pos (9,9)
 #. Choice (2 options, embedded in a message)

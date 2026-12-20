@@ -16,7 +16,9 @@ msgstr ""
 msgid ""
 "\n"
 "閉じ込められた！"
-msgstr "被关起来了！"
+msgstr ""
+"\n"
+"被关起来了！"
 
 #. ID 35, Page 2, Line 3, Pos (10,0)
 #. ID 36, Page 2, Line 3, Pos (11,0)
@@ -46,7 +48,9 @@ msgstr ""
 msgid ""
 "なんだか危険な雰囲気がする\n"
 "本当に入る？"
-msgstr "总觉得有种危险的气氛。真的要进去吗？"
+msgstr ""
+"总觉得有种危险的气氛。\n"
+"真的要进去吗？"
 
 #. ID 42, Page 2, Line 19, Pos (23,12)
 #. Choice (2 options, embedded in a message)

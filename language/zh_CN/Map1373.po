@@ -24,7 +24,9 @@ msgstr ""
 msgid ""
 "魔界の兵士\n"
 "植物の化身"
-msgstr "魔界士兵 植物化身"
+msgstr ""
+"魔界士兵\n"
+"植物化身"
 
 #. ID 32, Page 2, Line 8, Pos (9,38)
 #. Contains choice at line 3 (2 options)
@@ -81,7 +83,9 @@ msgstr ""
 msgid ""
 "魔界の兵士\n"
 "炎の化身"
-msgstr "魔界士兵 火焰化身"
+msgstr ""
+"魔界士兵\n"
+"火焰化身"
 
 #. ID 33, Page 2, Line 16, Pos (10,38)
 msgid ""

@@ -59,7 +59,9 @@ msgstr ""
 msgid ""
 "森の小道　→\n"
 "街道へ　　↓"
-msgstr "森林小路　→通往街道　　↓"
+msgstr ""
+"森林小路　→\n"
+"通往街道　　↓"
 
 #. ID 58, Page 2, Line 3, Pos (37,13)
 msgid "この先の屋敷にいくのかい……？"

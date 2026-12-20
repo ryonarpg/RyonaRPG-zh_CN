@@ -43,7 +43,9 @@ msgstr "认清自己的擅长领域，并活用它吧！"
 msgid ""
 "\n"
 "閉じ込められた！"
-msgstr "被关起来了！"
+msgstr ""
+"\n"
+"被关起来了！"
 
 #. ID 23, Page 2, Line 3, Pos (14,19)
 msgid ""

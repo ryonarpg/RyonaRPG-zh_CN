@@ -36,7 +36,9 @@ msgstr "锁着。"
 msgid ""
 "！\n"
 "椅子の下に隠し階段を見つけた！"
-msgstr "！在椅子下发现了隐藏楼梯！"
+msgstr ""
+"！\n"
+"在椅子下发现了隐藏楼梯！"
 
 #. ID 19, Page 2, Line 3, Pos (13,16)
 msgid ""

@@ -259,7 +259,10 @@ msgstr "这是善事。市民是幸福的。"
 msgid ""
 "\n"
 "　　　　　　　幸　福　で　す　\n"
-msgstr "　　　　　　　是　幸　福　的"
+msgstr ""
+"\n"
+"　　　　　　　是　幸　福　的　\n"
+""
 
 #. ID 38, Page 1, Line 3, Pos (36,22)
 #. ID 39, Page 1, Line 3, Pos (37,22)

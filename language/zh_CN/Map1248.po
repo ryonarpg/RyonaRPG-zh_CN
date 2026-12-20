@@ -80,15 +80,17 @@ msgid ""
 "大酒飲みの妖怪の一種\n"
 "ヤマタノオロチという妖怪の親戚らしい"
 msgstr ""
-"一种嗜酒妖怪，似乎是名叫八岐大蛇的妖\n"
-"怪的亲戚"
+"一种嗜酒妖怪，似乎是名叫八岐大蛇的\n"
+"妖怪的亲戚"
 
 #. ID 40, Page 2, Line 8, Pos (13,11)
 #. Contains choice at line 3 (2 options)
 msgid ""
 "\\$1000Gで攻略情報を聞くことができます\n"
 "聞きますか？"
-msgstr "可以用\\$1000G听取攻略信息要听吗？"
+msgstr ""
+"可以用\\$1000G听取攻略信息\n"
+"要听吗？"
 
 #. ID 40, Page 2, Line 10, Pos (13,11)
 #. Choice (2 options, embedded in a message)

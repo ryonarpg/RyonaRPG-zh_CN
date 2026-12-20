@@ -17,7 +17,9 @@ msgstr ""
 msgid ""
 "魔族の記録媒体を見つけた\n"
 "読みますか？"
-msgstr "发现了魔族的记录媒体。要阅读吗？"
+msgstr ""
+"发现了魔族的记录媒体。\n"
+"要阅读吗？"
 
 #. ID 27, Page 2, Line 5, Pos (15,6)
 #. Choice (2 options, embedded in a message)
@@ -67,7 +69,9 @@ msgstr "宇宙正濒临死亡"
 msgid ""
 "魔界の穴は通過点に過ぎない\n"
 "人間界もやがて……"
-msgstr "魔界之穴不过是经过点。人间界也终将……"
+msgstr ""
+"魔界之穴不过是经过点。\n"
+"人间界也终将……"
 
 #. ID 27, Page 2, Line 37, Pos (15,6)
 msgid ""

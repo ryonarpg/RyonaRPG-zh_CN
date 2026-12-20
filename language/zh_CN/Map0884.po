@@ -909,7 +909,9 @@ msgstr ""
 msgid ""
 "\n"
 "何も入っていない……"
-msgstr "什么都没装……"
+msgstr ""
+"\n"
+"什么都没装……"
 
 #. ID 43, Page 2, Line 2, Pos (32,10)
 #. ChangeHeroName (Actor 101)
@@ -949,4 +951,6 @@ msgstr ""
 msgid ""
 "\n"
 "何も起きなかった……"
-msgstr "什么都没有发生……"
+msgstr ""
+"\n"
+"什么都没有发生……"

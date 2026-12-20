@@ -29,7 +29,9 @@ msgstr "脑海中响起了声音……"
 msgid ""
 "\n"
 "試練を受けるか？"
-msgstr "要接受试炼吗？"
+msgstr ""
+"\n"
+"要接受试炼吗？"
 
 #. ID 16, Page 2, Line 10, Pos (27,7)
 #. Choice (2 options, embedded in a message)

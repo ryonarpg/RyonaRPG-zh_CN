@@ -16,7 +16,9 @@ msgstr ""
 msgid ""
 "この身体では\n"
 "レバーを動かすことは不可能だ……。"
-msgstr "以这具身体无法扳动拉杆……。"
+msgstr ""
+"以这具身体\n"
+"无法扳动拉杆……。"
 
 #. ID 61, Page 2, Line 9, Pos (55,28)
 #. Contains choice at line 2 (2 options)

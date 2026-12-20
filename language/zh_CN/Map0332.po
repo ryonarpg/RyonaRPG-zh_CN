@@ -31,7 +31,8 @@ msgid ""
 "　　　まま"
 msgstr ""
 "＊救救我\n"
-"　妈妈"
+"\n"
+"　　妈妈"
 
 #. ID 61, Page 2, Line 5, Pos (9,27)
 msgid ""

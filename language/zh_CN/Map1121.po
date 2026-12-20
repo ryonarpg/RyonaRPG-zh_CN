@@ -101,7 +101,9 @@ msgstr ""
 msgid ""
 "\n"
 "ワールドマップに目印を付けてもらった。"
-msgstr "世界地图上已添加了标记。"
+msgstr ""
+"\n"
+"世界地图上已添加了标记。"
 
 #. ID 25, Page 2, Line 48, Pos (83,0)
 msgid "◆ローメイの遺跡　の情報を得た！"
@@ -152,7 +154,9 @@ msgstr ""
 msgid ""
 " デバッグ用イベント\n"
 "緊急回避習得"
-msgstr " 调试用事件 紧急回避习得"
+msgstr ""
+" 调试用事件\n"
+"紧急回避习得"
 
 #. ID 44, Page 3, Line 3, Pos (38,18)
 msgid ""
@@ -170,7 +174,9 @@ msgstr ""
 msgid ""
 " デバッグ用イベント\n"
 "マップ移動"
-msgstr " 调试用事件 地图移动"
+msgstr ""
+" 调试用事件\n"
+"地图移动"
 
 #. ID 46, Page 3, Line 11, Pos (46,18)
 msgid ""
@@ -200,7 +206,9 @@ msgstr "允许的坐标为1-21"
 msgid ""
 " デバッグ用イベント\n"
 "移動速度変更"
-msgstr " 调试用事件 移动速度变更"
+msgstr ""
+" 调试用事件\n"
+"移动速度变更"
 
 #. ID 48, Page 3, Line 5, Pos (49,18)
 msgid "移動速度を入力してください。"
@@ -210,7 +218,9 @@ msgstr "请输入移动速度。"
 msgid ""
 "　デバッグ用イベント\n"
 "迷路を再生成します。"
-msgstr "　调试用事件 重新生成迷宫。"
+msgstr ""
+"　调试用事件\n"
+"重新生成迷宫。"
 
 #. ID 99, Page 4, Line 2, Pos (84,0)
 #. ChangeHeroName (Actor 101)

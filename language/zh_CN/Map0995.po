@@ -142,7 +142,7 @@ msgid ""
 msgstr ""
 "然而，路过的冒险者终究不可能\n"
 "知道\\N[\\V[6]]本来的年龄，\n"
-"　于是她以那副模样被寄养在设施中。"
+"于是她以那副模样被寄养在设施中。"
 
 #. ID 79, Page 5, Line 67, Pos (3,3)
 msgid ""
@@ -384,8 +384,8 @@ msgid ""
 "フヒヒwwwwサーセンwwwwwww"
 msgstr ""
 "或者说坦白讲，在下等人对王什么的根本无所谓，\n"
-"只是想舔很多幼女而已wwwwww嘻嘻嘻wwww抱歉wwwwww\n"
-"w"
+"只是想舔很多幼女而已wwwwww\n"
+"嘻嘻嘻wwww抱歉wwwwwww"
 
 #. ID 92, Page 2, Line 69, Pos (16,20)
 msgid ""

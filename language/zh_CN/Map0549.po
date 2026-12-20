@@ -53,14 +53,19 @@ msgid ""
 "特別講義室\n"
 "\n"
 "講演予定は特にありません"
-msgstr "特别讲义室没有特别的演讲安排"
+msgstr ""
+"特别讲义室\n"
+"\n"
+"没有特别的演讲安排"
 
 #. ID 7, Page 3, Line 3, Pos (33,19)
 #. Contains choice at line 3 (2 options)
 msgid ""
 "………ん？\n"
 "中から話し声が…"
-msgstr "………嗯？里面传来说话声……"
+msgstr ""
+"………嗯？\n"
+"里面传来说话声……"
 
 #. ID 7, Page 3, Line 5, Pos (33,19)
 #. Choice (2 options, embedded in a message)
@@ -106,7 +111,9 @@ msgstr "重复一遍……请\\n[\\v[6]]到校长室来"
 msgid ""
 "この上は校長室です。\n"
 "この上にいけるのは卒業試験に挑戦する者だけです"
-msgstr "这上面是校长室。能上去的只有挑战毕业考试的人。"
+msgstr ""
+"这上面是校长室。\n"
+"能上去的只有挑战毕业考试的人。"
 
 #. ID 34, Page 1, Line 7, Pos (20,14)
 msgid "どうぞお通りください"
