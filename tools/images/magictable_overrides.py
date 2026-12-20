@@ -169,6 +169,70 @@ def render(src_path, dst_path, cfg, font_path):
     out.save(dst_path, optimize=True)
 
 
+PANORAMA_MAGIC = {
+    "src_rel": ("Panorama", "魔法習得.png"),
+    "dst_rel": ("Panorama", "魔法習得.png"),
+    "erase_boxes": [
+        # (x0, y0, x1, y1, sample_bg_x)
+        (150, 7, 313, 25, 10),   # SHIFTキーで魔法詳細
+        (8, 215, 125, 232, 190),  # プライムブルー 残り
+        (142, 215, 158, 232, 190),  # 個
+        (246, 215, 277, 232, 190),  # 料金
+    ],
+    "shadow_idx": 33,
+    "white_grad": [34, 34, 35, 35, 36, 36, 37, 37, 38, 39, 39, 39],
+    "cyan_grad": [41, 41, 42, 42, 43, 43, 44, 44, 45, 46, 47, 47],
+    "labels": [
+        # (text, x, y, grad_key, right_align_x)
+        ("SHIFT键查看魔法详情", None, 9, "cyan_grad", 309),
+        ("原初蓝", 10, 217, "white_grad", None),
+        ("剩余", 97, 217, "cyan_grad", None),
+        ("个", 144, 217, "cyan_grad", None),
+        ("费用", 251, 217, "cyan_grad", None),
+    ],
+}
+
+
+def render_panorama(src_path, dst_path, cfg, font_path):
+    src = Image.open(src_path).convert("P")
+    out = src.copy()
+    px = out.load()
+
+    # Erase original Japanese text using per-row background gradient sampling
+    for x0, y0, x1, y1, bg_x in cfg["erase_boxes"]:
+        for y in range(y0, y1):
+            bg = px[bg_x, y]
+            for x in range(x0, x1):
+                px[x, y] = bg
+
+    fnt = load_font(font_path, 12)
+    shadow_idx = cfg["shadow_idx"]
+    for text, x, y, grad_key, right_x in cfg["labels"]:
+        grad = cfg[grad_key]
+        mask = Image.new("1", out.size, 0)
+        draw = ImageDraw.Draw(mask)
+        if right_x is not None:
+            bbox = draw.textbbox((0, 0), text, font=fnt)
+            x = right_x - (bbox[2] - bbox[0])
+        draw.text((x, y), text, font=fnt, fill=1)
+        mpx = mask.load()
+        # Draw (1, 1) drop shadow first
+        for yy in range(max(0, y - 1), min(out.height - 1, y + 14)):
+            for xx in range(max(0, x - 1), min(out.width - 1, out.width - 1)):
+                if mpx[xx, yy]:
+                    px[xx + 1, yy + 1] = shadow_idx
+        # Draw vertical gradient foreground
+        for yy in range(max(0, y - 1), min(out.height, y + 14)):
+            gi = min(max(yy - y, 0), len(grad) - 1)
+            col = grad[gi]
+            for xx in range(max(0, x - 1), out.width):
+                if mpx[xx, yy]:
+                    px[xx, yy] = col
+
+    dst_path.parent.mkdir(parents=True, exist_ok=True)
+    out.save(dst_path, optimize=True)
+
+
 def validate(src_path, dst_path):
     if not dst_path.exists():
         return ["missing output"]
@@ -215,6 +279,22 @@ def main():
             rc = 1
         else:
             print(f"OK: {name}")
+
+    # Also render/check Panorama/魔法習得.png
+    psrc = game.joinpath(*PANORAMA_MAGIC["src_rel"])
+    pdst = out.parent.joinpath(*PANORAMA_MAGIC["dst_rel"])
+    if not psrc.exists():
+        print("missing source: " + str(psrc))
+        rc = 1
+    else:
+        if not args.check:
+            render_panorama(psrc, pdst, PANORAMA_MAGIC, args.font)
+        problems = validate(psrc, pdst)
+        if problems:
+            print("FAIL Panorama/魔法習得.png: " + "; ".join(problems))
+            rc = 1
+        else:
+            print("OK: Panorama/魔法習得.png")
     return rc
 
 
