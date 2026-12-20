@@ -19,7 +19,7 @@ msgstr "获得了遗骨。"
 
 #. ID 40, Page 2, Line 3, Pos (6,11)
 msgid "遺品を手に入れた。"
-msgstr "获得了遗品。"
+msgstr "获得了遗物。"
 
 #. ID 59, Page 2, Line 3, Pos (7,11)
 msgid "ゲリデルバーの実を手に入れた。"

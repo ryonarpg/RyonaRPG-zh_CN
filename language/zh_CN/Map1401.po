@@ -14,4 +14,4 @@ msgstr ""
 
 #. ID 35, Page 2, Line 3, Pos (17,12)
 msgid "ソウルポット４を手に入れた。"
-msgstr "获得了灵魂锅4。"
+msgstr "获得了灵魂壶4。"

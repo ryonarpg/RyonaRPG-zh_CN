@@ -1089,7 +1089,7 @@ msgstr ""
 
 #. ID 44, Page 1, Line 197, Pos (7,15)
 msgid "がらくたを手に入れた。"
-msgstr "获得了破烂。"
+msgstr "获得了废铁。"
 
 #. ID 44, Page 1, Line 202, Pos (7,15)
 msgid "オートマタを手に入れた。"
@@ -1101,7 +1101,7 @@ msgstr "获得了机械人偶。"
 
 #. ID 44, Page 1, Line 212, Pos (7,15)
 msgid "ダッチワイフを手に入れた。"
-msgstr "获得了性爱娃娃。"
+msgstr "获得了充气娃娃。"
 
 #. ID 44, Page 3, Line 9, Pos (7,15)
 msgid ""

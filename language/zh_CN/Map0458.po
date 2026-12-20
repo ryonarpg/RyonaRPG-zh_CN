@@ -108,7 +108,7 @@ msgstr ""
 
 #. ID 32, Page 2, Line 6, Pos (6,3)
 msgid "ラバースーツを手に入れた。"
-msgstr "获得了橡胶服。"
+msgstr "获得了橡胶紧身衣。"
 
 #. ID 33, Page 2, Line 4, Pos (5,2)
 msgid "\\n[\\v[6]]は本棚を調べた"

@@ -43,7 +43,9 @@ msgstr ""
 msgid ""
 "\n"
 "　　ソウルポットを貰った！"
-msgstr "　　获得了灵魂锅！"
+msgstr ""
+"\n"
+"　　获得了灵魂壶！"
 
 #. ID 2, Page 3, Line 19, Pos (34,6)
 msgid "ほな、またな。"

@@ -20,7 +20,7 @@ msgstr "好可疑的灯笼啊。嗯，真是可疑。"
 
 #. ID 15, Page 2, Line 5, Pos (18,19)
 msgid "ＰＡＪＡＭＡＳを手に入れた。"
-msgstr "获得了PAJAMAS。"
+msgstr "获得了睡衣。"
 
 #. ID 17, Page 2, Line 3, Pos (19,17)
 msgid ""

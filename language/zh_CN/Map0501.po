@@ -220,7 +220,7 @@ msgstr ""
 
 #. ID 13, Page 2, Line 78, Pos (3,3)
 msgid "つよい弾を6個もらった。"
-msgstr "获得了6发强力子弹。"
+msgstr "获得了6发强弹。"
 
 #. ID 13, Page 2, Line 81, Pos (3,3)
 msgid ""
