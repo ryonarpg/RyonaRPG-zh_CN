@@ -1119,7 +1119,9 @@ msgstr "…请别以母狗的身份站着移动…"
 msgid ""
 "\\n[\\v[6]]\n"
 "うう……　くぅん……"
-msgstr "\\n[\\v[6]]呜呜……　呜嗯……"
+msgstr ""
+"\\n[\\v[6]]\n"
+"呜呜……　呜嗯……"
 
 #. ID 23, Page 5, Line 3, Pos (36,10)
 msgid "よろしくお願いします……"
@@ -1755,7 +1757,9 @@ msgstr "我是替补士兵。呵呵……"
 msgid ""
 "\\n[\\v[6]]\n"
 "(あら、可愛い男の子）"
-msgstr "\\n[\\v[6]]（哎呀，可爱的男孩子）"
+msgstr ""
+"\\n[\\v[6]]\n"
+"（哎呀，可爱的男孩子）"
 
 #. ID 40, Page 1, Line 3, Pos (37,13)
 #. Choice (2 options, embedded in a message)

@@ -3428,7 +3428,9 @@ msgstr ""
 msgid ""
 "\\>［ERROR!］\n"
 "暗証番号の入力"
-msgstr "\\>［ERROR!］输入密码"
+msgstr ""
+"\\>［ERROR!］\n"
+"输入密码"
 
 #. ID 54, Page 7, Line 106, Pos (0,10)
 msgid ""
