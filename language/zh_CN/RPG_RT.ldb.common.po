@@ -12322,7 +12322,7 @@ msgstr "章鱼"
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "子ランドレイ"
-msgstr "小陆鳐"
+msgstr "小兰德雷"
 
 #. ID 302, Line 79
 #. ChangeHeroName (Actor 101)
