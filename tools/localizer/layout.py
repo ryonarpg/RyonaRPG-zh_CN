@@ -4,7 +4,7 @@ import po_store
 import validators
 
 BRACKET_TITLE = re.compile(r'^[\[［].*[\]］]$')
-DANGER_LABEL = re.compile(r'^危険度')
+DANGER_LABEL = re.compile(r'^危険度\s*([★☆？]+)$')
 BULLET_LINE = re.compile(r'^(?:[・※](?!・)|[0-9]+[.)．、]|[①-⑳]|[○◆◇■□●★☆▲▼])')
 FIELD_LINE = re.compile(r'^[A-Za-z][A-Za-z0-9 _-]*\s*:')
 COLON_FIELD = re.compile(r'^[^\s\u3000]{1,12}\s*[：:]')
@@ -19,8 +19,23 @@ def _lines(text):
 
 
 def _is_speaker_lines(src, dst):
-    if not src or not dst:
+    if len(src) < 2 or not dst:
         return False
+    header = src[0].strip()
+    first = dst[0].strip()
+    # A standalone actor name can be followed by speed/color codes and dialogue.
+    # Do not treat several temporary text slots on a line as a speaker.
+    label = po_store.CODE_TOKEN.sub('', header).strip()
+    actor_header = label in ('', '＊') and len(validators.NAME_TOKEN.findall(header)) == 1
+    if actor_header or re.fullmatch(r'[？?]{2,}|＊{1,3}', label):
+        return po_store.CODE_TOKEN.sub('', first).strip() != label
+    instant = header.startswith(r'\>')
+    if instant and re.fullmatch(r'[ァ-ヶー・\u4e00-\u9fff]+', label) and not src[1].startswith(r'\>'):
+        if re.match(r'^\\>[^\s，。！？：]+(?:\s+|[，。！？：])\S', first):
+            return True
+    if (instant or re.fullmatch(r'[ァ-ヶー・]+？', label)) and src[1].startswith('「'):
+        if '「' not in header and '「' in first:
+            return True
     m = SPEAKER_TAG.search(src[0])
     if not m:
         return False
@@ -29,7 +44,8 @@ def _is_speaker_lines(src, dst):
     m2 = SPEAKER_TAG.search(dst[0])
     if not m2:
         return False
-    return bool(po_store.CODE_TOKEN.sub('', dst[0][m2.end():]).strip())
+    tail = dst[0][m2.end():]
+    return bool(validators.NAME_TOKEN.search(tail) or po_store.CODE_TOKEN.sub('', tail).strip())
 
 
 def _is_field_lines(src, dst):
@@ -123,6 +139,10 @@ def _is_orphan_indent(src, dst):
 def _classify(mid, tr):
     src = _lines(mid)
     dst = _lines(tr)
+    if len(src) == 2 and (rating := DANGER_LABEL.fullmatch(src[1].strip())):
+        if (len(dst) != 2 or not BRACKET_TITLE.fullmatch(dst[0].strip())
+                or dst[1].strip() != '危险度　' + rating[1]):
+            return 'danger_label'
     if _talent_merged(mid, src, dst):
         return 'talent_merge'
     if _talent_overwide(mid, tr):
@@ -149,7 +169,7 @@ def _classify(mid, tr):
         return None
     if not BRACKET_TITLE.match(src[0].strip()) or BRACKET_TITLE.match(dst[0].strip()):
         return None
-    if len(src) > 1 and DANGER_LABEL.match(src[1].strip()):
+    if len(src) > 1 and src[1].strip().startswith('危険度'):
         return 'danger_label'
     return 'bracket_title'
 
@@ -160,7 +180,7 @@ def check_entry(mid, tr):
         return [{
             'severity': 'warning',
             'code': 'layout_merge_danger',
-            'message': '原文的标题与危险度分成两行，译文被合并为一行',
+            'message': '地点应单独写成 [地点名]，下一行写危险度并保留原文星级或问号',
             'line': 0,
         }]
     if kind == 'class_fields':
@@ -216,7 +236,7 @@ def check_entry(mid, tr):
         return [{
             'severity': 'warning',
             'code': 'layout_merge_speaker',
-            'message': '原文的【说话人】标签独立成行，译文将其与台词合并',
+            'message': '原文的说话人独立成行，请检查译文是否将其与台词合并',
             'line': 0,
         }]
     if kind == 'speaker_colon':
