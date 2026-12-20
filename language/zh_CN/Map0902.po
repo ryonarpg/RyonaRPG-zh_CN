@@ -59,7 +59,7 @@ msgid ""
 "[RAYON]"
 msgstr ""
 "\n"
-"[RAYON]"
+"[雷昂]"
 
 #. ID 10, Page 3, Line 3, Pos (15,10)
 #. Contains choice at line 3 (2 options)

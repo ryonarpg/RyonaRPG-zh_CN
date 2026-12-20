@@ -589,7 +589,7 @@ msgstr "听说东北方向的小村庄遭到了蜂少女群袭击。"
 
 #. ID 9, Page 2, Line 7, Pos (10,6)
 msgid "◆蜂に襲われた村　の情報を得た！"
-msgstr "◆获得了被蜂袭击的村庄　的情报！"
+msgstr "◆获得了被蜜蜂袭击的村庄　的情报！"
 
 #. ID 9, Page 2, Line 13, Pos (10,6)
 #. ID 9, Page 3, Line 3, Pos (10,6)

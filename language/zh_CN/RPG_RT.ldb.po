@@ -12653,7 +12653,7 @@ msgstr "雌犬名牌"
 #. ID 910
 msgctxt "items.description"
 msgid "RAYONの女主人がつけてくれた名札。"
-msgstr "RAYON的女主人为我戴上的名牌。"
+msgstr "雷昂村的女主人为我戴上的名牌。"
 
 #. ID 911
 msgctxt "items.description"

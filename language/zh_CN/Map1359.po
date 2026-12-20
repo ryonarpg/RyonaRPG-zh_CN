@@ -31,7 +31,7 @@ msgid ""
 "[ジ・アストラル]\n"
 "危険度　★★★★"
 msgstr ""
-"[The Astral]\n"
+"[阿斯特拉尔]\n"
 "危险度　★★★★"
 
 #. ID 34, Page 2, Line 8, Pos (14,14)

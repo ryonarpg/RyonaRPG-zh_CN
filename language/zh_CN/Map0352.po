@@ -250,7 +250,7 @@ msgstr "世界地图上已经标上了记号。"
 
 #. ID 36, Page 2, Line 48, Pos (16,7)
 msgid "◆ローメイの遺跡　の情報を得た！"
-msgstr "◆洛梅遗迹　的情报已获得！"
+msgstr "◆获得了「罗梅的迷宫」的情报！"
 
 #. ID 36, Page 2, Line 53, Pos (16,7)
 msgid ""

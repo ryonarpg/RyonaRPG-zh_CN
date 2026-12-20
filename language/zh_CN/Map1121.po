@@ -105,7 +105,7 @@ msgstr "世界地图上已添加了标记。"
 
 #. ID 25, Page 2, Line 48, Pos (83,0)
 msgid "◆ローメイの遺跡　の情報を得た！"
-msgstr "◆获得了洛梅遗迹　的信息！"
+msgstr "◆获得了「罗梅的迷宫」的情报！"
 
 #. ID 25, Page 2, Line 53, Pos (83,0)
 msgid ""
