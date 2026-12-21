@@ -273,7 +273,7 @@ msgstr ""
 #. ID 80, Page 2, Line 115, Pos (100,17)
 #. ID 80, Page 2, Line 158, Pos (100,17)
 msgid "承った。そーれ!"
-msgstr "接受了。嘿——！"
+msgstr "包在老夫身上。嘿——！"
 
 #. ID 80, Page 2, Line 31, Pos (100,17)
 #. ID 80, Page 2, Line 75, Pos (100,17)
@@ -324,7 +324,7 @@ msgid ""
 "そーれ！"
 msgstr ""
 "哎呀失敬失敬。\n"
-"这次一定恢复原样。\n"
+"这次一定帮你恢复原样。\n"
 "嘿——！"
 
 #. ID 80, Page 2, Line 77, Pos (100,17)

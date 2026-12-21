@@ -2453,34 +2453,104 @@
       "updated_at": "2026-12-21T12:14:47"
     },
     "S2-0021": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Neon (Low)",
+      "unique_changed": 19,
+      "refs_changed": 19,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "4227a2fec10551065e3df319afc456d942c6da7fe89b84af38a8b2f5535a2c09",
+      "updated_at": "2026-12-21T12:21:27"
     },
     "S2-0022": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Neon (Low)",
+      "unique_changed": 17,
+      "refs_changed": 17,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "31205a9b309d1b96b2948b9ca25a2d11658764d607a752bc24a7bdcc819d5418",
+      "updated_at": "2026-12-21T12:21:35"
     },
     "S2-0023": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Neon (Low)",
+      "unique_changed": 9,
+      "refs_changed": 9,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "a66b24c93b37159729d810884f76732ca502f3800e5cbcbacf0ce35a61210146",
+      "updated_at": "2026-12-21T12:21:28"
     },
     "S2-0024": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Neon (Low)",
+      "unique_changed": 28,
+      "refs_changed": 28,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "ccd0da0933ebb5df746c2ac750e0980178ec2725bf5565b13b8b923a68c3041c",
+      "updated_at": "2026-12-21T12:21:43"
     },
     "S2-0025": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Neon (Low)",
+      "unique_changed": 29,
+      "refs_changed": 29,
+      "files_changed": 5,
+      "rejected_count": 0,
+      "patch_sha256": "d7a240d0bd02c48780de3187c490d982c9a2fe0f669bbaaad144cbea9329f4b5",
+      "updated_at": "2026-12-21T12:27:04"
     },
     "S2-0026": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Neon (Low)",
+      "unique_changed": 13,
+      "refs_changed": 13,
+      "files_changed": 2,
+      "rejected_count": 0,
+      "patch_sha256": "b8f20b0740829453e7ad23daad3ef52657b93c99fbbd74190d0d04cf5bb1470a",
+      "updated_at": "2026-12-21T12:21:28"
     },
     "S2-0027": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Neon (Low)",
+      "unique_changed": 14,
+      "refs_changed": 17,
+      "files_changed": 3,
+      "rejected_count": 0,
+      "patch_sha256": "182a0d12bb3ed634e48872d81e9117935ffa61e1fc7f7ac999f413534298e18a",
+      "updated_at": "2026-12-21T12:21:28"
     },
     "S2-0028": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Neon (Low)",
+      "unique_changed": 24,
+      "refs_changed": 24,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "8280991d16f281f27f3d2f2760a90158b147c836d5540d0522b33c927b839f09",
+      "updated_at": "2026-12-21T12:21:28"
     },
     "S2-0029": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Neon (Low)",
+      "unique_changed": 23,
+      "refs_changed": 24,
+      "files_changed": 5,
+      "rejected_count": 0,
+      "patch_sha256": "43f034bfce50938c9c6bc978f7ed40cce0be279e0de0ebc4eab336b079dac8a2",
+      "updated_at": "2026-12-21T12:21:28"
     },
     "S2-0030": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Neon (Low)",
+      "unique_changed": 24,
+      "refs_changed": 24,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "a6126033912c1c5fe356bf8092b7f0f928ace8088a7fe5444edb9681f4419f9b",
+      "updated_at": "2026-12-21T12:21:28"
     }
   }
 }
