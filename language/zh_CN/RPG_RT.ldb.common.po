@@ -45442,7 +45442,7 @@ msgstr "交叉反击"
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "チェーンフレイル"
-msgstr "连枷"
+msgstr "链枷"
 
 #. ID 2007, Line 192
 #. ChangeHeroName (Actor 101)
@@ -47636,7 +47636,7 @@ msgstr "修格斯之爪"
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "シルバータスク"
-msgstr "银牙"
+msgstr "白银獠牙"
 
 #. ID 2007, Line 2044
 #. ChangeHeroName (Actor 101)
@@ -49184,7 +49184,7 @@ msgstr "高叉装甲"
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "すけーるアーマー"
-msgstr "鳞装铠甲"
+msgstr "透视鳞甲"
 
 #. ID 2007, Line 3354
 #. ChangeHeroName (Actor 101)
@@ -49954,7 +49954,7 @@ msgstr "人鱼祈祷"
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "メロウリング"
-msgstr "柔美戒指"
+msgstr "梅洛戒指"
 
 #. ID 2007, Line 4052
 #. ChangeHeroName (Actor 101)
@@ -50322,13 +50322,13 @@ msgstr "脏鞋"
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "でばっくつーるあるは"
-msgstr "调试工具Alpha"
+msgstr "调试工具阿尔法"
 
 #. ID 2007, Line 4363
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "でばっくつーるべーた"
-msgstr "调试工具Beta"
+msgstr "调试工具贝塔"
 
 #. ID 2007, Line 4368
 #. ChangeHeroName (Actor 101)
@@ -52812,13 +52812,13 @@ msgstr "赌场筹码"
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "シルバーカジノコイン"
-msgstr "银色赌场筹码"
+msgstr "银赌场筹码"
 
 #. ID 2007, Line 7295
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "ゴールドカジノコイン"
-msgstr "金色赌场筹码"
+msgstr "金赌场筹码"
 
 #. ID 2007, Line 7330
 #. ChangeHeroName (Actor 101)
@@ -53622,7 +53622,7 @@ msgstr "玳瑁框眼镜"
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "メカクレ"
-msgstr "遮眼"
+msgstr "遮眼刘海"
 
 #. ID 2007, Line 8660
 #. ChangeHeroName (Actor 101)
@@ -56016,7 +56016,7 @@ msgid ""
 "\\c[4]※性能や魅力補正などには全く影響しません。\n"
 "\\c[0]  ただ見た目を変えて気分転換したいだけの機能です。"
 msgstr ""
-"变更耳钉的款式。\n"
+"变更耳环的款式。\n"
 "\\c[4]※对性能和魅力加成等没有任何影响。\n"
 "\\c[0]  只是用来改变外观转换心情的功能。"
 

@@ -4469,7 +4469,7 @@ msgstr "[枪]兼具枪与斧特征的枪。"
 #. ID 66
 msgctxt "items.name"
 msgid "アラケスの魔槍"
-msgstr "阿拉克魔枪"
+msgstr "阿拉克斯魔枪"
 
 #. ID 66
 msgctxt "items.description"
@@ -9769,7 +9769,7 @@ msgstr "减轻物理攻击33%。超重 (攻击动作中无效)"
 #. ID 609
 msgctxt "items.name"
 msgid "ブレードゾウジルシ´"
-msgstr "刀刃圆盘´"
+msgstr "刀刃象印´"
 
 #. ID 609
 msgctxt "items.description"
@@ -12042,7 +12042,7 @@ msgstr "净光头冠"
 #. ID 846
 msgctxt "items.name"
 msgid "いだてんのたび"
-msgstr "韦驮天旅鞋"
+msgstr "韦驮天足袋"
 
 #. ID 846
 msgctxt "items.description"
@@ -14708,7 +14708,7 @@ msgstr "[槌]"
 #. ID 1201
 msgctxt "items.name"
 msgid "ビートスティック"
-msgstr "节拍棍"
+msgstr "敲击棍"
 
 #. ID 1201
 msgctxt "items.description"
@@ -15673,7 +15673,7 @@ msgstr "吞入女性并行动的机器人。可自我进化・自我再生"
 #. ID 1389
 msgctxt "items.name"
 msgid "テンタクラーロッド"
-msgstr "触手者之臂"
+msgstr "触手者之杖"
 
 #. ID 1389
 msgctxt "items.description"
@@ -17511,7 +17511,7 @@ msgstr "[素]靠死者之念成长的魔草之花"
 #. ID 1741
 msgctxt "items.name"
 msgid "魔令嬢の銀細工"
-msgstr "魔千金的银细工"
+msgstr "魔千金的银饰"
 
 #. ID 1741
 msgctxt "items.description"
@@ -17521,7 +17521,7 @@ msgstr "[素]某位魔族千金佩戴的银制装饰品"
 #. ID 1742
 msgctxt "items.name"
 msgid "魔令嬢の白金細工"
-msgstr "魔千金的白金细工"
+msgstr "魔千金的白金饰"
 
 #. ID 1742
 msgctxt "items.description"
