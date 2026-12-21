@@ -1,4 +1,4 @@
-#
+﻿#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -1752,12 +1752,14 @@ msgstr ""
 
 #. ID 88, Page 1, Line 73, Pos (16,26)
 msgid "\\>収納整理用のポーチをもらった！"
-msgstr "\\>得到了收纳整理用的收纳袋！"
+msgstr "\\>获得了用于整理的收纳袋！"
 
 #. ID 88, Page 1, Line 77, Pos (16,26)
 #. Contains choice at line 2 (2 options)
 msgid "大したものじゃないが…説明するか？"
-msgstr "不是什么大不了的东西…要说明一下吗？"
+msgstr ""
+"不是什么大不了的东西…\n"
+"要说明一下吗？"
 
 #. ID 88, Page 1, Line 78, Pos (16,26)
 #. Choice (2 options, embedded in a message)
@@ -1775,10 +1777,10 @@ msgid ""
 "\\>ポーチをショートカットに\n"
 "\\>登録しておくと扱いやすいな。"
 msgstr ""
-"\\>我经手的东西以及\n"
-"\\>镇静剂之类的，大概能装进去吧。\n"
-"\\>把收纳袋注册到快捷键上\n"
-"\\>会方便使用啊。"
+"\\>我经手的货和\n"
+"\\>镇静剂之类的应该能放进去。\n"
+"\\>把收纳袋登录到快捷栏里\n"
+"\\>会比较好用。"
 
 #. ID 88, Page 1, Line 84, Pos (16,26)
 msgid "説明はこんなところだ。"

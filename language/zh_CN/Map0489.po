@@ -34,7 +34,7 @@ msgid ""
 "いいえ"
 msgstr ""
 "听\n"
-"不"
+"不用了"
 
 #. ID 12, Page 2, Line 10, Pos (16,7)
 msgid ""

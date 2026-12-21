@@ -1,4 +1,4 @@
-#
+﻿#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -41183,7 +41183,7 @@ msgstr ""
 #. ID 1801, Line 625
 #. Contains choice at line 2 (2 options)
 msgid "\\>男モブの責め台詞"
-msgstr "\\>路人男的责弄台词"
+msgstr "\\>男性路人的调教台词"
 
 #. ID 1801, Line 636
 #. Contains choice at line 2 (2 options)

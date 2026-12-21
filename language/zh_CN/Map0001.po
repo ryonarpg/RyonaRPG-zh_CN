@@ -1,4 +1,4 @@
-#
+﻿#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -1236,7 +1236,7 @@ msgstr "要显示步行时的独白吗？"
 #. ID 22, Page 1, Line 73, Pos (19,0)
 #. Contains choice at line 2 (2 options)
 msgid "\\>男モブの責め台詞"
-msgstr "\\>男性路人角色的责难台词"
+msgstr "\\>男性路人的调教台词"
 
 #. ID 22, Page 1, Line 74, Pos (19,0)
 #. Choice (2 options, embedded in a message)
@@ -2834,7 +2834,7 @@ msgid ""
 "　人間タイプの敵へのダメージが増える。"
 msgstr ""
 "　装备中的武器为格斗类型时，\n"
-"　　对人类类型敌人的伤害增加。"
+"　对人类类型敌人的伤害增加。"
 
 #. ID 61, Page 3, Line 24, Pos (16,8)
 msgid ""

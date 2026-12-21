@@ -224,7 +224,7 @@ msgstr "这前面除VIP客人外谢绝入内～"
 msgid ""
 "いらっしゃいませ。\n"
 "ごゆっくりどうぞ。"
-msgstr "欢迎光临。请慢慢享受。"
+msgstr "欢迎光临。请慢用。"
 
 #. ID 55, Page 2, Line 3, Pos (13,7)
 msgid "お疲れさん"

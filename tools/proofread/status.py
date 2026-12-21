@@ -110,9 +110,9 @@ def cmd_checkpoint(manifest, progress, stage, dry_run=False):
         print('CHECKPOINT ABORTED: tools/qa/run_all.py failed. Fix QA issues before committing.', file=sys.stderr)
         return qa.returncode
 
-    # Find newly applied batches since last commit via git diff on patches/
+    # Find newly applied batches since last commit via git status -uall on patches/
     diff_patches = subprocess.run(
-        ['git', '-C', str(ROOT), 'status', '--porcelain', f'tools/proofread/state/patches/{stage}'],
+        ['git', '-C', str(ROOT), 'status', '--porcelain', '-uall', f'tools/proofread/state/patches/{stage}'],
         capture_output=True, text=True, check=True,
     )
     batch_ids = []
