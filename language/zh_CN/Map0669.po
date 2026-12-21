@@ -25,7 +25,7 @@ msgstr ""
 #. ID 9, Page 7, Line 6, Pos (14,19)
 #. Contains choice at line 2 (2 options)
 msgid "＊……運んであげますか？"
-msgstr "＊……要搬您过去吗？"
+msgstr "＊……要送她过去吗？"
 
 #. ID 9, Page 7, Line 7, Pos (14,19)
 #. Choice (2 options, embedded in a message)
@@ -118,7 +118,8 @@ msgid ""
 "連中は除くが……"
 msgstr ""
 "我没有对任何一个村民动过手……\n"
-"不过盗贼和因正义感来袭的家伙除外……"
+"不过盗贼和出于正义感\n"
+"来袭的家伙除外……"
 
 #. ID 36, Page 2, Line 47, Pos (29,1)
 msgid ""
