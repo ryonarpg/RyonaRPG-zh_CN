@@ -143,7 +143,7 @@ msgstr ""
 
 #. ID 43, Page 1, Line 3, Pos (24,6)
 msgid "グラドス様の計画を表にしているのです。"
-msgstr "这是在把格拉多斯大人的计划公之于众。"
+msgstr "正在将格拉多斯大人的计划整理成表格。"
 
 #. ID 43, Page 1, Line 4, Pos (24,6)
 msgid ""
