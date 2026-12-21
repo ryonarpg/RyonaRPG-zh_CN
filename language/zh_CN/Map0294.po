@@ -231,7 +231,7 @@ msgstr ""
 
 #. ID 24, Page 1, Line 188, Pos (5,13)
 msgid "連続して射精させてみましょう。"
-msgstr "试着让他连续射精吧。"
+msgstr "试着让她连续射精吧。"
 
 #. ID 24, Page 1, Line 200, Pos (5,13)
 msgid ""

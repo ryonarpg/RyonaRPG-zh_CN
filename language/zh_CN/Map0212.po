@@ -1,4 +1,4 @@
-#
+﻿#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -184,7 +184,7 @@ msgid ""
 "　なんか記憶が曖昧になるなぁ。"
 msgstr ""
 "迪尔内斯\n"
-"「为什么呢……一想起来，\n"
+"「为什么呢……一想去回想，\n"
 "　记忆就莫名变得模糊啊。」"
 
 #. ID 63, Page 2, Line 114, Pos (7,25)

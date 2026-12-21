@@ -31,7 +31,7 @@ msgstr "呜……抽……\\.………嗯啊啊……"
 #. ID 15, Page 2, Line 5, Pos (18,7)
 #. Contains choice at line 2 (2 options)
 msgid "この娘とスライムのプレイを見ますか？"
-msgstr "要观看这个女孩与史莱姆的表演吗？"
+msgstr "要观看这个女孩与史莱姆的play吗？"
 
 #. ID 15, Page 2, Line 6, Pos (18,7)
 #. Choice (2 options, embedded in a message)

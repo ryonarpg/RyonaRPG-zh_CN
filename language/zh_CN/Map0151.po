@@ -14,4 +14,4 @@ msgstr ""
 
 #. ID 12, Page 2, Line 3, Pos (8,0)
 msgid "＊すぐそこに出口がある！"
-msgstr "＊出口就在那里！"
+msgstr "＊出口就在前面！"
