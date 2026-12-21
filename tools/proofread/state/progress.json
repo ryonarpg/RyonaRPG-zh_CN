@@ -2251,5 +2251,166 @@
       "updated_at": "2026-12-21T11:59:44"
     }
   },
-  "stage2": {}
+  "stage2": {
+    "S2-0001": {
+      "status": "applied",
+      "model": "Gemini 4 Neon (Low)",
+      "unique_changed": 18,
+      "refs_changed": 18,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "f3153b8c988ff11a8deb1b06a01fd3aa56b53001799d0d41f1e27a4cd7cd9288",
+      "updated_at": "2026-12-21T12:09:40"
+    },
+    "S2-0002": {
+      "status": "applied",
+      "model": "Gemini 4 Neon (Low)",
+      "unique_changed": 9,
+      "refs_changed": 9,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "11977d02057aa65f5469f8a7c9d78c6417483d562a45b4502b0b4a43c84b5c67",
+      "updated_at": "2026-12-21T12:09:40"
+    },
+    "S2-0003": {
+      "status": "applied",
+      "model": "Gemini 4 Neon (Low)",
+      "unique_changed": 25,
+      "refs_changed": 25,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "dbd1a09b586231e5e2f0ab50c782761e418232bf7e98a55c3d1de18ade89343d",
+      "updated_at": "2026-12-21T12:09:41"
+    },
+    "S2-0004": {
+      "status": "applied",
+      "model": "Gemini 4 Neon (Low)",
+      "unique_changed": 12,
+      "refs_changed": 12,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "241d1bcc8cc3dcc9132d3cab68396d564ab72e05b08030ef5c77383d9c927ac6",
+      "updated_at": "2026-12-21T12:09:41"
+    },
+    "S2-0005": {
+      "status": "applied",
+      "model": "Gemini 4 Neon (Low)",
+      "unique_changed": 23,
+      "refs_changed": 23,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "2a01a05e1c6250e686f8dbb9d4050fd16e43231e7c0f7d0c8d4509c48a0b0161",
+      "updated_at": "2026-12-21T12:09:52"
+    },
+    "S2-0006": {
+      "status": "applied",
+      "model": "Gemini 4 Neon (Low)",
+      "unique_changed": 20,
+      "refs_changed": 20,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "6f8c6287eee47968937c2ae60ce9c1fef23fe7b50ba6aaee098589383fae3b35",
+      "updated_at": "2026-12-21T12:09:41"
+    },
+    "S2-0007": {
+      "status": "applied",
+      "model": "Gemini 4 Neon (Low)",
+      "unique_changed": 20,
+      "refs_changed": 20,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "3f8c48b550fbdc21c2bcd305995792930e3bb8b2d65f9b0b584e406358dd84af",
+      "updated_at": "2026-12-21T12:09:41"
+    },
+    "S2-0008": {
+      "status": "applied",
+      "model": "Gemini 4 Neon (Low)",
+      "unique_changed": 7,
+      "refs_changed": 7,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "9af00eacbd477409f2339c6dac33f0129b34acb8dfc791c630bbeb5bfee65c02",
+      "updated_at": "2026-12-21T12:09:41"
+    },
+    "S2-0009": {
+      "status": "applied",
+      "model": "Gemini 4 Neon (Low)",
+      "unique_changed": 9,
+      "refs_changed": 9,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "0d17d4a91a676a8c23e88d80d970faa80f80f4a033c37d0dfd3924dbb2c7db39",
+      "updated_at": "2026-12-21T12:09:41"
+    },
+    "S2-0010": {
+      "status": "applied",
+      "model": "Gemini 4 Neon (Low)",
+      "unique_changed": 27,
+      "refs_changed": 29,
+      "files_changed": 2,
+      "rejected_count": 0,
+      "patch_sha256": "66d6a26651bc5726401a15efcbeb5caedf53867df460177f929fea65699458e2",
+      "updated_at": "2026-12-21T12:09:41"
+    },
+    "S2-0011": {
+      "status": "pending"
+    },
+    "S2-0012": {
+      "status": "pending"
+    },
+    "S2-0013": {
+      "status": "pending"
+    },
+    "S2-0014": {
+      "status": "pending"
+    },
+    "S2-0015": {
+      "status": "pending"
+    },
+    "S2-0016": {
+      "status": "pending"
+    },
+    "S2-0017": {
+      "status": "pending"
+    },
+    "S2-0018": {
+      "status": "pending"
+    },
+    "S2-0019": {
+      "status": "pending"
+    },
+    "S2-0020": {
+      "status": "pending"
+    },
+    "S2-0021": {
+      "status": "pending"
+    },
+    "S2-0022": {
+      "status": "pending"
+    },
+    "S2-0023": {
+      "status": "pending"
+    },
+    "S2-0024": {
+      "status": "pending"
+    },
+    "S2-0025": {
+      "status": "pending"
+    },
+    "S2-0026": {
+      "status": "pending"
+    },
+    "S2-0027": {
+      "status": "pending"
+    },
+    "S2-0028": {
+      "status": "pending"
+    },
+    "S2-0029": {
+      "status": "pending"
+    },
+    "S2-0030": {
+      "status": "pending"
+    }
+  }
 }

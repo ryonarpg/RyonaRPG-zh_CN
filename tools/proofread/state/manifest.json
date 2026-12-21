@@ -3394,5 +3394,397 @@
       "file_count": 1,
       "sha256": "96b7207b82643e620a8eb5ffb9d4b2b345ad2df96424b9e1f77411e559b7d7fd"
     }
+  ],
+  "stage2_batches": [
+    {
+      "batch_id": "S2-0001",
+      "source_stage1": "S1-0174",
+      "stage1_edit_rate": 0.7386,
+      "group": "common",
+      "item_count": 88,
+      "jp_chars": 3219,
+      "face_items": 0,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0002",
+      "source_stage1": "S1-0163",
+      "stage1_edit_rate": 0.72,
+      "group": "common",
+      "item_count": 75,
+      "jp_chars": 2495,
+      "face_items": 0,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0003",
+      "source_stage1": "S1-0175",
+      "stage1_edit_rate": 0.6098,
+      "group": "common",
+      "item_count": 82,
+      "jp_chars": 3181,
+      "face_items": 0,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0004",
+      "source_stage1": "S1-0161",
+      "stage1_edit_rate": 0.4727,
+      "group": "common",
+      "item_count": 110,
+      "jp_chars": 2854,
+      "face_items": 0,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0005",
+      "source_stage1": "S1-0137",
+      "stage1_edit_rate": 0.46,
+      "group": "maps",
+      "item_count": 200,
+      "jp_chars": 6551,
+      "face_items": 155,
+      "file_range": [
+        "Map1035.po",
+        "Map1035.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0006",
+      "source_stage1": "S1-0162",
+      "stage1_edit_rate": 0.4587,
+      "group": "common",
+      "item_count": 109,
+      "jp_chars": 2820,
+      "face_items": 0,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0007",
+      "source_stage1": "S1-0176",
+      "stage1_edit_rate": 0.4368,
+      "group": "common",
+      "item_count": 87,
+      "jp_chars": 3109,
+      "face_items": 0,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0008",
+      "source_stage1": "S1-0181",
+      "stage1_edit_rate": 0.3986,
+      "group": "common",
+      "item_count": 143,
+      "jp_chars": 2450,
+      "face_items": 0,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0009",
+      "source_stage1": "S1-0183",
+      "stage1_edit_rate": 0.3624,
+      "group": "common",
+      "item_count": 149,
+      "jp_chars": 2232,
+      "face_items": 0,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0010",
+      "source_stage1": "S1-0061",
+      "stage1_edit_rate": 0.3492,
+      "group": "maps",
+      "item_count": 189,
+      "jp_chars": 6600,
+      "face_items": 0,
+      "file_range": [
+        "Map0539.po",
+        "Map0539.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0011",
+      "source_stage1": "S1-0182",
+      "stage1_edit_rate": 0.3354,
+      "group": "common",
+      "item_count": 164,
+      "jp_chars": 2614,
+      "face_items": 0,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0012",
+      "source_stage1": "S1-0114",
+      "stage1_edit_rate": 0.3136,
+      "group": "maps",
+      "item_count": 118,
+      "jp_chars": 3339,
+      "face_items": 0,
+      "file_range": [
+        "Map0814.po",
+        "Map0814.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0013",
+      "source_stage1": "S1-0079",
+      "stage1_edit_rate": 0.275,
+      "group": "maps",
+      "item_count": 200,
+      "jp_chars": 6105,
+      "face_items": 147,
+      "file_range": [
+        "Map0610.po",
+        "Map0612.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0014",
+      "source_stage1": "S1-0185",
+      "stage1_edit_rate": 0.271,
+      "group": "common",
+      "item_count": 155,
+      "jp_chars": 3229,
+      "face_items": 0,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0015",
+      "source_stage1": "S1-0033",
+      "stage1_edit_rate": 0.255,
+      "group": "maps",
+      "item_count": 200,
+      "jp_chars": 6353,
+      "face_items": 0,
+      "file_range": [
+        "Map0289.po",
+        "Map0292.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0016",
+      "source_stage1": "S1-0159",
+      "stage1_edit_rate": 0.2414,
+      "group": "common",
+      "item_count": 145,
+      "jp_chars": 3994,
+      "face_items": 0,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0017",
+      "source_stage1": "S1-0157",
+      "stage1_edit_rate": 0.2222,
+      "group": "common",
+      "item_count": 144,
+      "jp_chars": 3944,
+      "face_items": 0,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0018",
+      "source_stage1": "S1-0184",
+      "stage1_edit_rate": 0.2201,
+      "group": "common",
+      "item_count": 159,
+      "jp_chars": 2513,
+      "face_items": 0,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0019",
+      "source_stage1": "S1-0084",
+      "stage1_edit_rate": 0.22,
+      "group": "maps",
+      "item_count": 200,
+      "jp_chars": 4972,
+      "face_items": 158,
+      "file_range": [
+        "Map0616.po",
+        "Map0617.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0020",
+      "source_stage1": "S1-0142",
+      "stage1_edit_rate": 0.215,
+      "group": "maps",
+      "item_count": 200,
+      "jp_chars": 6691,
+      "face_items": 160,
+      "file_range": [
+        "Map1102.po",
+        "Map1111.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0021",
+      "source_stage1": "S1-0170",
+      "stage1_edit_rate": 0.2092,
+      "group": "common",
+      "item_count": 196,
+      "jp_chars": 4921,
+      "face_items": 11,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0022",
+      "source_stage1": "S1-0180",
+      "stage1_edit_rate": 0.2062,
+      "group": "common",
+      "item_count": 194,
+      "jp_chars": 6063,
+      "face_items": 0,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0023",
+      "source_stage1": "S1-0160",
+      "stage1_edit_rate": 0.1974,
+      "group": "common",
+      "item_count": 152,
+      "jp_chars": 2577,
+      "face_items": 0,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0024",
+      "source_stage1": "S1-0158",
+      "stage1_edit_rate": 0.1953,
+      "group": "common",
+      "item_count": 128,
+      "jp_chars": 4099,
+      "face_items": 0,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0025",
+      "source_stage1": "S1-0091",
+      "stage1_edit_rate": 0.185,
+      "group": "maps",
+      "item_count": 200,
+      "jp_chars": 5570,
+      "face_items": 0,
+      "file_range": [
+        "Map0655.po",
+        "Map0665.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0026",
+      "source_stage1": "S1-0017",
+      "stage1_edit_rate": 0.1803,
+      "group": "maps",
+      "item_count": 183,
+      "jp_chars": 7077,
+      "face_items": 4,
+      "file_range": [
+        "Map0084.po",
+        "Map0085.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0027",
+      "source_stage1": "S1-0010",
+      "stage1_edit_rate": 0.18,
+      "group": "maps",
+      "item_count": 200,
+      "jp_chars": 4916,
+      "face_items": 29,
+      "file_range": [
+        "Map0020.po",
+        "Map0021.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0028",
+      "source_stage1": "S1-0172",
+      "stage1_edit_rate": 0.1773,
+      "group": "common",
+      "item_count": 141,
+      "jp_chars": 4326,
+      "face_items": 0,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0029",
+      "source_stage1": "S1-0132",
+      "stage1_edit_rate": 0.175,
+      "group": "maps",
+      "item_count": 200,
+      "jp_chars": 6541,
+      "face_items": 8,
+      "file_range": [
+        "Map0974.po",
+        "Map0995.po"
+      ]
+    },
+    {
+      "batch_id": "S2-0030",
+      "source_stage1": "S1-0104",
+      "stage1_edit_rate": 0.175,
+      "group": "maps",
+      "item_count": 200,
+      "jp_chars": 4665,
+      "face_items": 200,
+      "file_range": [
+        "Map0814.po",
+        "Map0814.po"
+      ]
+    }
   ]
 }
