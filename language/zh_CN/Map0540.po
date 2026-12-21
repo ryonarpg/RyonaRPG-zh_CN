@@ -38,7 +38,7 @@ msgstr "呵呵…\\!来，别那么紧张…"
 
 #. ID 36, Page 2, Line 3, Pos (29,28)
 msgid "や…止めてください…"
-msgstr "呀…请停下…"
+msgstr "不…请住手…"
 
 #. ID 37, Page 1, Line 3, Pos (11,18)
 msgid "そんなにじろじろ見て…\\!気になる？"
@@ -178,7 +178,7 @@ msgstr "呵呵呵，真是有趣的人呢～"
 
 #. ID 47, Page 1, Line 4, Pos (16,12)
 msgid "わかる？、だからさ～"
-msgstr "懂吗？、所以说嘛～"
+msgstr "懂吗？所以说嘛～"
 
 #. ID 48, Page 1, Line 3, Pos (16,18)
 msgid "………\\!チェンジ………"

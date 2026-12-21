@@ -1,4 +1,4 @@
-#
+﻿#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -308,11 +308,11 @@ msgid ""
 msgstr ""
 "\\S[3]啊゛啊゛啊゛啊゛啊゛啊゛啊゛啊゛$g$g\n"
 "$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g\n"
-"$g$"
+"$g$g"
 
 #. ID 11, Page 3, Line 215, Pos (18,20)
 msgid "\\S[2]もう駄目、もう限界なのぉぉ$g$g$g$g"
-msgstr "\\S[2]已经不行了，已经到极限了啊啊$g$g$g$g"
+msgstr "\\S[2]已经不行了，到极限了啊啊$g$g$g$g"
 
 #. ID 11, Page 3, Line 245, Pos (18,20)
 msgid "\\s[2]もう・・・ダメ・・・$g"
@@ -566,7 +566,9 @@ msgid ""
 "(まだ1つ目しか実装してないけど)"
 msgstr ""
 "催眠路线到这里为止，\n"
-"接下来去捡瓶子试试看吧(不过目前只实装了一个)"
+"接下来去捡瓶子试试看吧\n"
+"\n"
+"（不过目前只实装了一个）"
 
 #. ID 23, Page 1, Line 9, Pos (16,12)
 msgid ""

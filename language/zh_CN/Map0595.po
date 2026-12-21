@@ -19,7 +19,7 @@ msgstr "＊飞空艇「第七天堂」起降所"
 #. ID 34, Page 2, Line 4, Pos (19,23)
 #. Contains choice at line 2 (2 options)
 msgid "＊「浮遊大陸ラピュタ」から出ますか？"
-msgstr "＊要从「浮游大陆拉普达」出发吗？"
+msgstr "＊要离开「浮游大陆拉普达」吗？"
 
 #. ID 34, Page 2, Line 5, Pos (19,23)
 #. Choice (2 options, embedded in a message)
