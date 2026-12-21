@@ -113,7 +113,7 @@ msgstr "抱歉，还没做到那一步"
 
 #. ID 15, Page 2, Line 56, Pos (8,1)
 msgid "ｶｴﾀﾖｰ"
-msgstr "回去了哦"
+msgstr "改好了哦"
 
 #. ID 15, Page 2, Line 65, Pos (8,1)
 #. Choice (4 options)
