@@ -1,4 +1,4 @@
-#
+﻿#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -29,7 +29,9 @@ msgid ""
 "……まあ、\n"
 "こんな姿になってしまった自分には\n"
 "もう関係ないか。"
-msgstr "……嘛，对变成这副样子的我来说已经无关了吧。"
+msgstr ""
+"……嘛，对变成这副样子的我来说\n"
+"已经无所谓了吧。"
 
 #. ID 73, Page 1, Line 22, Pos (18,47)
 msgid ""
@@ -87,7 +89,7 @@ msgstr ""
 #. ID 106, Page 2, Line 3, Pos (23,73)
 #. ID 107, Page 2, Line 3, Pos (23,72)
 msgid "禍々しい色合いの水が満ちている……。"
-msgstr "充满不祥色彩的水……。"
+msgstr "里面蓄满了色泽不祥的水……。"
 
 #. ID 92, Page 2, Line 4, Pos (22,73)
 #. Contains choice at line 2 (2 options)
@@ -135,7 +137,7 @@ msgid ""
 "愚かな罪人を憐れむような\n"
 "酷薄な微笑みを浮かべている……。"
 msgstr ""
-"挑着水瓶的女性雕像，\n"
+"扛着水瓶的女性雕像，\n"
 "浮现出仿佛怜悯愚蠢罪人般的冷酷微笑……。"
 
 msgid ""

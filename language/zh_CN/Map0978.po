@@ -1,4 +1,4 @@
-#
+﻿#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -49,7 +49,7 @@ msgstr ""
 #. ID 107, Page 3, Line 3, Pos (42,78)
 #. ID 117, Page 3, Line 3, Pos (10,42)
 msgid "固定されて元に戻らないようだ。"
-msgstr "似乎被固定住，无法恢复原位。"
+msgstr "似乎被固定住了，拨不回去了。"
 
 #. ID 112, Page 2, Line 4, Pos (28,22)
 msgid ""
