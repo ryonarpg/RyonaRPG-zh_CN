@@ -80,7 +80,7 @@ msgstr "获得了宝刀·奇奇乌西。"
 
 #. ID 24, Page 2, Line 12, Pos (28,34)
 msgid "メロウリングを手に入れた。"
-msgstr "获得了柔美戒指。"
+msgstr "获得了梅洛戒指。"
 
 #. ID 25, Page 2, Line 3, Pos (23,8)
 msgid ""

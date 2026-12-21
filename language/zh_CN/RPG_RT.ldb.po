@@ -4704,7 +4704,7 @@ msgstr "平民"
 #. ID 89
 msgctxt "items.description"
 msgid "[盾][超重]あらゆる攻撃を20%で無効化。(攻撃中無効）"
-msgstr "[盾][超重]20%概率无效化所有攻击。(攻击中无效)"
+msgstr "[盾][超重]20%概率使所有攻击无效。(攻击中无效)"
 
 #. ID 90
 msgctxt "items.name"
@@ -7309,7 +7309,7 @@ msgstr "魔法之源"
 #. ID 357
 msgctxt "items.description"
 msgid "使用者のMPを恒久的に増加(消費)"
-msgstr "永久增加使用者的MP(消费)"
+msgstr "永久增加使用者的MP(消耗)"
 
 #. ID 358
 msgctxt "items.name"
@@ -17521,7 +17521,7 @@ msgstr "[素]某位魔族千金佩戴的银制装饰品"
 #. ID 1742
 msgctxt "items.name"
 msgid "魔令嬢の白金細工"
-msgstr "魔千金的白金饰"
+msgstr "魔千金的白金饰品"
 
 #. ID 1742
 msgctxt "items.description"
