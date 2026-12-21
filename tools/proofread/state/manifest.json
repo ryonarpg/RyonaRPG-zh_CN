@@ -1,0 +1,3398 @@
+{
+  "plan": "Plan A (Stage 1: Hydrogen full pass -> Stage 2: Neon Low/Medium polish)",
+  "max_items_per_batch": 200,
+  "max_chars_per_batch": 14000,
+  "summary": {
+    "total_po_entries": 48208,
+    "skipped_entries": 2111,
+    "skip_by_reason": {
+      "short_moan_or_sigh": 640,
+      "punct_or_ascii_only": 1296,
+      "control_only": 67,
+      "preserved_garbled": 103,
+      "preserved_password": 5
+    },
+    "unique_proofread_items": 42431,
+    "covered_po_refs": 46097,
+    "stage1_batch_count": 225,
+    "total_jp_chars": 1093883,
+    "total_zh_chars": 851676
+  },
+  "stage1_batches": [
+    {
+      "batch_id": "S1-0001",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 209,
+      "face_items": 71,
+      "jp_chars": 6170,
+      "zh_chars": 5121,
+      "file_range": [
+        "Map0001.po",
+        "Map0001.po"
+      ],
+      "file_count": 1,
+      "sha256": "7f9d03f0657328a10f9a23391c97173202d721288551448d3fce829685916b62"
+    },
+    {
+      "batch_id": "S1-0002",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 220,
+      "face_items": 3,
+      "jp_chars": 6055,
+      "zh_chars": 4882,
+      "file_range": [
+        "Map0001.po",
+        "Map0004.po"
+      ],
+      "file_count": 4,
+      "sha256": "7c0e72812cb8b8072bc8575b8d6f28c937b2ce4260dbad7c290f4d70df612dca"
+    },
+    {
+      "batch_id": "S1-0003",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 436,
+      "face_items": 0,
+      "jp_chars": 6039,
+      "zh_chars": 4736,
+      "file_range": [
+        "Map0004.po",
+        "Map0015.po"
+      ],
+      "file_count": 11,
+      "sha256": "098a10b97f66e8cd135fcf75d1b3add38d5592041069c2884d2ce06e667e1915"
+    },
+    {
+      "batch_id": "S1-0004",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 242,
+      "face_items": 33,
+      "jp_chars": 5149,
+      "zh_chars": 3873,
+      "file_range": [
+        "Map0015.po",
+        "Map0015.po"
+      ],
+      "file_count": 1,
+      "sha256": "57cb836166d35c17c458d469313dc85959e57afdf9b5c9e6db6efc9f90a2ad98"
+    },
+    {
+      "batch_id": "S1-0005",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 229,
+      "face_items": 34,
+      "jp_chars": 5277,
+      "zh_chars": 4061,
+      "file_range": [
+        "Map0015.po",
+        "Map0017.po"
+      ],
+      "file_count": 3,
+      "sha256": "5e6a8e5e62ddbc3e26f5a2c5c1ee85b35b85eb5833d32fed278c962286bb882f"
+    },
+    {
+      "batch_id": "S1-0006",
+      "group": "maps",
+      "item_count": 182,
+      "ref_count": 235,
+      "face_items": 14,
+      "jp_chars": 6036,
+      "zh_chars": 4800,
+      "file_range": [
+        "Map0017.po",
+        "Map0017.po"
+      ],
+      "file_count": 1,
+      "sha256": "03a3c5cb82be8be44ef3b5783f5a3d59d426bfcecdc68c570993519dd507df72"
+    },
+    {
+      "batch_id": "S1-0007",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 278,
+      "face_items": 31,
+      "jp_chars": 5483,
+      "zh_chars": 4143,
+      "file_range": [
+        "Map0017.po",
+        "Map0019.po"
+      ],
+      "file_count": 3,
+      "sha256": "1f72f5807a3e9dc3ebb7d2a8dcd0f9e9c8a0e44508ae8ce9e67c46a9973961f0"
+    },
+    {
+      "batch_id": "S1-0008",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 227,
+      "face_items": 1,
+      "jp_chars": 6073,
+      "zh_chars": 4715,
+      "file_range": [
+        "Map0019.po",
+        "Map0019.po"
+      ],
+      "file_count": 1,
+      "sha256": "5122635debc7a2c19c1a5229ffc0b27026e5d4db1f7e2a52dd2ce835cec91bc6"
+    },
+    {
+      "batch_id": "S1-0009",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 246,
+      "face_items": 72,
+      "jp_chars": 5822,
+      "zh_chars": 4634,
+      "file_range": [
+        "Map0019.po",
+        "Map0020.po"
+      ],
+      "file_count": 2,
+      "sha256": "be1db4c4fa15c77d857722271574f60179fb2c21307b34db041bb561467d4e32"
+    },
+    {
+      "batch_id": "S1-0010",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 284,
+      "face_items": 29,
+      "jp_chars": 4916,
+      "zh_chars": 3887,
+      "file_range": [
+        "Map0020.po",
+        "Map0021.po"
+      ],
+      "file_count": 2,
+      "sha256": "bd507e3af2ff5cec2731ef8a18198e2c006b6f5c05b80f0604d2a3aa34a1bcff"
+    },
+    {
+      "batch_id": "S1-0011",
+      "group": "maps",
+      "item_count": 188,
+      "ref_count": 224,
+      "face_items": 111,
+      "jp_chars": 6125,
+      "zh_chars": 4558,
+      "file_range": [
+        "Map0021.po",
+        "Map0021.po"
+      ],
+      "file_count": 1,
+      "sha256": "9ec1a0f8aea4587c985929eef728f0be2e9e18b03e22d89f03e5ea678a33ef64"
+    },
+    {
+      "batch_id": "S1-0012",
+      "group": "maps",
+      "item_count": 194,
+      "ref_count": 201,
+      "face_items": 4,
+      "jp_chars": 6788,
+      "zh_chars": 5321,
+      "file_range": [
+        "Map0021.po",
+        "Map0022.po"
+      ],
+      "file_count": 2,
+      "sha256": "31e98e3ab676a4c2eebb85c6e537fb5e36eb8a206095b968c97e623572e1d444"
+    },
+    {
+      "batch_id": "S1-0013",
+      "group": "maps",
+      "item_count": 167,
+      "ref_count": 170,
+      "face_items": 0,
+      "jp_chars": 6409,
+      "zh_chars": 4973,
+      "file_range": [
+        "Map0022.po",
+        "Map0024.po"
+      ],
+      "file_count": 3,
+      "sha256": "2303af0a8fda87259f6019a1dda231788de4dfb1084185431754744dfb3e58ad"
+    },
+    {
+      "batch_id": "S1-0014",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 228,
+      "face_items": 25,
+      "jp_chars": 5593,
+      "zh_chars": 4399,
+      "file_range": [
+        "Map0024.po",
+        "Map0036.po"
+      ],
+      "file_count": 10,
+      "sha256": "2036c95f3bd26dc5282f6b1d38df31f23bdfd4e1e6d011ce9b966b468367cc47"
+    },
+    {
+      "batch_id": "S1-0015",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 291,
+      "face_items": 7,
+      "jp_chars": 5349,
+      "zh_chars": 4073,
+      "file_range": [
+        "Map0036.po",
+        "Map0045.po"
+      ],
+      "file_count": 8,
+      "sha256": "eb27e63b495e96bb6aec585d988e969b0b5a9259da9fb3c5680ea0c5e9ed17bc"
+    },
+    {
+      "batch_id": "S1-0016",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 316,
+      "face_items": 1,
+      "jp_chars": 7357,
+      "zh_chars": 5650,
+      "file_range": [
+        "Map0045.po",
+        "Map0084.po"
+      ],
+      "file_count": 22,
+      "sha256": "ff067dc6820b4badd3072749505472e79bac5d5838df5d1d9bb78a828ce1ef66"
+    },
+    {
+      "batch_id": "S1-0017",
+      "group": "maps",
+      "item_count": 183,
+      "ref_count": 183,
+      "face_items": 4,
+      "jp_chars": 7077,
+      "zh_chars": 5390,
+      "file_range": [
+        "Map0084.po",
+        "Map0085.po"
+      ],
+      "file_count": 2,
+      "sha256": "2bd7e901eccf4e87ff37267acce146e543667bd6f3dfda3d7e180289540af42b"
+    },
+    {
+      "batch_id": "S1-0018",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 212,
+      "face_items": 121,
+      "jp_chars": 5918,
+      "zh_chars": 4538,
+      "file_range": [
+        "Map0085.po",
+        "Map0085.po"
+      ],
+      "file_count": 1,
+      "sha256": "2e7ecd709ea83dd26d2dbbd4c9fcd9530e8f44e83cac0e58c3b84a71cf02a577"
+    },
+    {
+      "batch_id": "S1-0019",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 218,
+      "face_items": 14,
+      "jp_chars": 5570,
+      "zh_chars": 4524,
+      "file_range": [
+        "Map0085.po",
+        "Map0094.po"
+      ],
+      "file_count": 6,
+      "sha256": "f209d0bd704c4f6ebeaad9641180534d7a4579ec4470136edd9ae4c91957c728"
+    },
+    {
+      "batch_id": "S1-0020",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 274,
+      "face_items": 111,
+      "jp_chars": 5486,
+      "zh_chars": 4066,
+      "file_range": [
+        "Map0094.po",
+        "Map0096.po"
+      ],
+      "file_count": 3,
+      "sha256": "d0325f7b12ba028cbab9af8a1a71c5b2505322c12cfcecc0c2d5c49a3d5bfcaf"
+    },
+    {
+      "batch_id": "S1-0021",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 267,
+      "face_items": 17,
+      "jp_chars": 6139,
+      "zh_chars": 4700,
+      "file_range": [
+        "Map0096.po",
+        "Map0127.po"
+      ],
+      "file_count": 13,
+      "sha256": "0f3033a8e7ce8d76ade07cedaac44f0212e36462409c3d37172f3c0d3457d52b"
+    },
+    {
+      "batch_id": "S1-0022",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 276,
+      "face_items": 0,
+      "jp_chars": 4696,
+      "zh_chars": 3819,
+      "file_range": [
+        "Map0130.po",
+        "Map0156.po"
+      ],
+      "file_count": 11,
+      "sha256": "af94ffc6d30bdb566845a04c7edddc1f74c4ce0adc9f481c8d45664f230db0f0"
+    },
+    {
+      "batch_id": "S1-0023",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 351,
+      "face_items": 0,
+      "jp_chars": 3791,
+      "zh_chars": 2669,
+      "file_range": [
+        "Map0157.po",
+        "Map0166.po"
+      ],
+      "file_count": 8,
+      "sha256": "1c9723b6ae44c2595f1106fcd2a06054dfac59e868c537d86593e7e08a698cdd"
+    },
+    {
+      "batch_id": "S1-0024",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 214,
+      "face_items": 0,
+      "jp_chars": 6931,
+      "zh_chars": 4696,
+      "file_range": [
+        "Map0166.po",
+        "Map0186.po"
+      ],
+      "file_count": 17,
+      "sha256": "b7b18d8fe534aad92a6a4e5b28e26ed39e78e348843f1a8f83a67b76d7ec375f"
+    },
+    {
+      "batch_id": "S1-0025",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 230,
+      "face_items": 79,
+      "jp_chars": 4902,
+      "zh_chars": 3949,
+      "file_range": [
+        "Map0186.po",
+        "Map0217.po"
+      ],
+      "file_count": 15,
+      "sha256": "fd98fca2e578cc92b7bada6c99a65f44306c189dc6a86a4c701020ef9af0762c"
+    },
+    {
+      "batch_id": "S1-0026",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 202,
+      "face_items": 69,
+      "jp_chars": 5578,
+      "zh_chars": 4265,
+      "file_range": [
+        "Map0217.po",
+        "Map0218.po"
+      ],
+      "file_count": 2,
+      "sha256": "d3ba4a4a58f1f7ac080a49de554b31d9a3d97cb5bcf55ddacde52701be57fe1e"
+    },
+    {
+      "batch_id": "S1-0027",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 228,
+      "face_items": 1,
+      "jp_chars": 5492,
+      "zh_chars": 4210,
+      "file_range": [
+        "Map0218.po",
+        "Map0241.po"
+      ],
+      "file_count": 19,
+      "sha256": "633b19e8fef06dc30389d970a7dd9c04659e6589829cdc934441ec342a331efc"
+    },
+    {
+      "batch_id": "S1-0028",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 217,
+      "face_items": 22,
+      "jp_chars": 4747,
+      "zh_chars": 3648,
+      "file_range": [
+        "Map0241.po",
+        "Map0286.po"
+      ],
+      "file_count": 18,
+      "sha256": "65e075a2283729f012e498bed0e042e02ff013588c8f6c0069b9e3bbaa876c02"
+    },
+    {
+      "batch_id": "S1-0029",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 211,
+      "face_items": 0,
+      "jp_chars": 4799,
+      "zh_chars": 3684,
+      "file_range": [
+        "Map0286.po",
+        "Map0289.po"
+      ],
+      "file_count": 4,
+      "sha256": "4c46cd7fce97d95a8cf68c9086d6d7730da9a1ea6918e5efc9933a1dd6ccd240"
+    },
+    {
+      "batch_id": "S1-0030",
+      "group": "maps",
+      "item_count": 194,
+      "ref_count": 214,
+      "face_items": 1,
+      "jp_chars": 6785,
+      "zh_chars": 5325,
+      "file_range": [
+        "Map0289.po",
+        "Map0289.po"
+      ],
+      "file_count": 1,
+      "sha256": "5faa46d79e044e95d8e58020ed77a91d4195876dc19d4403bc660cb22522beee"
+    },
+    {
+      "batch_id": "S1-0031",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 6309,
+      "zh_chars": 4901,
+      "file_range": [
+        "Map0289.po",
+        "Map0289.po"
+      ],
+      "file_count": 1,
+      "sha256": "8f6590b56ea608376e5b35e8458bd099ca4f3347673b5c0d9a91b823a1e37dc5"
+    },
+    {
+      "batch_id": "S1-0032",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 217,
+      "face_items": 0,
+      "jp_chars": 6150,
+      "zh_chars": 4788,
+      "file_range": [
+        "Map0289.po",
+        "Map0289.po"
+      ],
+      "file_count": 1,
+      "sha256": "9610ea56202586a10c00d2de03cf4bb707d167795f5f913c902fd0bc72bd2249"
+    },
+    {
+      "batch_id": "S1-0033",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 211,
+      "face_items": 0,
+      "jp_chars": 6353,
+      "zh_chars": 5132,
+      "file_range": [
+        "Map0289.po",
+        "Map0292.po"
+      ],
+      "file_count": 4,
+      "sha256": "ef1f0c8c7ac4783551804f3c6d7fcd150590917a5080d5f6af2c1e79ce0d3a13"
+    },
+    {
+      "batch_id": "S1-0034",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 326,
+      "face_items": 1,
+      "jp_chars": 5592,
+      "zh_chars": 4297,
+      "file_range": [
+        "Map0292.po",
+        "Map0297.po"
+      ],
+      "file_count": 6,
+      "sha256": "10c2d6b10c258ff46f7e311ff039b96c9f88b48075a03fa1b0e5354b9ffd5312"
+    },
+    {
+      "batch_id": "S1-0035",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 218,
+      "face_items": 7,
+      "jp_chars": 5226,
+      "zh_chars": 3917,
+      "file_range": [
+        "Map0297.po",
+        "Map0310.po"
+      ],
+      "file_count": 14,
+      "sha256": "7a30511c4772ef37cc7750eb24501d7b12b939f5d7c77ec15446c12ad45a9b0e"
+    },
+    {
+      "batch_id": "S1-0036",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 215,
+      "face_items": 8,
+      "jp_chars": 6416,
+      "zh_chars": 4754,
+      "file_range": [
+        "Map0310.po",
+        "Map0329.po"
+      ],
+      "file_count": 16,
+      "sha256": "592d6f080f83dd85283367e8b8753347cff8c178602328e27c1837a8175f4244"
+    },
+    {
+      "batch_id": "S1-0037",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 238,
+      "face_items": 0,
+      "jp_chars": 4532,
+      "zh_chars": 3563,
+      "file_range": [
+        "Map0329.po",
+        "Map0338.po"
+      ],
+      "file_count": 6,
+      "sha256": "c3515c04bc4104643d04e3142eab95769bec7527437acdf61b5d7179591460f2"
+    },
+    {
+      "batch_id": "S1-0038",
+      "group": "maps",
+      "item_count": 199,
+      "ref_count": 232,
+      "face_items": 0,
+      "jp_chars": 7041,
+      "zh_chars": 5723,
+      "file_range": [
+        "Map0338.po",
+        "Map0349.po"
+      ],
+      "file_count": 12,
+      "sha256": "87268bef8fc4c98026b73649ca91aba414e6dcb9f0199a969369af43d30a0e2a"
+    },
+    {
+      "batch_id": "S1-0039",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 207,
+      "face_items": 0,
+      "jp_chars": 7133,
+      "zh_chars": 4749,
+      "file_range": [
+        "Map0349.po",
+        "Map0350.po"
+      ],
+      "file_count": 2,
+      "sha256": "399f671396da32e8a9dbb59d205a531ccc29b436a9c9c2399785f232932a6a4e"
+    },
+    {
+      "batch_id": "S1-0040",
+      "group": "maps",
+      "item_count": 187,
+      "ref_count": 188,
+      "face_items": 0,
+      "jp_chars": 7661,
+      "zh_chars": 5183,
+      "file_range": [
+        "Map0350.po",
+        "Map0350.po"
+      ],
+      "file_count": 1,
+      "sha256": "dd045afeb1ed4b357a69199fbd4c3086e3536ecba84a3f3b7e34e04926468c79"
+    },
+    {
+      "batch_id": "S1-0041",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 219,
+      "face_items": 0,
+      "jp_chars": 5698,
+      "zh_chars": 4294,
+      "file_range": [
+        "Map0350.po",
+        "Map0360.po"
+      ],
+      "file_count": 9,
+      "sha256": "8164f6eb91d42a33eee883b63c63c00a5aae27c8824e3e520d530976321e2c30"
+    },
+    {
+      "batch_id": "S1-0042",
+      "group": "maps",
+      "item_count": 188,
+      "ref_count": 301,
+      "face_items": 0,
+      "jp_chars": 5551,
+      "zh_chars": 4288,
+      "file_range": [
+        "Map0360.po",
+        "Map0362.po"
+      ],
+      "file_count": 3,
+      "sha256": "cf6d1dfe951b83537b04b354d152373d9a2724d1a5d655fe5c57cab2e6dc4630"
+    },
+    {
+      "batch_id": "S1-0043",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 215,
+      "face_items": 47,
+      "jp_chars": 5584,
+      "zh_chars": 4187,
+      "file_range": [
+        "Map0362.po",
+        "Map0372.po"
+      ],
+      "file_count": 7,
+      "sha256": "d85bbc52e4822ac089fe01ad09ad24d17352db261b1b568e82da5854ece0b43c"
+    },
+    {
+      "batch_id": "S1-0044",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 321,
+      "face_items": 8,
+      "jp_chars": 4816,
+      "zh_chars": 3747,
+      "file_range": [
+        "Map0372.po",
+        "Map0382.po"
+      ],
+      "file_count": 10,
+      "sha256": "c818a13ea77c3ad6423d1cbb841c5510ed5453c443285e15895858b9c06ca501"
+    },
+    {
+      "batch_id": "S1-0045",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 203,
+      "face_items": 0,
+      "jp_chars": 6926,
+      "zh_chars": 5116,
+      "file_range": [
+        "Map0382.po",
+        "Map0385.po"
+      ],
+      "file_count": 4,
+      "sha256": "db44a92c180f9dd78d919bebbed203433e37314e1855cf9bdc31b8a59d8dc09b"
+    },
+    {
+      "batch_id": "S1-0046",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 201,
+      "face_items": 10,
+      "jp_chars": 5809,
+      "zh_chars": 4348,
+      "file_range": [
+        "Map0385.po",
+        "Map0391.po"
+      ],
+      "file_count": 7,
+      "sha256": "c8624689bf81792d2c8c6094dd43f439037e091a68a34920317247285cb53dad"
+    },
+    {
+      "batch_id": "S1-0047",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 210,
+      "face_items": 113,
+      "jp_chars": 5209,
+      "zh_chars": 3873,
+      "file_range": [
+        "Map0391.po",
+        "Map0391.po"
+      ],
+      "file_count": 1,
+      "sha256": "82c8948d8b40b4223a6558fc34eda19ddf88469ee698e21adaf848e2531b4e2f"
+    },
+    {
+      "batch_id": "S1-0048",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 209,
+      "face_items": 36,
+      "jp_chars": 4755,
+      "zh_chars": 3637,
+      "file_range": [
+        "Map0391.po",
+        "Map0443.po"
+      ],
+      "file_count": 12,
+      "sha256": "7371fd874bc762a1bdb9f7bf8276a7a61cdf145e8e1d4aec5d474b7a3a1e680d"
+    },
+    {
+      "batch_id": "S1-0049",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 3,
+      "jp_chars": 5133,
+      "zh_chars": 3927,
+      "file_range": [
+        "Map0443.po",
+        "Map0447.po"
+      ],
+      "file_count": 4,
+      "sha256": "47f12ceedb516412118c872ad6c051eb4f82816438870d7b6e786c21dccd7915"
+    },
+    {
+      "batch_id": "S1-0050",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 295,
+      "face_items": 8,
+      "jp_chars": 5776,
+      "zh_chars": 4200,
+      "file_range": [
+        "Map0447.po",
+        "Map0460.po"
+      ],
+      "file_count": 10,
+      "sha256": "b744e204223855b46caa7f836e1354f08b5ea05d1a4052033e361ec23d50e9ff"
+    },
+    {
+      "batch_id": "S1-0051",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 272,
+      "face_items": 28,
+      "jp_chars": 5839,
+      "zh_chars": 4441,
+      "file_range": [
+        "Map0460.po",
+        "Map0490.po"
+      ],
+      "file_count": 20,
+      "sha256": "d9186c64b7ef5d56a83544b17df3d7d9ca7da180406c11d559db054676b74712"
+    },
+    {
+      "batch_id": "S1-0052",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 207,
+      "face_items": 37,
+      "jp_chars": 4859,
+      "zh_chars": 3623,
+      "file_range": [
+        "Map0490.po",
+        "Map0501.po"
+      ],
+      "file_count": 10,
+      "sha256": "52a9124fd1b635278a24e9a096cf7730b2cb4c72aef844bdc683f443cb9e1852"
+    },
+    {
+      "batch_id": "S1-0053",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 204,
+      "face_items": 0,
+      "jp_chars": 5620,
+      "zh_chars": 4203,
+      "file_range": [
+        "Map0501.po",
+        "Map0508.po"
+      ],
+      "file_count": 5,
+      "sha256": "6dcbfd6f458eb3f1a9bbd7db9bf1ef74684505f497c7e8a072f03105aa8db319"
+    },
+    {
+      "batch_id": "S1-0054",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 247,
+      "face_items": 28,
+      "jp_chars": 4409,
+      "zh_chars": 3534,
+      "file_range": [
+        "Map0508.po",
+        "Map0525.po"
+      ],
+      "file_count": 14,
+      "sha256": "de8845de805fa5ff3f20373e833aa7fbebc5845616e611af6df13192954c22d7"
+    },
+    {
+      "batch_id": "S1-0055",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 203,
+      "face_items": 45,
+      "jp_chars": 5597,
+      "zh_chars": 4183,
+      "file_range": [
+        "Map0525.po",
+        "Map0527.po"
+      ],
+      "file_count": 3,
+      "sha256": "54ef3eeb56af25b0200fc58eab059d7fd689bb1f867d714248aaeffa97be5177"
+    },
+    {
+      "batch_id": "S1-0056",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 215,
+      "face_items": 8,
+      "jp_chars": 5309,
+      "zh_chars": 3936,
+      "file_range": [
+        "Map0527.po",
+        "Map0527.po"
+      ],
+      "file_count": 1,
+      "sha256": "236ea76bab48984100a4dacd57f7a1d976b638e46e7dffea45454d06adb1063f"
+    },
+    {
+      "batch_id": "S1-0057",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 207,
+      "face_items": 0,
+      "jp_chars": 4314,
+      "zh_chars": 3212,
+      "file_range": [
+        "Map0527.po",
+        "Map0528.po"
+      ],
+      "file_count": 2,
+      "sha256": "42167007a152126892c9f8cc23c4cc4f4a8b0b35907130e7dc1ec31d6becefd7"
+    },
+    {
+      "batch_id": "S1-0058",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 205,
+      "face_items": 0,
+      "jp_chars": 5385,
+      "zh_chars": 3934,
+      "file_range": [
+        "Map0528.po",
+        "Map0533.po"
+      ],
+      "file_count": 6,
+      "sha256": "f761667b7b378364fc7d7a4985f05c1b337647b8157cf6406d9eb8337eecdbf9"
+    },
+    {
+      "batch_id": "S1-0059",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 201,
+      "face_items": 29,
+      "jp_chars": 5554,
+      "zh_chars": 4266,
+      "file_range": [
+        "Map0533.po",
+        "Map0538.po"
+      ],
+      "file_count": 5,
+      "sha256": "832d4894ef599cf38793ec5eb2b7fe2c604f5745e09546fc77c60a8d4c371675"
+    },
+    {
+      "batch_id": "S1-0060",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 205,
+      "face_items": 0,
+      "jp_chars": 6514,
+      "zh_chars": 5529,
+      "file_range": [
+        "Map0538.po",
+        "Map0539.po"
+      ],
+      "file_count": 2,
+      "sha256": "2c592efd41545cd9e80ddac969d924f2c9efb0d6419ab5fe679a9b56d6c3c18e"
+    },
+    {
+      "batch_id": "S1-0061",
+      "group": "maps",
+      "item_count": 189,
+      "ref_count": 196,
+      "face_items": 0,
+      "jp_chars": 6600,
+      "zh_chars": 5450,
+      "file_range": [
+        "Map0539.po",
+        "Map0539.po"
+      ],
+      "file_count": 1,
+      "sha256": "4e675044348cf9dacc38810d343379fc536e5f2c2b96f41cff9e44d0ee3d1a5a"
+    },
+    {
+      "batch_id": "S1-0062",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 6010,
+      "zh_chars": 4896,
+      "file_range": [
+        "Map0539.po",
+        "Map0540.po"
+      ],
+      "file_count": 2,
+      "sha256": "2b2df5ff7161ff3e587c0240eb90eb986c9820351ba9e2c7fbe412855d4a5427"
+    },
+    {
+      "batch_id": "S1-0063",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 208,
+      "face_items": 17,
+      "jp_chars": 4954,
+      "zh_chars": 3922,
+      "file_range": [
+        "Map0540.po",
+        "Map0545.po"
+      ],
+      "file_count": 6,
+      "sha256": "30a4d0796de5acac2b615ed4a1190434c6864d752df2ec55f8ecbcb96671c565"
+    },
+    {
+      "batch_id": "S1-0064",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 201,
+      "face_items": 71,
+      "jp_chars": 6180,
+      "zh_chars": 4805,
+      "file_range": [
+        "Map0545.po",
+        "Map0546.po"
+      ],
+      "file_count": 2,
+      "sha256": "0e5cf286e79217e8f61568797bf5b8c71911514c8257efdc72f3878f0e4d5da0"
+    },
+    {
+      "batch_id": "S1-0065",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 208,
+      "face_items": 22,
+      "jp_chars": 5700,
+      "zh_chars": 4517,
+      "file_range": [
+        "Map0546.po",
+        "Map0550.po"
+      ],
+      "file_count": 5,
+      "sha256": "57d8f84fe0e8160d1ac663bcecfe180521f9736e8986f89ef894afcfc409f7e4"
+    },
+    {
+      "batch_id": "S1-0066",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 204,
+      "face_items": 136,
+      "jp_chars": 5424,
+      "zh_chars": 4240,
+      "file_range": [
+        "Map0550.po",
+        "Map0552.po"
+      ],
+      "file_count": 3,
+      "sha256": "a23620a4aa20bda360b307239ebd5243448933840ef0382526b066fe3f4d3181"
+    },
+    {
+      "batch_id": "S1-0067",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 203,
+      "face_items": 171,
+      "jp_chars": 5459,
+      "zh_chars": 4175,
+      "file_range": [
+        "Map0552.po",
+        "Map0553.po"
+      ],
+      "file_count": 2,
+      "sha256": "e9352a5f0f89034d6b4af87078ab6b39a3bca05c0c324e749161df9bd2ba2f00"
+    },
+    {
+      "batch_id": "S1-0068",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 202,
+      "face_items": 175,
+      "jp_chars": 6214,
+      "zh_chars": 4679,
+      "file_range": [
+        "Map0553.po",
+        "Map0553.po"
+      ],
+      "file_count": 1,
+      "sha256": "c0fc23165be9b8c75f8f208c7020d49c0cbc6c4cf2d3e6c6a2ae34a02ba2fc79"
+    },
+    {
+      "batch_id": "S1-0069",
+      "group": "maps",
+      "item_count": 190,
+      "ref_count": 190,
+      "face_items": 190,
+      "jp_chars": 7980,
+      "zh_chars": 5967,
+      "file_range": [
+        "Map0553.po",
+        "Map0553.po"
+      ],
+      "file_count": 1,
+      "sha256": "f90f6bac25d7a37eac4b780d9fe36fabbbf156ab548a7e300870f5989964ce24"
+    },
+    {
+      "batch_id": "S1-0070",
+      "group": "maps",
+      "item_count": 182,
+      "ref_count": 182,
+      "face_items": 182,
+      "jp_chars": 8186,
+      "zh_chars": 5754,
+      "file_range": [
+        "Map0553.po",
+        "Map0553.po"
+      ],
+      "file_count": 1,
+      "sha256": "95534558bc3cae3e216814388707a87e1395aaf5ec854936cdebf40ec34630ad"
+    },
+    {
+      "batch_id": "S1-0071",
+      "group": "maps",
+      "item_count": 198,
+      "ref_count": 219,
+      "face_items": 59,
+      "jp_chars": 7526,
+      "zh_chars": 5904,
+      "file_range": [
+        "Map0553.po",
+        "Map0562.po"
+      ],
+      "file_count": 8,
+      "sha256": "1190e250d501d8e973a666ffce6bf240a659baf913885bd8acfedefb10038dcf"
+    },
+    {
+      "batch_id": "S1-0072",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 221,
+      "face_items": 42,
+      "jp_chars": 6211,
+      "zh_chars": 4822,
+      "file_range": [
+        "Map0562.po",
+        "Map0589.po"
+      ],
+      "file_count": 18,
+      "sha256": "7f2792bc498095371fa342446edf62d0cc4b3c4393945e98dce8b09096afdc53"
+    },
+    {
+      "batch_id": "S1-0073",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 203,
+      "face_items": 34,
+      "jp_chars": 5704,
+      "zh_chars": 4426,
+      "file_range": [
+        "Map0589.po",
+        "Map0591.po"
+      ],
+      "file_count": 3,
+      "sha256": "51609e25f8b66e7c25bf4bf120c62da22ec6975fb83c65b3c6ae3130b0610fa1"
+    },
+    {
+      "batch_id": "S1-0074",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 202,
+      "face_items": 98,
+      "jp_chars": 4493,
+      "zh_chars": 3505,
+      "file_range": [
+        "Map0591.po",
+        "Map0593.po"
+      ],
+      "file_count": 3,
+      "sha256": "f8da309d4c39a02176d594f5f64ad337a4fe41d7c8701d9d64bd2ab620aa3ef1"
+    },
+    {
+      "batch_id": "S1-0075",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 245,
+      "face_items": 65,
+      "jp_chars": 5068,
+      "zh_chars": 3989,
+      "file_range": [
+        "Map0593.po",
+        "Map0606.po"
+      ],
+      "file_count": 11,
+      "sha256": "268845f43b967db18bb52fbf719545dc6e7fc7395a0a3b28f0d823c805ed840c"
+    },
+    {
+      "batch_id": "S1-0076",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 207,
+      "face_items": 129,
+      "jp_chars": 5880,
+      "zh_chars": 4548,
+      "file_range": [
+        "Map0606.po",
+        "Map0608.po"
+      ],
+      "file_count": 3,
+      "sha256": "c9caffe9ffe02a369161b125ba43ea69eeeb5d46423504ea109edf0bb1ded4c0"
+    },
+    {
+      "batch_id": "S1-0077",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 203,
+      "face_items": 143,
+      "jp_chars": 5726,
+      "zh_chars": 4368,
+      "file_range": [
+        "Map0608.po",
+        "Map0609.po"
+      ],
+      "file_count": 2,
+      "sha256": "da0cc526212416822ac5ecbd6c92050982a389eeb148c22cdc789489f4d2c41a"
+    },
+    {
+      "batch_id": "S1-0078",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 201,
+      "face_items": 133,
+      "jp_chars": 6330,
+      "zh_chars": 4831,
+      "file_range": [
+        "Map0609.po",
+        "Map0610.po"
+      ],
+      "file_count": 2,
+      "sha256": "32e81e27d3fe5321749e2699b41cab7c27098d13ffc6d63dab04769f07be990d"
+    },
+    {
+      "batch_id": "S1-0079",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 201,
+      "face_items": 147,
+      "jp_chars": 6105,
+      "zh_chars": 4661,
+      "file_range": [
+        "Map0610.po",
+        "Map0612.po"
+      ],
+      "file_count": 3,
+      "sha256": "934a5280b6dd76702b8223c60171ba9252352ece5404528e606903ed8d22bfc4"
+    },
+    {
+      "batch_id": "S1-0080",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 170,
+      "jp_chars": 4921,
+      "zh_chars": 3948,
+      "file_range": [
+        "Map0612.po",
+        "Map0612.po"
+      ],
+      "file_count": 1,
+      "sha256": "1a66ef6c774d20efce37817d2ba3848d6b9229c6234d73fbfcf2e2b08281a801"
+    },
+    {
+      "batch_id": "S1-0081",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 202,
+      "face_items": 166,
+      "jp_chars": 5652,
+      "zh_chars": 4242,
+      "file_range": [
+        "Map0612.po",
+        "Map0613.po"
+      ],
+      "file_count": 2,
+      "sha256": "ac9df379efe5d14172c2e510a3c24111954cf1f588b8bb572b01a432c3e0bb14"
+    },
+    {
+      "batch_id": "S1-0082",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 211,
+      "face_items": 161,
+      "jp_chars": 5556,
+      "zh_chars": 4459,
+      "file_range": [
+        "Map0613.po",
+        "Map0615.po"
+      ],
+      "file_count": 2,
+      "sha256": "6eced2ac8e2068f8fb9e7b36e156389833083c688cd54b890040d9d6f217dc26"
+    },
+    {
+      "batch_id": "S1-0083",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 166,
+      "jp_chars": 5825,
+      "zh_chars": 4137,
+      "file_range": [
+        "Map0615.po",
+        "Map0616.po"
+      ],
+      "file_count": 2,
+      "sha256": "b580fd1a74e31c2fb99d9ed1ed6f066b70c01a893689898bc2a1986255c078b2"
+    },
+    {
+      "batch_id": "S1-0084",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 202,
+      "face_items": 158,
+      "jp_chars": 4972,
+      "zh_chars": 3939,
+      "file_range": [
+        "Map0616.po",
+        "Map0617.po"
+      ],
+      "file_count": 2,
+      "sha256": "e302090a399d13604cc705a5180a9d4c00405a0ed9cfe142130e3d2e0e03f551"
+    },
+    {
+      "batch_id": "S1-0085",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 98,
+      "jp_chars": 6103,
+      "zh_chars": 4754,
+      "file_range": [
+        "Map0617.po",
+        "Map0617.po"
+      ],
+      "file_count": 1,
+      "sha256": "33043474059d39b2f4c3a1005ec55133bd4d38bda6c0d45d0f939f6078a251bd"
+    },
+    {
+      "batch_id": "S1-0086",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 201,
+      "face_items": 136,
+      "jp_chars": 4294,
+      "zh_chars": 3399,
+      "file_range": [
+        "Map0617.po",
+        "Map0618.po"
+      ],
+      "file_count": 2,
+      "sha256": "67978ef9f7fe86a66c355645841ea4751203e717f495def6eb4156ed40ead93f"
+    },
+    {
+      "batch_id": "S1-0087",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 203,
+      "face_items": 62,
+      "jp_chars": 4516,
+      "zh_chars": 3432,
+      "file_range": [
+        "Map0618.po",
+        "Map0628.po"
+      ],
+      "file_count": 11,
+      "sha256": "d96efd45c3f0efd0ec27904de8ec4317028f73e9244740a34373674174f16409"
+    },
+    {
+      "batch_id": "S1-0088",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 201,
+      "face_items": 15,
+      "jp_chars": 6769,
+      "zh_chars": 5247,
+      "file_range": [
+        "Map0628.po",
+        "Map0648.po"
+      ],
+      "file_count": 12,
+      "sha256": "42a4f0fc3fd87cef031284fc57e7474bdf3789b8f9d931a076db0b5d0600c8b8"
+    },
+    {
+      "batch_id": "S1-0089",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 206,
+      "face_items": 3,
+      "jp_chars": 6200,
+      "zh_chars": 4985,
+      "file_range": [
+        "Map0648.po",
+        "Map0650.po"
+      ],
+      "file_count": 3,
+      "sha256": "0880ddd4301f407465a74002f24ba8b714df6f508437a497f3770a50955d6166"
+    },
+    {
+      "batch_id": "S1-0090",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 203,
+      "face_items": 49,
+      "jp_chars": 6634,
+      "zh_chars": 5329,
+      "file_range": [
+        "Map0650.po",
+        "Map0655.po"
+      ],
+      "file_count": 6,
+      "sha256": "3af16e2f6267c4e1407260c896f8de6fc9278a1fe7fa3837bd966271d56673aa"
+    },
+    {
+      "batch_id": "S1-0091",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 204,
+      "face_items": 0,
+      "jp_chars": 5570,
+      "zh_chars": 4504,
+      "file_range": [
+        "Map0655.po",
+        "Map0665.po"
+      ],
+      "file_count": 8,
+      "sha256": "da11576f6a4875073d818a934402e2a4a161a00ace544a3d2d96a3d4894dabdb"
+    },
+    {
+      "batch_id": "S1-0092",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 218,
+      "face_items": 15,
+      "jp_chars": 5418,
+      "zh_chars": 4302,
+      "file_range": [
+        "Map0665.po",
+        "Map0672.po"
+      ],
+      "file_count": 6,
+      "sha256": "ae99d88e10170e3d72ed53fa21dd7f96cb4beb7b6cad571a79860d1c11576e8c"
+    },
+    {
+      "batch_id": "S1-0093",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 236,
+      "face_items": 0,
+      "jp_chars": 5246,
+      "zh_chars": 4306,
+      "file_range": [
+        "Map0672.po",
+        "Map0691.po"
+      ],
+      "file_count": 16,
+      "sha256": "6c2a3eafd761b57d9302c72c8e4fdb01e8dcd106ce3e0b8069c67ee169d0bd7b"
+    },
+    {
+      "batch_id": "S1-0094",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 203,
+      "face_items": 56,
+      "jp_chars": 5785,
+      "zh_chars": 4533,
+      "file_range": [
+        "Map0691.po",
+        "Map0697.po"
+      ],
+      "file_count": 7,
+      "sha256": "9b20c23be62a88b1e904e9ea4792be280938e762a0eb7a6ed9dab4b159263218"
+    },
+    {
+      "batch_id": "S1-0095",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 205,
+      "face_items": 113,
+      "jp_chars": 5653,
+      "zh_chars": 4072,
+      "file_range": [
+        "Map0697.po",
+        "Map0709.po"
+      ],
+      "file_count": 9,
+      "sha256": "f38ddf8ec8ad2a0f51208497f41af1be481b321499cba7071222b8cad63b9693"
+    },
+    {
+      "batch_id": "S1-0096",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 215,
+      "face_items": 53,
+      "jp_chars": 7204,
+      "zh_chars": 5600,
+      "file_range": [
+        "Map0709.po",
+        "Map0734.po"
+      ],
+      "file_count": 18,
+      "sha256": "a5e6a8605fd51d24e5abdab0c470ce4991a4dc78e5e964538935c0990acfcaba"
+    },
+    {
+      "batch_id": "S1-0097",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 216,
+      "face_items": 25,
+      "jp_chars": 5380,
+      "zh_chars": 4245,
+      "file_range": [
+        "Map0735.po",
+        "Map0761.po"
+      ],
+      "file_count": 19,
+      "sha256": "206af656835385796ce0b0e519a55ff04557429847a227839ee928394bc77d8e"
+    },
+    {
+      "batch_id": "S1-0098",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 212,
+      "face_items": 41,
+      "jp_chars": 6437,
+      "zh_chars": 4942,
+      "file_range": [
+        "Map0761.po",
+        "Map0782.po"
+      ],
+      "file_count": 14,
+      "sha256": "9844e5e4cc3eb9fd1e2040172b5108f9706bed5a715b3b0eebe8e5bab8a22091"
+    },
+    {
+      "batch_id": "S1-0099",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 201,
+      "face_items": 3,
+      "jp_chars": 4835,
+      "zh_chars": 3977,
+      "file_range": [
+        "Map0782.po",
+        "Map0788.po"
+      ],
+      "file_count": 6,
+      "sha256": "1cb111c3f656f1ae6d3b4e306654d225e9d70a0572ab891dcfd0067ff6736c9f"
+    },
+    {
+      "batch_id": "S1-0100",
+      "group": "maps",
+      "item_count": 199,
+      "ref_count": 225,
+      "face_items": 9,
+      "jp_chars": 7320,
+      "zh_chars": 5850,
+      "file_range": [
+        "Map0788.po",
+        "Map0795.po"
+      ],
+      "file_count": 8,
+      "sha256": "4fdd5e0ec3c57e3722fb2782055e9bf18140593c87cb4441586f71a00d89ac48"
+    },
+    {
+      "batch_id": "S1-0101",
+      "group": "maps",
+      "item_count": 183,
+      "ref_count": 205,
+      "face_items": 20,
+      "jp_chars": 7365,
+      "zh_chars": 5508,
+      "file_range": [
+        "Map0795.po",
+        "Map0810.po"
+      ],
+      "file_count": 5,
+      "sha256": "3e89000ffbf124425cdcd42fc24ebdbc0715f45f6fe18e9bd24e7026f576c28b"
+    },
+    {
+      "batch_id": "S1-0102",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 205,
+      "face_items": 72,
+      "jp_chars": 5985,
+      "zh_chars": 4507,
+      "file_range": [
+        "Map0810.po",
+        "Map0812.po"
+      ],
+      "file_count": 3,
+      "sha256": "9430442e3735d09cf9ed8f8420485dac0ede53c491cce7a1805a5a5041deb655"
+    },
+    {
+      "batch_id": "S1-0103",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 128,
+      "jp_chars": 5656,
+      "zh_chars": 4256,
+      "file_range": [
+        "Map0812.po",
+        "Map0814.po"
+      ],
+      "file_count": 3,
+      "sha256": "70e4d9320e37237af6e286c50aa2f506ccdde325956d427406e6b207a26c8e1f"
+    },
+    {
+      "batch_id": "S1-0104",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 200,
+      "jp_chars": 4665,
+      "zh_chars": 3593,
+      "file_range": [
+        "Map0814.po",
+        "Map0814.po"
+      ],
+      "file_count": 1,
+      "sha256": "af07a05e87b4f4012e38d364d25c43f09f7884a763b2bd26e8661c139c88b9cf"
+    },
+    {
+      "batch_id": "S1-0105",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 198,
+      "jp_chars": 4766,
+      "zh_chars": 3609,
+      "file_range": [
+        "Map0814.po",
+        "Map0814.po"
+      ],
+      "file_count": 1,
+      "sha256": "8683af1de3e01c05833df8098cc9dc3f2d265a2df60a545c0e3183ba116a5987"
+    },
+    {
+      "batch_id": "S1-0106",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 200,
+      "jp_chars": 4677,
+      "zh_chars": 3584,
+      "file_range": [
+        "Map0814.po",
+        "Map0814.po"
+      ],
+      "file_count": 1,
+      "sha256": "f3f4507770f1fb6d5505d47dd9519f6389b23d042ab6df71bb004bb6bcc77ccc"
+    },
+    {
+      "batch_id": "S1-0107",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 200,
+      "jp_chars": 5062,
+      "zh_chars": 3998,
+      "file_range": [
+        "Map0814.po",
+        "Map0814.po"
+      ],
+      "file_count": 1,
+      "sha256": "2a105b1f1fc956f7b6860f1dc2e9dd1be141da923fecfcae3667fc37af0cf71a"
+    },
+    {
+      "batch_id": "S1-0108",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 155,
+      "jp_chars": 4700,
+      "zh_chars": 3640,
+      "file_range": [
+        "Map0814.po",
+        "Map0814.po"
+      ],
+      "file_count": 1,
+      "sha256": "0cf0706a3e406143ec2617354fbc2d49808ee8dfb37d29759b83979acb726b94"
+    },
+    {
+      "batch_id": "S1-0109",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 142,
+      "jp_chars": 4993,
+      "zh_chars": 4001,
+      "file_range": [
+        "Map0814.po",
+        "Map0814.po"
+      ],
+      "file_count": 1,
+      "sha256": "b282ac2c3a249dcd704e08069dc8c04c6d69b48e0778554ec2c7e140981386cc"
+    },
+    {
+      "batch_id": "S1-0110",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 187,
+      "jp_chars": 4644,
+      "zh_chars": 3683,
+      "file_range": [
+        "Map0814.po",
+        "Map0814.po"
+      ],
+      "file_count": 1,
+      "sha256": "f632f679d1115d47b1aecb01849f4b96c2ba4e9c722993db96c129b32a4ca035"
+    },
+    {
+      "batch_id": "S1-0111",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 202,
+      "face_items": 122,
+      "jp_chars": 5118,
+      "zh_chars": 4015,
+      "file_range": [
+        "Map0814.po",
+        "Map0814.po"
+      ],
+      "file_count": 1,
+      "sha256": "a3078c0d0c6e84436f812f64e59dbb893c9801ac64073ef96183a1ef990b38d2"
+    },
+    {
+      "batch_id": "S1-0112",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 201,
+      "face_items": 63,
+      "jp_chars": 5608,
+      "zh_chars": 4490,
+      "file_range": [
+        "Map0814.po",
+        "Map0814.po"
+      ],
+      "file_count": 1,
+      "sha256": "5781e481172119718f37f8618ce93417657dbdef2edd0059848c6b3121a00fdd"
+    },
+    {
+      "batch_id": "S1-0113",
+      "group": "maps",
+      "item_count": 182,
+      "ref_count": 182,
+      "face_items": 41,
+      "jp_chars": 4684,
+      "zh_chars": 3940,
+      "file_range": [
+        "Map0814.po",
+        "Map0814.po"
+      ],
+      "file_count": 1,
+      "sha256": "95e21ff1c8600edcb0428ecdb0e95f44c3a50cb8147a8378ba415eb3e9666d0a"
+    },
+    {
+      "batch_id": "S1-0114",
+      "group": "maps",
+      "item_count": 118,
+      "ref_count": 118,
+      "face_items": 0,
+      "jp_chars": 3339,
+      "zh_chars": 2811,
+      "file_range": [
+        "Map0814.po",
+        "Map0814.po"
+      ],
+      "file_count": 1,
+      "sha256": "79ed3c8331081bcca043aa89d87afe62a6d6e2452ad1dc7985689a760ff6663b"
+    },
+    {
+      "batch_id": "S1-0115",
+      "group": "maps",
+      "item_count": 191,
+      "ref_count": 194,
+      "face_items": 50,
+      "jp_chars": 5512,
+      "zh_chars": 4598,
+      "file_range": [
+        "Map0814.po",
+        "Map0817.po"
+      ],
+      "file_count": 4,
+      "sha256": "d30c1727a2b9df6549a06db42779c347ad368dd577a6347eb1d9f83680c86bb1"
+    },
+    {
+      "batch_id": "S1-0116",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 203,
+      "face_items": 132,
+      "jp_chars": 4273,
+      "zh_chars": 3554,
+      "file_range": [
+        "Map0817.po",
+        "Map0818.po"
+      ],
+      "file_count": 2,
+      "sha256": "fda5af5fc728146ccd3c164b905b266ce6efea8fa6090420de3427613d3f5dab"
+    },
+    {
+      "batch_id": "S1-0117",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 218,
+      "face_items": 11,
+      "jp_chars": 6497,
+      "zh_chars": 5038,
+      "file_range": [
+        "Map0818.po",
+        "Map0831.po"
+      ],
+      "file_count": 14,
+      "sha256": "6d9389fd0e999298755df999943d42b44fd35c06b0359e57d183105143aac562"
+    },
+    {
+      "batch_id": "S1-0118",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 222,
+      "face_items": 70,
+      "jp_chars": 5337,
+      "zh_chars": 4132,
+      "file_range": [
+        "Map0831.po",
+        "Map0833.po"
+      ],
+      "file_count": 3,
+      "sha256": "3b800afb02ea9b9630d681cdda86954f8a4a5212fa97c0b88d23a30416b0a853"
+    },
+    {
+      "batch_id": "S1-0119",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 217,
+      "face_items": 12,
+      "jp_chars": 5254,
+      "zh_chars": 4081,
+      "file_range": [
+        "Map0833.po",
+        "Map0840.po"
+      ],
+      "file_count": 8,
+      "sha256": "ac1bc318a2645481b395dcb82a98147f0f13581b9e2840ea81a10638e243e75e"
+    },
+    {
+      "batch_id": "S1-0120",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 5303,
+      "zh_chars": 4233,
+      "file_range": [
+        "Map0840.po",
+        "Map0860.po"
+      ],
+      "file_count": 8,
+      "sha256": "2506288a7135dffbc80abed5e048c1758edc0950f13505b28bf1e2cc505c619a"
+    },
+    {
+      "batch_id": "S1-0121",
+      "group": "maps",
+      "item_count": 184,
+      "ref_count": 290,
+      "face_items": 0,
+      "jp_chars": 6650,
+      "zh_chars": 5058,
+      "file_range": [
+        "Map0860.po",
+        "Map0879.po"
+      ],
+      "file_count": 12,
+      "sha256": "ed9728109a799bf4ba366df68b78ea54e8ed8f3a0e7c5130ab702a3088a7a37f"
+    },
+    {
+      "batch_id": "S1-0122",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 289,
+      "face_items": 0,
+      "jp_chars": 6186,
+      "zh_chars": 4878,
+      "file_range": [
+        "Map0879.po",
+        "Map0882.po"
+      ],
+      "file_count": 3,
+      "sha256": "17eb612624b2c0bf67edc9ae5f3a1f8efc0bcae98c7582a8d5580f3bbc471b1a"
+    },
+    {
+      "batch_id": "S1-0123",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 365,
+      "face_items": 86,
+      "jp_chars": 6298,
+      "zh_chars": 4797,
+      "file_range": [
+        "Map0882.po",
+        "Map0903.po"
+      ],
+      "file_count": 8,
+      "sha256": "a8eb80b648fee43e40b66a026c839ac76df5e129c18c2634e129f6d74b1c31d5"
+    },
+    {
+      "batch_id": "S1-0124",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 40,
+      "jp_chars": 6199,
+      "zh_chars": 4847,
+      "file_range": [
+        "Map0903.po",
+        "Map0903.po"
+      ],
+      "file_count": 1,
+      "sha256": "2cccd1a857b06029c7b8fd857900d8c8265d59e86a7a374ef14079686318b0ed"
+    },
+    {
+      "batch_id": "S1-0125",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 249,
+      "face_items": 0,
+      "jp_chars": 5828,
+      "zh_chars": 4715,
+      "file_range": [
+        "Map0903.po",
+        "Map0925.po"
+      ],
+      "file_count": 8,
+      "sha256": "215454277d0b1438390ca7b5f980f0e7276d47d9afd66f10c0ca111a39baa061"
+    },
+    {
+      "batch_id": "S1-0126",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 268,
+      "face_items": 47,
+      "jp_chars": 4979,
+      "zh_chars": 4039,
+      "file_range": [
+        "Map0925.po",
+        "Map0933.po"
+      ],
+      "file_count": 9,
+      "sha256": "7f597122ffa4a029920e838a49e794ac17004625779f9326c47bbea78dcee385"
+    },
+    {
+      "batch_id": "S1-0127",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 206,
+      "face_items": 0,
+      "jp_chars": 2394,
+      "zh_chars": 2016,
+      "file_range": [
+        "Map0933.po",
+        "Map0933.po"
+      ],
+      "file_count": 1,
+      "sha256": "8a56c358971b0faf67b536d9f1930a0fe50a6c3b5b73db9d54ddbb6e7f3aa759"
+    },
+    {
+      "batch_id": "S1-0128",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 228,
+      "face_items": 0,
+      "jp_chars": 5285,
+      "zh_chars": 4235,
+      "file_range": [
+        "Map0933.po",
+        "Map0949.po"
+      ],
+      "file_count": 12,
+      "sha256": "0e06e838901f22f85ede6e42fb59ce4ddca5e83b8931140f041f070c082a2362"
+    },
+    {
+      "batch_id": "S1-0129",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 6348,
+      "zh_chars": 4604,
+      "file_range": [
+        "Map0949.po",
+        "Map0961.po"
+      ],
+      "file_count": 7,
+      "sha256": "4c78efa3ed6714255f279ffa71d3f8c127412dae1c37bec53718e800130d0e95"
+    },
+    {
+      "batch_id": "S1-0130",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 207,
+      "face_items": 3,
+      "jp_chars": 6621,
+      "zh_chars": 4983,
+      "file_range": [
+        "Map0961.po",
+        "Map0963.po"
+      ],
+      "file_count": 2,
+      "sha256": "30924922e9d1d41bb5a22b5caee8442e43b19494d66c447d899687eba68d4528"
+    },
+    {
+      "batch_id": "S1-0131",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 225,
+      "face_items": 153,
+      "jp_chars": 5795,
+      "zh_chars": 4492,
+      "file_range": [
+        "Map0963.po",
+        "Map0974.po"
+      ],
+      "file_count": 6,
+      "sha256": "390df8516881de1add4b59e18228f28a9b798c8a393df0b721911138562a3e9e"
+    },
+    {
+      "batch_id": "S1-0132",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 248,
+      "face_items": 8,
+      "jp_chars": 6541,
+      "zh_chars": 4750,
+      "file_range": [
+        "Map0974.po",
+        "Map0995.po"
+      ],
+      "file_count": 15,
+      "sha256": "6fd7e02c1b8def3290893afa784aeb35dfe17eb96c9f31cc4ce06d1fcba1f960"
+    },
+    {
+      "batch_id": "S1-0133",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 210,
+      "face_items": 14,
+      "jp_chars": 6740,
+      "zh_chars": 5194,
+      "file_range": [
+        "Map0995.po",
+        "Map1009.po"
+      ],
+      "file_count": 10,
+      "sha256": "f81ad60c5b868d6d52124ea732bf13337a094fbc716e651f7656145430322a46"
+    },
+    {
+      "batch_id": "S1-0134",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 213,
+      "face_items": 0,
+      "jp_chars": 6523,
+      "zh_chars": 4934,
+      "file_range": [
+        "Map1010.po",
+        "Map1018.po"
+      ],
+      "file_count": 6,
+      "sha256": "13ff68c9d874a76132d57e9250be48bc10fd16f16a9ef85930424ab449908f4d"
+    },
+    {
+      "batch_id": "S1-0135",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 210,
+      "face_items": 0,
+      "jp_chars": 7272,
+      "zh_chars": 5401,
+      "file_range": [
+        "Map1018.po",
+        "Map1027.po"
+      ],
+      "file_count": 8,
+      "sha256": "bba3f496e6a4b37b0d63d140a4fa63c09e76972d45ddba50abd601b9f94457b6"
+    },
+    {
+      "batch_id": "S1-0136",
+      "group": "maps",
+      "item_count": 198,
+      "ref_count": 202,
+      "face_items": 57,
+      "jp_chars": 7005,
+      "zh_chars": 5374,
+      "file_range": [
+        "Map1027.po",
+        "Map1035.po"
+      ],
+      "file_count": 9,
+      "sha256": "641684c3ea20a22713d2ceacc0bcc2780b5f9b53e96d67c0da7ee2ad1ae68fd2"
+    },
+    {
+      "batch_id": "S1-0137",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 202,
+      "face_items": 155,
+      "jp_chars": 6551,
+      "zh_chars": 5318,
+      "file_range": [
+        "Map1035.po",
+        "Map1035.po"
+      ],
+      "file_count": 1,
+      "sha256": "5ca8be811bb254d9f87e59f5947aec217328f4e518d32b5f73bce17e944dbd5a"
+    },
+    {
+      "batch_id": "S1-0138",
+      "group": "maps",
+      "item_count": 160,
+      "ref_count": 160,
+      "face_items": 38,
+      "jp_chars": 7803,
+      "zh_chars": 6024,
+      "file_range": [
+        "Map1035.po",
+        "Map1035.po"
+      ],
+      "file_count": 1,
+      "sha256": "ef75190e15395fa841498778700599a22022f02aab83d7e43a17f496b660c449"
+    },
+    {
+      "batch_id": "S1-0139",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 208,
+      "face_items": 34,
+      "jp_chars": 7401,
+      "zh_chars": 5680,
+      "file_range": [
+        "Map1035.po",
+        "Map1057.po"
+      ],
+      "file_count": 14,
+      "sha256": "231be85aa69b59c6160583f1b74a6fd64a302a008164aac3d673b8ac0266f88d"
+    },
+    {
+      "batch_id": "S1-0140",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 208,
+      "face_items": 0,
+      "jp_chars": 6620,
+      "zh_chars": 4894,
+      "file_range": [
+        "Map1057.po",
+        "Map1079.po"
+      ],
+      "file_count": 17,
+      "sha256": "53d89a38bd3f9d6018a1add5894ee6fee02384ef8d77818a69529c684923cb2f"
+    },
+    {
+      "batch_id": "S1-0141",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 205,
+      "face_items": 25,
+      "jp_chars": 4729,
+      "zh_chars": 3539,
+      "file_range": [
+        "Map1079.po",
+        "Map1102.po"
+      ],
+      "file_count": 14,
+      "sha256": "8bd23aafc2e4551252d014cc823a204c0ba37ef23d5a42766084ff3f6a25ece1"
+    },
+    {
+      "batch_id": "S1-0142",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 264,
+      "face_items": 160,
+      "jp_chars": 6691,
+      "zh_chars": 5381,
+      "file_range": [
+        "Map1102.po",
+        "Map1111.po"
+      ],
+      "file_count": 6,
+      "sha256": "6765c14432d41e2e321f3dc204f00816f18d807d86243b26745b07b54d4c8e4d"
+    },
+    {
+      "batch_id": "S1-0143",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 262,
+      "face_items": 0,
+      "jp_chars": 5119,
+      "zh_chars": 4014,
+      "file_range": [
+        "Map1111.po",
+        "Map1151.po"
+      ],
+      "file_count": 15,
+      "sha256": "d8ab456a091f4f15c28b3d534799353ef269bef1962d53156ff39a76a211a9c8"
+    },
+    {
+      "batch_id": "S1-0144",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 207,
+      "face_items": 0,
+      "jp_chars": 5584,
+      "zh_chars": 4384,
+      "file_range": [
+        "Map1151.po",
+        "Map1154.po"
+      ],
+      "file_count": 4,
+      "sha256": "6ab288d407abf7d7f598c4bf8cedf926d2fecd4d278089889e5630086f27d62e"
+    },
+    {
+      "batch_id": "S1-0145",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 5658,
+      "zh_chars": 4475,
+      "file_range": [
+        "Map1154.po",
+        "Map1154.po"
+      ],
+      "file_count": 1,
+      "sha256": "0b8366c8d6fc45c8cce10ef065e5fd9f0e59f03997add03cb0fbbcd5e4d93d67"
+    },
+    {
+      "batch_id": "S1-0146",
+      "group": "maps",
+      "item_count": 192,
+      "ref_count": 192,
+      "face_items": 54,
+      "jp_chars": 6899,
+      "zh_chars": 5512,
+      "file_range": [
+        "Map1154.po",
+        "Map1156.po"
+      ],
+      "file_count": 3,
+      "sha256": "bfbaf735697d808489dcec79c629fc8e9ba65c27ee3f2d51aab4ecd434567374"
+    },
+    {
+      "batch_id": "S1-0147",
+      "group": "maps",
+      "item_count": 182,
+      "ref_count": 184,
+      "face_items": 113,
+      "jp_chars": 6658,
+      "zh_chars": 5646,
+      "file_range": [
+        "Map1156.po",
+        "Map1157.po"
+      ],
+      "file_count": 2,
+      "sha256": "dca35b0ea5732d6e10bcda98e2df9fc8b00abcb7be19253a6ef7e552898c442b"
+    },
+    {
+      "batch_id": "S1-0148",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 262,
+      "face_items": 124,
+      "jp_chars": 4289,
+      "zh_chars": 3230,
+      "file_range": [
+        "Map1157.po",
+        "Map1304.po"
+      ],
+      "file_count": 38,
+      "sha256": "167ec06f78dd9e1e71953b5829f6be2159d8bf37b8c4fe45610a9fba7fd09537"
+    },
+    {
+      "batch_id": "S1-0149",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 234,
+      "face_items": 64,
+      "jp_chars": 5295,
+      "zh_chars": 4139,
+      "file_range": [
+        "Map1304.po",
+        "Map1362.po"
+      ],
+      "file_count": 11,
+      "sha256": "5827b7aa521a3d028812cc9c2a515860108d5821af82fcc697acb016e9200157"
+    },
+    {
+      "batch_id": "S1-0150",
+      "group": "maps",
+      "item_count": 91,
+      "ref_count": 91,
+      "face_items": 0,
+      "jp_chars": 5356,
+      "zh_chars": 4160,
+      "file_range": [
+        "Map1362.po",
+        "Map1362.po"
+      ],
+      "file_count": 1,
+      "sha256": "6e16b4645ca8fda5d3b3fcfc2ebdb7142b154313a08b5c5c45cf07193728d7c6"
+    },
+    {
+      "batch_id": "S1-0151",
+      "group": "maps",
+      "item_count": 183,
+      "ref_count": 319,
+      "face_items": 53,
+      "jp_chars": 6462,
+      "zh_chars": 4917,
+      "file_range": [
+        "Map1362.po",
+        "Map1368.po"
+      ],
+      "file_count": 2,
+      "sha256": "365accd74c114558709426963027c1b515532412a7ad015da31809c2b2fd24db"
+    },
+    {
+      "batch_id": "S1-0152",
+      "group": "maps",
+      "item_count": 200,
+      "ref_count": 208,
+      "face_items": 2,
+      "jp_chars": 4606,
+      "zh_chars": 3585,
+      "file_range": [
+        "Map1368.po",
+        "Map1443.po"
+      ],
+      "file_count": 20,
+      "sha256": "cf931bcb15e2e089502f7965302678f2dae012c43c84fd0d153bc698213d3d5f"
+    },
+    {
+      "batch_id": "S1-0153",
+      "group": "maps",
+      "item_count": 181,
+      "ref_count": 182,
+      "face_items": 0,
+      "jp_chars": 5205,
+      "zh_chars": 4410,
+      "file_range": [
+        "Map1443.po",
+        "Map1443.po"
+      ],
+      "file_count": 1,
+      "sha256": "5a8004f12d2be602d67eec6dfe836a22d88b120142a60d1706bbf79fd7913546"
+    },
+    {
+      "batch_id": "S1-0154",
+      "group": "maps",
+      "item_count": 142,
+      "ref_count": 142,
+      "face_items": 0,
+      "jp_chars": 3948,
+      "zh_chars": 3354,
+      "file_range": [
+        "Map1443.po",
+        "Map1443.po"
+      ],
+      "file_count": 1,
+      "sha256": "3f68f80bb96f12a1938b3931fea95f11e4e8102c9e65a3413ec953126dd77cb1"
+    },
+    {
+      "batch_id": "S1-0155",
+      "group": "maps",
+      "item_count": 70,
+      "ref_count": 70,
+      "face_items": 0,
+      "jp_chars": 2777,
+      "zh_chars": 2119,
+      "file_range": [
+        "Map1443.po",
+        "Map1444.po"
+      ],
+      "file_count": 2,
+      "sha256": "d6db073fd519a148cca0605af41ffb2ed5a2fa4f7fe6746b751a6ee2d81d98b7"
+    },
+    {
+      "batch_id": "S1-0156",
+      "group": "common",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 1776,
+      "zh_chars": 1436,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "d7e004a020ca3e6273d64c97c43ce208b7ed1ce4c6db5b3f1982c135dae76201"
+    },
+    {
+      "batch_id": "S1-0157",
+      "group": "common",
+      "item_count": 144,
+      "ref_count": 144,
+      "face_items": 0,
+      "jp_chars": 3944,
+      "zh_chars": 2989,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "cb3c8b19fb9c6338f902384754160b2401b6f739c5ff309efb3d0bbecef55bae"
+    },
+    {
+      "batch_id": "S1-0158",
+      "group": "common",
+      "item_count": 128,
+      "ref_count": 128,
+      "face_items": 0,
+      "jp_chars": 4099,
+      "zh_chars": 3012,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "fe9c51391eea6295d0fe64b557da619e8bbd9816737f74cca0f471d9dfb3eb21"
+    },
+    {
+      "batch_id": "S1-0159",
+      "group": "common",
+      "item_count": 145,
+      "ref_count": 145,
+      "face_items": 0,
+      "jp_chars": 3994,
+      "zh_chars": 3105,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "f7843ae34a0e5a2d551de9a50c2dd8781085b4d9cefd797549cbe0615f001492"
+    },
+    {
+      "batch_id": "S1-0160",
+      "group": "common",
+      "item_count": 152,
+      "ref_count": 152,
+      "face_items": 0,
+      "jp_chars": 2577,
+      "zh_chars": 2146,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "5057d9ffc4b9b8ca7ae5bee07f3df009c9fba6ab3c29aefa63010b37bada105c"
+    },
+    {
+      "batch_id": "S1-0161",
+      "group": "common",
+      "item_count": 110,
+      "ref_count": 110,
+      "face_items": 0,
+      "jp_chars": 2854,
+      "zh_chars": 2447,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "f125ff00864826788b53168eff34ae81c790ad034d241f5d48cd37d0b9d9ab2a"
+    },
+    {
+      "batch_id": "S1-0162",
+      "group": "common",
+      "item_count": 109,
+      "ref_count": 109,
+      "face_items": 0,
+      "jp_chars": 2820,
+      "zh_chars": 2401,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "c0aca51e937431f121bbcd23aebfee3703f26a9a6552cb22399444e9fc3b6ccc"
+    },
+    {
+      "batch_id": "S1-0163",
+      "group": "common",
+      "item_count": 75,
+      "ref_count": 75,
+      "face_items": 0,
+      "jp_chars": 2495,
+      "zh_chars": 2038,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "d82f857c3b597aed73d6898aaae7c9a4102b3b7c459aaeae5e1b76d256d3d36d"
+    },
+    {
+      "batch_id": "S1-0164",
+      "group": "common",
+      "item_count": 95,
+      "ref_count": 95,
+      "face_items": 0,
+      "jp_chars": 2415,
+      "zh_chars": 2027,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "90241211ed1410e9080aa5bb66f524828964d2c658b1972c61f6c7e854e3ea06"
+    },
+    {
+      "batch_id": "S1-0165",
+      "group": "common",
+      "item_count": 200,
+      "ref_count": 201,
+      "face_items": 0,
+      "jp_chars": 3779,
+      "zh_chars": 2954,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "1a4dbb2ef7c751d541ec80e665c0851af61f491778a376e7708d3554b8767a02"
+    },
+    {
+      "batch_id": "S1-0166",
+      "group": "common",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 1083,
+      "zh_chars": 752,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "b3dd329c1cf6fe478c980e00d19e5b26975d51234f08ae1980b71dae19fddfe6"
+    },
+    {
+      "batch_id": "S1-0167",
+      "group": "common",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 1718,
+      "zh_chars": 1467,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "8a99be16ce3e615b58d01a2b682c284697cd3afc44c44677f8365edc1f36a640"
+    },
+    {
+      "batch_id": "S1-0168",
+      "group": "common",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 2274,
+      "zh_chars": 2020,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "7b7e2e13fee0dfc00e77a6a2748d79dc3090567d25825d4c12d687eb4e57222e"
+    },
+    {
+      "batch_id": "S1-0169",
+      "group": "common",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 2180,
+      "zh_chars": 1802,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "570e1e327910ba17d1179593822a2f16c8496e507f1ca47876b525e275dc9b73"
+    },
+    {
+      "batch_id": "S1-0170",
+      "group": "common",
+      "item_count": 196,
+      "ref_count": 196,
+      "face_items": 11,
+      "jp_chars": 4921,
+      "zh_chars": 3792,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "173adcc70b91256c73aa8647251def59e971c0c71b602c3f45bbb9c067804b00"
+    },
+    {
+      "batch_id": "S1-0171",
+      "group": "common",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 4434,
+      "zh_chars": 3407,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "e8a88e7bdbf3d08362560a190d3151260e0f843b1cb3ba4e926bfd9ee22ae4ab"
+    },
+    {
+      "batch_id": "S1-0172",
+      "group": "common",
+      "item_count": 141,
+      "ref_count": 141,
+      "face_items": 0,
+      "jp_chars": 4326,
+      "zh_chars": 3323,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "7fad2882cdd9a889ff616875d474f76d9ec26fa39c0fbed3aa2c6206346fc390"
+    },
+    {
+      "batch_id": "S1-0173",
+      "group": "common",
+      "item_count": 119,
+      "ref_count": 119,
+      "face_items": 0,
+      "jp_chars": 4277,
+      "zh_chars": 3380,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "10f6044827fe00c2e0cf830953affb7e67f99cee5438b576a3401fc8fc95862e"
+    },
+    {
+      "batch_id": "S1-0174",
+      "group": "common",
+      "item_count": 88,
+      "ref_count": 88,
+      "face_items": 0,
+      "jp_chars": 3219,
+      "zh_chars": 2460,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "173ff649565dcd94dff19fdbeca58b09e4d259d494c351b0ec7d83211d3c8245"
+    },
+    {
+      "batch_id": "S1-0175",
+      "group": "common",
+      "item_count": 82,
+      "ref_count": 82,
+      "face_items": 0,
+      "jp_chars": 3181,
+      "zh_chars": 2415,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "d22f364e5cfa6e8fddd548b80d24132668f6b464cb02e63eacd9183434239616"
+    },
+    {
+      "batch_id": "S1-0176",
+      "group": "common",
+      "item_count": 87,
+      "ref_count": 87,
+      "face_items": 0,
+      "jp_chars": 3109,
+      "zh_chars": 2330,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "c39fff46e22abda11241bef74a79b3a18ebb27d5f1e3178f782d6b0661816777"
+    },
+    {
+      "batch_id": "S1-0177",
+      "group": "common",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 5425,
+      "zh_chars": 4172,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "e472a7911a6fbc8609dc8dd5148275c64f19ea26dd93feb2f031f099dbc8964b"
+    },
+    {
+      "batch_id": "S1-0178",
+      "group": "common",
+      "item_count": 194,
+      "ref_count": 194,
+      "face_items": 0,
+      "jp_chars": 5618,
+      "zh_chars": 4421,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "135b5c419f549d4002847e9d9e7ac30def91109a9ba71d24e34684176e70674a"
+    },
+    {
+      "batch_id": "S1-0179",
+      "group": "common",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 4994,
+      "zh_chars": 3756,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "7e4d4c0ee5a7e4e9987a1fe2a6ce5770996d55630719ae50114a2c3ee058726c"
+    },
+    {
+      "batch_id": "S1-0180",
+      "group": "common",
+      "item_count": 194,
+      "ref_count": 194,
+      "face_items": 0,
+      "jp_chars": 6063,
+      "zh_chars": 4927,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "7a1cd1b86443d73f37e9b8b4b6a823d6ac0e69137874a1a2ec144595c9f4670c"
+    },
+    {
+      "batch_id": "S1-0181",
+      "group": "common",
+      "item_count": 143,
+      "ref_count": 143,
+      "face_items": 0,
+      "jp_chars": 2450,
+      "zh_chars": 2024,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "9ff7b6624a161b2394432db4f65b91eb7ea58de918b90823c04e83a94ccca1dc"
+    },
+    {
+      "batch_id": "S1-0182",
+      "group": "common",
+      "item_count": 164,
+      "ref_count": 164,
+      "face_items": 0,
+      "jp_chars": 2614,
+      "zh_chars": 2131,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "95e05ea17cf9f524255fb553d63e06defc486d59c32fff4229638ece4480b51a"
+    },
+    {
+      "batch_id": "S1-0183",
+      "group": "common",
+      "item_count": 149,
+      "ref_count": 149,
+      "face_items": 0,
+      "jp_chars": 2232,
+      "zh_chars": 1781,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "0b3702d1a71270e86afe9c1d38ac79e6008136363d5d71d4dee2147a849cec82"
+    },
+    {
+      "batch_id": "S1-0184",
+      "group": "common",
+      "item_count": 159,
+      "ref_count": 159,
+      "face_items": 0,
+      "jp_chars": 2513,
+      "zh_chars": 2034,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "cc5ae49ac336db76107bc06a2c56d6daebc3e700495b9dc37abc193a8b2e00c4"
+    },
+    {
+      "batch_id": "S1-0185",
+      "group": "common",
+      "item_count": 155,
+      "ref_count": 155,
+      "face_items": 0,
+      "jp_chars": 3229,
+      "zh_chars": 2422,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "332f04ea44b9a7bf306ba7b6b8aea8e5ad19f5b0caa1a7baa8bcdd02f6d9c295"
+    },
+    {
+      "batch_id": "S1-0186",
+      "group": "common",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 4008,
+      "zh_chars": 3263,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "ab3cfa1c614e8bb402c71cf56176de012f7a29c1565dc1fa7f455130e98f08e5"
+    },
+    {
+      "batch_id": "S1-0187",
+      "group": "common",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 5167,
+      "zh_chars": 4223,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "14a908f161cdaa810bbc2a278be268140a59d269d93b9a3626c058bff051604f"
+    },
+    {
+      "batch_id": "S1-0188",
+      "group": "common",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 10,
+      "jp_chars": 4678,
+      "zh_chars": 3629,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "1f18d732354ea8a0ebe3a0c73f9766af57688aa35ecf98bcc8dadb95e508f095"
+    },
+    {
+      "batch_id": "S1-0189",
+      "group": "common",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 1104,
+      "zh_chars": 698,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "3ba00b38a58d0fee9846fa4b20fb5c5b1407efe5ed86deb3d972d6201cf571cc"
+    },
+    {
+      "batch_id": "S1-0190",
+      "group": "common",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 1338,
+      "zh_chars": 769,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "8e82fb8cb997f7928576f737f757d07b2290468d6735082dd9a8bd0685221809"
+    },
+    {
+      "batch_id": "S1-0191",
+      "group": "common",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 1360,
+      "zh_chars": 835,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "8e418b10230f231553f1a38b84f26da01b1aeee504db9cd6848dad2a2e8e4b83"
+    },
+    {
+      "batch_id": "S1-0192",
+      "group": "common",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 1277,
+      "zh_chars": 841,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "e10b992823e0c4eefe907bd1973884242bb0bfd08a1710691055d07f93587543"
+    },
+    {
+      "batch_id": "S1-0193",
+      "group": "common",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 1339,
+      "zh_chars": 899,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "501590eeea924590fe1f381030f078d9b6c12ed911d8e2620522a6012eca796a"
+    },
+    {
+      "batch_id": "S1-0194",
+      "group": "common",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 1398,
+      "zh_chars": 950,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "6cefcc7af52017edb34a899cae38c88eabe6bdb8ff739a0d9b388f4b02ce7c7e"
+    },
+    {
+      "batch_id": "S1-0195",
+      "group": "common",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 2535,
+      "zh_chars": 1976,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "b8a0ebc1b641163bdae70a0a90a2d7d7a91428dd60bd366225815c1a66537d12"
+    },
+    {
+      "batch_id": "S1-0196",
+      "group": "common",
+      "item_count": 125,
+      "ref_count": 125,
+      "face_items": 0,
+      "jp_chars": 7676,
+      "zh_chars": 6011,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "1be7e5d88932b3129a3de693ff42bf0c4de7cc8afdad95bf905828984f513c67"
+    },
+    {
+      "batch_id": "S1-0197",
+      "group": "common",
+      "item_count": 148,
+      "ref_count": 148,
+      "face_items": 0,
+      "jp_chars": 7343,
+      "zh_chars": 6046,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "5d27cf63c0b7666e92be575ffdb8715eee277125622c2e9a708fe567660e10bc"
+    },
+    {
+      "batch_id": "S1-0198",
+      "group": "common",
+      "item_count": 173,
+      "ref_count": 173,
+      "face_items": 0,
+      "jp_chars": 4050,
+      "zh_chars": 3361,
+      "file_range": [
+        "RPG_RT.ldb.common.po",
+        "RPG_RT.ldb.common.po"
+      ],
+      "file_count": 1,
+      "sha256": "ed07cf04907b671482cb4743bbde7638fef825c94c822fdf5efb086af29fe1cc"
+    },
+    {
+      "batch_id": "S1-0199",
+      "group": "database",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 1247,
+      "zh_chars": 1032,
+      "file_range": [
+        "RPG_RT.ldb.po",
+        "RPG_RT.ldb.po"
+      ],
+      "file_count": 1,
+      "sha256": "e1535b463e340ccf2ffd90f8917a086033cc17f9de7884127e8ff87a24606cdd"
+    },
+    {
+      "batch_id": "S1-0200",
+      "group": "database",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 2521,
+      "zh_chars": 2192,
+      "file_range": [
+        "RPG_RT.ldb.po",
+        "RPG_RT.ldb.po"
+      ],
+      "file_count": 1,
+      "sha256": "56bd4621da4b7cc20daa8e88498df416e95b3e1c1007df312ac1dbd1d0bdfdc1"
+    },
+    {
+      "batch_id": "S1-0201",
+      "group": "database",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 2026,
+      "zh_chars": 1619,
+      "file_range": [
+        "RPG_RT.ldb.po",
+        "RPG_RT.ldb.po"
+      ],
+      "file_count": 1,
+      "sha256": "bdc22292183023f4f54e247cab5ca3bba6cf8b8cbdb3871add0079f8419abed1"
+    },
+    {
+      "batch_id": "S1-0202",
+      "group": "database",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 2644,
+      "zh_chars": 2054,
+      "file_range": [
+        "RPG_RT.ldb.po",
+        "RPG_RT.ldb.po"
+      ],
+      "file_count": 1,
+      "sha256": "fed487a8e90c73fd8d8cfc4328766e84d23c87edb03dbd6e6a11d8d8a0fbe313"
+    },
+    {
+      "batch_id": "S1-0203",
+      "group": "database",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 2540,
+      "zh_chars": 1925,
+      "file_range": [
+        "RPG_RT.ldb.po",
+        "RPG_RT.ldb.po"
+      ],
+      "file_count": 1,
+      "sha256": "fc1755768b11da00d90525de11d43cf27f724ecad988a00f83afcc60e570ef13"
+    },
+    {
+      "batch_id": "S1-0204",
+      "group": "database",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 2571,
+      "zh_chars": 2061,
+      "file_range": [
+        "RPG_RT.ldb.po",
+        "RPG_RT.ldb.po"
+      ],
+      "file_count": 1,
+      "sha256": "004d952c72f6e0d69d5de9e641300e958423ba433b36873aabcdab74518dfc55"
+    },
+    {
+      "batch_id": "S1-0205",
+      "group": "database",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 3197,
+      "zh_chars": 2517,
+      "file_range": [
+        "RPG_RT.ldb.po",
+        "RPG_RT.ldb.po"
+      ],
+      "file_count": 1,
+      "sha256": "3427e8768139a6e4077958b10f7e0af706757f953f6aa2d54bbe676eac6c976f"
+    },
+    {
+      "batch_id": "S1-0206",
+      "group": "database",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 2755,
+      "zh_chars": 2207,
+      "file_range": [
+        "RPG_RT.ldb.po",
+        "RPG_RT.ldb.po"
+      ],
+      "file_count": 1,
+      "sha256": "2306259326e1c3df9c7d04653e2990667c9d7a861c66a8a410b17c0ca9ecac48"
+    },
+    {
+      "batch_id": "S1-0207",
+      "group": "database",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 2861,
+      "zh_chars": 2286,
+      "file_range": [
+        "RPG_RT.ldb.po",
+        "RPG_RT.ldb.po"
+      ],
+      "file_count": 1,
+      "sha256": "610aa58cde1db258774ac5b2d53533f988e0b2fe565e919382f1c355761f542e"
+    },
+    {
+      "batch_id": "S1-0208",
+      "group": "database",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 2895,
+      "zh_chars": 2295,
+      "file_range": [
+        "RPG_RT.ldb.po",
+        "RPG_RT.ldb.po"
+      ],
+      "file_count": 1,
+      "sha256": "7f4403deb2adb5a4c6121173f9d8fdeb1133796268fd1622e751a1cc0eea7a4d"
+    },
+    {
+      "batch_id": "S1-0209",
+      "group": "database",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 2709,
+      "zh_chars": 2124,
+      "file_range": [
+        "RPG_RT.ldb.po",
+        "RPG_RT.ldb.po"
+      ],
+      "file_count": 1,
+      "sha256": "1121d040219cb587fdd0155231de1cc4fb672f037ef7e52255f97c7677b8dad7"
+    },
+    {
+      "batch_id": "S1-0210",
+      "group": "database",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 2615,
+      "zh_chars": 2010,
+      "file_range": [
+        "RPG_RT.ldb.po",
+        "RPG_RT.ldb.po"
+      ],
+      "file_count": 1,
+      "sha256": "34f525fc3d4e664c2b6031f357a1001825a7e086c4567dbb5a2b1a0fba8a3707"
+    },
+    {
+      "batch_id": "S1-0211",
+      "group": "database",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 2729,
+      "zh_chars": 2183,
+      "file_range": [
+        "RPG_RT.ldb.po",
+        "RPG_RT.ldb.po"
+      ],
+      "file_count": 1,
+      "sha256": "1454973d75acba95fbb678ce8d37234262e8270a33c574be5f5cf6bb257ea364"
+    },
+    {
+      "batch_id": "S1-0212",
+      "group": "database",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 2687,
+      "zh_chars": 2162,
+      "file_range": [
+        "RPG_RT.ldb.po",
+        "RPG_RT.ldb.po"
+      ],
+      "file_count": 1,
+      "sha256": "831d915cd22a9cff9abb36b835e8a42e7b5b2aa85d5b711a7a2cd167cd2f2aa0"
+    },
+    {
+      "batch_id": "S1-0213",
+      "group": "database",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 3149,
+      "zh_chars": 2527,
+      "file_range": [
+        "RPG_RT.ldb.po",
+        "RPG_RT.ldb.po"
+      ],
+      "file_count": 1,
+      "sha256": "9099557017d5485457d04da9d641572d8191400bd120f58a9b576a2dcf499212"
+    },
+    {
+      "batch_id": "S1-0214",
+      "group": "database",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 2763,
+      "zh_chars": 2293,
+      "file_range": [
+        "RPG_RT.ldb.po",
+        "RPG_RT.ldb.po"
+      ],
+      "file_count": 1,
+      "sha256": "e2f83f4a7d810706c7068e2da65a8bf744848909a9c70aab5e881890ed5432a7"
+    },
+    {
+      "batch_id": "S1-0215",
+      "group": "database",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 2778,
+      "zh_chars": 2248,
+      "file_range": [
+        "RPG_RT.ldb.po",
+        "RPG_RT.ldb.po"
+      ],
+      "file_count": 1,
+      "sha256": "20de1d8fe9864b4fab67a2dd91fcf3165913d294f586891c5a0a1130705b5683"
+    },
+    {
+      "batch_id": "S1-0216",
+      "group": "database",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 2240,
+      "zh_chars": 1789,
+      "file_range": [
+        "RPG_RT.ldb.po",
+        "RPG_RT.ldb.po"
+      ],
+      "file_count": 1,
+      "sha256": "e584d08994a8ba1a40e8878c830b64b71ffc9ba3f81b48a5a9187e35a9044727"
+    },
+    {
+      "batch_id": "S1-0217",
+      "group": "database",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 2338,
+      "zh_chars": 1849,
+      "file_range": [
+        "RPG_RT.ldb.po",
+        "RPG_RT.ldb.po"
+      ],
+      "file_count": 1,
+      "sha256": "2c5fe8c25a9bb60df915d1c569f35420d2b811efc24aac4c194b7a2b67fa6fc7"
+    },
+    {
+      "batch_id": "S1-0218",
+      "group": "database",
+      "item_count": 15,
+      "ref_count": 15,
+      "face_items": 0,
+      "jp_chars": 217,
+      "zh_chars": 139,
+      "file_range": [
+        "RPG_RT.ldb.po",
+        "RPG_RT.ldb.po"
+      ],
+      "file_count": 1,
+      "sha256": "026513783bf737163e93a9affa9cfae6fd35365241a54007505dd9083192a6aa"
+    },
+    {
+      "batch_id": "S1-0219",
+      "group": "map_names",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 2045,
+      "zh_chars": 1889,
+      "file_range": [
+        "RPG_RT.lmt.po",
+        "RPG_RT.lmt.po"
+      ],
+      "file_count": 1,
+      "sha256": "7cae91a1819dbf990f0e2f945dd18e3973914cef1d464981e951c921c6fedad0"
+    },
+    {
+      "batch_id": "S1-0220",
+      "group": "map_names",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 2116,
+      "zh_chars": 1990,
+      "file_range": [
+        "RPG_RT.lmt.po",
+        "RPG_RT.lmt.po"
+      ],
+      "file_count": 1,
+      "sha256": "b64357718e43694858277a83e6d32b8eaa58ad964e3b0c1d9fc59df1e66fd1de"
+    },
+    {
+      "batch_id": "S1-0221",
+      "group": "map_names",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 2146,
+      "zh_chars": 2068,
+      "file_range": [
+        "RPG_RT.lmt.po",
+        "RPG_RT.lmt.po"
+      ],
+      "file_count": 1,
+      "sha256": "ab368900e1ef0691c71ec9b5c63d9487c11e0678dd6638672f71d64d3d25b043"
+    },
+    {
+      "batch_id": "S1-0222",
+      "group": "map_names",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 2018,
+      "zh_chars": 1894,
+      "file_range": [
+        "RPG_RT.lmt.po",
+        "RPG_RT.lmt.po"
+      ],
+      "file_count": 1,
+      "sha256": "e195db51d5f5a48f6d120b2897d6bb6d569fa9a1437a1acf2186bbd1f2186b10"
+    },
+    {
+      "batch_id": "S1-0223",
+      "group": "map_names",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 2143,
+      "zh_chars": 2069,
+      "file_range": [
+        "RPG_RT.lmt.po",
+        "RPG_RT.lmt.po"
+      ],
+      "file_count": 1,
+      "sha256": "ad6c3270697f3b082e904b1c95731bee392e2d5eb2e193e088bd530983bec441"
+    },
+    {
+      "batch_id": "S1-0224",
+      "group": "map_names",
+      "item_count": 200,
+      "ref_count": 200,
+      "face_items": 0,
+      "jp_chars": 2127,
+      "zh_chars": 2064,
+      "file_range": [
+        "RPG_RT.lmt.po",
+        "RPG_RT.lmt.po"
+      ],
+      "file_count": 1,
+      "sha256": "2020eaa73ddb8c65c8deb4f70828b1c005441b18884c31835fd3928e538d2d22"
+    },
+    {
+      "batch_id": "S1-0225",
+      "group": "map_names",
+      "item_count": 44,
+      "ref_count": 44,
+      "face_items": 0,
+      "jp_chars": 505,
+      "zh_chars": 494,
+      "file_range": [
+        "RPG_RT.lmt.po",
+        "RPG_RT.lmt.po"
+      ],
+      "file_count": 1,
+      "sha256": "96b7207b82643e620a8eb5ffb9d4b2b345ad2df96424b9e1f77411e559b7d7fd"
+    }
+  ]
+}
