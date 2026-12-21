@@ -1801,64 +1801,204 @@
       "updated_at": "2026-12-21T11:45:15"
     },
     "S1-0181": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Hydrogen",
+      "unique_changed": 57,
+      "refs_changed": 57,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "cf4fd5e935ba5fdaae346dafdeeb2af1f530f6c7fb115a53bf98b183be3359b3",
+      "updated_at": "2026-12-21T11:55:01"
     },
     "S1-0182": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Hydrogen",
+      "unique_changed": 55,
+      "refs_changed": 55,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "3103829137e059b96221b66da40d56daa9f19725e13e8c18ac63e40c19500b20",
+      "updated_at": "2026-12-21T11:54:51"
     },
     "S1-0183": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Hydrogen",
+      "unique_changed": 54,
+      "refs_changed": 54,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "af5736061c9c5e6c69acc6fb008317553e6107883f061b85c3913e1e080a0089",
+      "updated_at": "2026-12-21T11:55:28"
     },
     "S1-0184": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Hydrogen",
+      "unique_changed": 35,
+      "refs_changed": 35,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "a3647d9fd9f76d1224f08bd19b6acb3ed59bebf4a704b7993a727484b5b628d0",
+      "updated_at": "2026-12-21T11:54:19"
     },
     "S1-0185": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Hydrogen",
+      "unique_changed": 42,
+      "refs_changed": 42,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "994ed40b4e285c460a5f58f7a9498a8853ccd99f46d00453809af806639c6fe2",
+      "updated_at": "2026-12-21T11:54:19"
     },
     "S1-0186": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Hydrogen",
+      "unique_changed": 6,
+      "refs_changed": 6,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "25d3c750773c2a8536751f4e79d029ae39b81e3a59b759ca47ea912aac8a31eb",
+      "updated_at": "2026-12-21T11:54:19"
     },
     "S1-0187": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Hydrogen",
+      "unique_changed": 12,
+      "refs_changed": 12,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "48b0a12fa31f31ebe81ea4aeb0a97bce5d55a1c89d06de35846c97bdf4670b74",
+      "updated_at": "2026-12-21T11:54:20"
     },
     "S1-0188": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Hydrogen",
+      "unique_changed": 20,
+      "refs_changed": 20,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "66791b263154582c027739daa67015f3ed8aedf3739f99af402d5a9cbbbcbe09",
+      "updated_at": "2026-12-21T11:54:20"
     },
     "S1-0189": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Hydrogen",
+      "unique_changed": 2,
+      "refs_changed": 2,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "3e90ac04cc58858af924112f58b4c86f2cfb2f1d86d1def903fbb9af063330bc",
+      "updated_at": "2026-12-21T11:54:20"
     },
     "S1-0190": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Hydrogen",
+      "unique_changed": 1,
+      "refs_changed": 1,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "593920f6988e2faa59edb88a295071ffa5a8eedaea9665c26416c7bf127c6b8f",
+      "updated_at": "2026-12-21T11:54:20"
     },
     "S1-0191": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Hydrogen",
+      "unique_changed": 2,
+      "refs_changed": 2,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "8bad4b418f903323afd9504db34cb9b937f6298e92a76536c9d68f2391b730c2",
+      "updated_at": "2026-12-21T11:56:18"
     },
     "S1-0192": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Hydrogen",
+      "unique_changed": 4,
+      "refs_changed": 4,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "c98a41a1b753a46a6780f0409d4f239112a50e3528a481c7ba0495d8e5b6ec73",
+      "updated_at": "2026-12-21T11:56:18"
     },
     "S1-0193": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Hydrogen",
+      "unique_changed": 1,
+      "refs_changed": 1,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "9cd330632f664015f06a581d2ba03f131c91940a437351bfd1d82d5d207c7f29",
+      "updated_at": "2026-12-21T11:56:18"
     },
     "S1-0194": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Hydrogen",
+      "unique_changed": 4,
+      "refs_changed": 4,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "56c2f0dc567f2b0b6b17164e4307ab89661958688f3ad7878cd45b09a3d4d6c6",
+      "updated_at": "2026-12-21T11:56:18"
     },
     "S1-0195": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Hydrogen",
+      "unique_changed": 3,
+      "refs_changed": 3,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "86bffe909e0efd8d29bae27dd3db02128003439e68c13e47b41a510f63195a41",
+      "updated_at": "2026-12-21T11:56:18"
     },
     "S1-0196": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Hydrogen",
+      "unique_changed": 2,
+      "refs_changed": 2,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "6304d8f88e2742c87eddeb41a5ecf39f153c4bd7a35b06b2052d7b6708fb431f",
+      "updated_at": "2026-12-21T11:56:18"
     },
     "S1-0197": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Hydrogen",
+      "unique_changed": 1,
+      "refs_changed": 1,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "8d2239ac29c511c562c77d6cac51c5f6279998099a180f2f1f266392299b41cd",
+      "updated_at": "2026-12-21T11:56:19"
     },
     "S1-0198": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Hydrogen",
+      "unique_changed": 0,
+      "refs_changed": 0,
+      "files_changed": 0,
+      "rejected_count": 0,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "updated_at": "2026-12-21T11:56:19"
     },
     "S1-0199": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Hydrogen",
+      "unique_changed": 4,
+      "refs_changed": 4,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "20ec26d7a672f231c764c9fec647fd17906ea4fb144c2657af2a06ec9e621625",
+      "updated_at": "2026-12-21T11:56:19"
     },
     "S1-0200": {
-      "status": "pending"
+      "status": "applied",
+      "model": "Gemini 4 Hydrogen",
+      "unique_changed": 15,
+      "refs_changed": 15,
+      "files_changed": 1,
+      "rejected_count": 0,
+      "patch_sha256": "747b545c6d59287866df4f2abcb914b5fb8df884863e9c84f75216ce81630cec",
+      "updated_at": "2026-12-21T11:56:19"
     },
     "S1-0201": {
       "status": "pending"

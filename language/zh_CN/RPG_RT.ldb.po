@@ -1,4 +1,4 @@
-#
+﻿#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -781,7 +781,7 @@ msgstr "素颜"
 #. ID 7
 msgctxt "skills.description"
 msgid "装備の制限なし。"
-msgstr "装备限制无。"
+msgstr "无装备限制。"
 
 #. ID 8
 msgctxt "skills.name"
@@ -863,7 +863,7 @@ msgstr "链式左轮"
 #. ID 16
 msgctxt "skills.description"
 msgid "攻撃中20%の確率で攻撃を回避　コンボ発生の機会"
-msgstr "攻击中20%概率回避攻击　连击发生机会"
+msgstr "攻击中20%概率回避攻击　可触发连击"
 
 #. ID 17
 msgctxt "skills.name"
@@ -1003,7 +1003,7 @@ msgstr "超能力者"
 #. ID 30
 msgctxt "skills.description"
 msgid "装備中の武器タイプによって成長率が変化"
-msgstr "根据装备中的武器类型成长率变化"
+msgstr "成长率随装备的武器类型变化"
 
 #. ID 31
 msgctxt "skills.name"
@@ -1023,7 +1023,7 @@ msgstr "重击"
 #. ID 32
 msgctxt "skills.description"
 msgid "魔法使用時にもクリティカル 連続攻撃が発生する"
-msgstr "使用魔法时也会发生暴击 连续攻击"
+msgstr "使用魔法时也会触发暴击与连续攻击"
 
 #. ID 33
 msgctxt "skills.name"
@@ -1154,7 +1154,7 @@ msgstr "有概率抑制药水 以太 万能药的消耗"
 #. ID 50
 msgctxt "skills.description"
 msgid "装備の制限なし"
-msgstr "装备限制无"
+msgstr "无装备限制"
 
 #. ID 51
 msgctxt "skills.name"
@@ -1923,7 +1923,7 @@ msgstr "连续魔法(3)　　OFF"
 #. ID 187
 msgctxt "skills.name"
 msgid "しらはどり(1)　　ON"
-msgstr "白刃取(1)　　ON"
+msgstr "空手夺白刃(1)　　ON"
 
 #. ID 187
 #. ID 188
@@ -1934,7 +1934,7 @@ msgstr "Lv1 以10%的概率使普通攻击无效"
 #. ID 188
 msgctxt "skills.name"
 msgid "しらはどり(1)　　OFF"
-msgstr "白刃取(1)　　OFF"
+msgstr "空手夺白刃(1)　　OFF"
 
 #. ID 189
 msgctxt "skills.name"
@@ -2051,7 +2051,7 @@ msgstr "忍耐(2)　　　　OFF"
 #. ID 205
 msgctxt "skills.name"
 msgid "底力(1) 　　　　 ON"
-msgstr "底力（1） 　　　　 ON"
+msgstr "底力(1) 　　　　 ON"
 
 #. ID 205
 #. ID 206
@@ -2062,12 +2062,12 @@ msgstr "Lv1 以1/5的概率回避战斗不能"
 #. ID 206
 msgctxt "skills.name"
 msgid "底力(1) 　　　　 OFF"
-msgstr "底力（1） 　　　　 OFF"
+msgstr "底力(1) 　　　　 OFF"
 
 #. ID 207
 msgctxt "skills.name"
 msgid "底力(2) 　　　　 ON"
-msgstr "底力（2） 　　　　 ON"
+msgstr "底力(2) 　　　　 ON"
 
 #. ID 207
 #. ID 208
@@ -2078,12 +2078,12 @@ msgstr "Lv2 以2/5的概率回避战斗不能"
 #. ID 208
 msgctxt "skills.name"
 msgid "底力(2) 　　　　 OFF"
-msgstr "底力（2） 　　　　 OFF"
+msgstr "底力(2) 　　　　 OFF"
 
 #. ID 209
 msgctxt "skills.name"
 msgid "底力(3) 　　　　 ON"
-msgstr "底力（3） 　　　　 ON"
+msgstr "底力(3) 　　　　 ON"
 
 #. ID 209
 #. ID 210
@@ -2094,7 +2094,7 @@ msgstr "Lv3 以3/5的概率回避战斗不能"
 #. ID 210
 msgctxt "skills.name"
 msgid "底力(3) 　　　　 OFF"
-msgstr "底力（3） 　　　　 OFF"
+msgstr "底力(3) 　　　　 OFF"
 
 #. ID 211
 msgctxt "skills.name"
@@ -2141,7 +2141,7 @@ msgstr "偷窃(3)　　　　OFF"
 #. ID 217
 msgctxt "skills.name"
 msgid "けいかい(1)　　　ON"
-msgstr "警戒（1）　　　ON"
+msgstr "警戒(1)　　　ON"
 
 #. ID 217
 #. ID 218
@@ -2152,12 +2152,12 @@ msgstr "Lv1 以25%的概率回避陷阱"
 #. ID 218
 msgctxt "skills.name"
 msgid "けいかい(1)　　　OFF"
-msgstr "警戒（1）　　　OFF"
+msgstr "警戒(1)　　　OFF"
 
 #. ID 219
 msgctxt "skills.name"
 msgid "けいかい(2)　　　ON"
-msgstr "警戒（2）　　　ON"
+msgstr "警戒(2)　　　ON"
 
 #. ID 219
 #. ID 220
@@ -2168,12 +2168,12 @@ msgstr "Lv2 以50%的概率回避陷阱"
 #. ID 220
 msgctxt "skills.name"
 msgid "けいかい(2)　　　OFF"
-msgstr "警戒（2）　　　OFF"
+msgstr "警戒(2)　　　OFF"
 
 #. ID 221
 msgctxt "skills.name"
 msgid "けいかい(3)　　　ON"
-msgstr "警戒（3）　　　ON"
+msgstr "警戒(3)　　　ON"
 
 #. ID 221
 #. ID 222
@@ -2184,7 +2184,7 @@ msgstr "Lv3 以75%的概率回避陷阱"
 #. ID 222
 msgctxt "skills.name"
 msgid "けいかい(3)　　　OFF"
-msgstr "警戒（3）　　　OFF"
+msgstr "警戒(3)　　　OFF"
 
 #. ID 241
 msgctxt "skills.name"
