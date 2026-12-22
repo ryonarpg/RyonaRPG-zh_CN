@@ -22,11 +22,11 @@ msgstr "能顺利完成就好了呢。"
 
 #. ID 10, Page 1, Line 3, Pos (15,10)
 msgid "体験版はイベントが足りない。"
-msgstr "体验版的活动不足。"
+msgstr "体验版的事件不够。"
 
 #. ID 11, Page 1, Line 3, Pos (17,10)
 msgid "イベント設置足りぬぅ。"
-msgstr "活动设置得不够啊。"
+msgstr "事件设置得不够啊。"
 
 #. ID 12, Page 1, Line 3, Pos (11,5)
 msgid "完成を楽しみにしています。"

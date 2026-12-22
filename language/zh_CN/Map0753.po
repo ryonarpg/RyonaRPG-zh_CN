@@ -128,7 +128,7 @@ msgid ""
 "グラドス撃破中につき、街には入れません。\n"
 "ダンジョン[ゴーグ機構基地]に入りますか？"
 msgstr ""
-"由于格拉多斯击破中，无法进入城镇。\n"
+"由于正在讨伐格拉多斯，无法进入城镇。\n"
 "要进入地下城[戈格机构基地]吗？"
 
 #. ID 9, Page 1, Line 3, Pos (5,10)
@@ -257,7 +257,7 @@ msgstr ""
 #. ID 18, Page 1, Line 18, Pos (11,1)
 #. Contains choice at line 2 (2 options)
 msgid "[フェリスの敷地]に入りますか？"
-msgstr "要进入[费利斯用地]吗？"
+msgstr "要进入[菲莉丝用地]吗？"
 
 #. ID 18, Page 2, Line 3, Pos (11,1)
 #. Contains choice at line 2 (2 options)

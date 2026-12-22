@@ -31,7 +31,7 @@ msgstr ""
 
 #. ID 66, Page 2, Line 8, Pos (88,51)
 msgid "あまりにあっけない……"
-msgstr "实在太轻易了……"
+msgstr "实在太突然了……"
 
 #. ID 124, Page 2, Line 3, Pos (137,63)
 msgid "扉は固く閉ざされている……。"
@@ -55,7 +55,7 @@ msgstr ""
 
 #. ID 127, Page 3, Line 3, Pos (131,53)
 msgid "固定されて元に戻らないようだ。"
-msgstr "似乎被固定住了，无法复位。"
+msgstr "似乎被固定住了，拨不回去了。"
 
 #. ID 130, Page 2, Line 6, Pos (84,18)
 msgid ""
@@ -295,7 +295,7 @@ msgstr "要去救\\n[\\v[6]]吗？"
 
 #. ID 145, Page 1, Line 435, Pos (126,6)
 msgid "その後、\\n[\\v[6]]の姿を見たものはいない………"
-msgstr "之后，再也没有人见过\\n[\\v[6]]的身影………"
+msgstr "那之后，再也没人见过\\n[\\v[6]]的身影………"
 
 #. ID 189, Page 3, Line 3, Pos (132,24)
 #. ID 189, Page 4, Line 3, Pos (132,24)

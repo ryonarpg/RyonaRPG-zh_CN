@@ -197,12 +197,20 @@ def check_manifest(manifest_path, out_dir, extra_check=True):
         return ['manifest not found: %s' % manifest_path], 0
     data = json.loads(manifest_path.read_text(encoding='utf-8'))
     prefix = 'Picture/Menu/'
-    files = {
-        rel[len(prefix):] if rel.startswith(prefix) else rel
-        for rel in data.get('files', [])
-    }
+    files = set()
+    missing_other = []
+    for rel in data.get('files', []):
+        if rel.startswith(prefix):
+            files.add(rel[len(prefix):])
+        elif rel.startswith(('Picture/', 'Panorama/')):
+            # The full language manifest also lists assets outside Menu.
+            if not (manifest_path.parent / rel).is_file():
+                missing_other.append(rel)
+        else:
+            # Standalone menu manifests use paths relative to out_dir.
+            files.add(rel)
     existing = set(pngs(out_dir))
-    missing = sorted(files - existing)
+    missing = sorted(files - existing) + sorted(missing_other)
     extra = sorted(existing - files) if extra_check else []
     for rel in missing[:20]:
         issues.append('manifest path missing: %s' % rel)

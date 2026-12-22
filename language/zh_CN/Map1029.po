@@ -708,7 +708,7 @@ msgid ""
 msgstr ""
 "打开\n"
 "不打开\n"
-"煽动"
+"挑衅"
 
 #. ID 73, Page 3, Line 40, Pos (61,20)
 #. ID 80, Page 3, Line 40, Pos (70,20)

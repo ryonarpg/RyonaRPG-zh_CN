@@ -32,17 +32,17 @@ msgid ""
 "止めておく"
 msgstr ""
 "试着前进\n"
-"先停下"
+"算了"
 
 #. ID 62, Page 2, Line 31, Pos (18,17)
 msgid "小柄な自分でも通り抜けるのは無理そうだ・・・"
-msgstr "就算是身材矮小的自己，似乎也无法穿过去・・・"
+msgstr "就算是身材矮小的自己，似乎也无法穿过去……"
 
 #. ID 62, Page 2, Line 36, Pos (18,17)
 msgid ""
 "たとえ子供であったとしても\n"
 "通り抜けるのは難しいだろう・・・"
-msgstr "即使是小孩，恐怕也很难穿过去吧・・・"
+msgstr "即使是小孩，恐怕也很难穿过去吧……"
 
 #. ID 63, Page 2, Line 3, Pos (40,26)
 #. Contains choice at line 2 (2 options)

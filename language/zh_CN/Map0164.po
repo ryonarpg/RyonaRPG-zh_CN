@@ -123,19 +123,19 @@ msgstr "了过来！"
 #. ChangeHeroName (Actor 102)
 msgctxt "actors.name"
 msgid "き、衣服の中"
-msgstr "然后，衣服里面"
+msgstr "过来，又往"
 
 #. ID 58, Page 2, Line 35, Pos (29,1)
 #. ChangeHeroName (Actor 103)
 msgctxt "actors.name"
 msgid "に入り込んで"
-msgstr "钻进去"
+msgstr "衣服里"
 
 #. ID 58, Page 2, Line 36, Pos (29,1)
 #. ChangeHeroName (Actor 104)
 msgctxt "actors.name"
 msgid "くる！"
-msgstr "来了！"
+msgstr "钻！"
 
 #. ID 58, Page 2, Line 39, Pos (29,1)
 #. Contains choice at line 3 (2 options)
@@ -181,13 +181,13 @@ msgstr ""
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "おっぱいを吸"
-msgstr "吃奶"
+msgstr "让它吸"
 
 #. ID 58, Page 2, Line 113, Pos (29,1)
 #. ChangeHeroName (Actor 102)
 msgctxt "actors.name"
 msgid "わせる"
-msgstr "让它吃"
+msgstr "奶"
 
 #. ID 58, Page 2, Line 114, Pos (29,1)
 #. ChangeHeroName (Actor 103)
@@ -199,13 +199,13 @@ msgstr "什么都不做"
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "このまま吸わ"
-msgstr "就这样吸"
+msgstr "就这样让它"
 
 #. ID 58, Page 2, Line 118, Pos (29,1)
 #. ChangeHeroName (Actor 102)
 msgctxt "actors.name"
 msgid "せる"
-msgstr "让它"
+msgstr "吸"
 
 #. ID 58, Page 2, Line 119, Pos (29,1)
 #. ChangeHeroName (Actor 103)
@@ -317,7 +317,7 @@ msgid ""
 "次はそっと剥がせばいいはずだ。"
 msgstr ""
 "没必要。\\!\n"
-"下次轻轻拉开就好了。"
+"下次轻轻拉开就好。"
 
 #. ID 58, Page 2, Line 381, Pos (29,1)
 msgid ""
@@ -350,8 +350,8 @@ msgid ""
 "\\>ミルクをあげる　　　x \\v[786]\n"
 "\\>そっと剥がす"
 msgstr ""
-"\\>就让它这样吸\n"
-"\\>给牛奶　　　x \\v[786]\n"
+"\\>就这样让它吸\n"
+"\\>喂牛奶　　　x \\v[786]\n"
 "\\>轻轻拉开"
 
 #. ID 58, Page 3, Line 118, Pos (29,1)
@@ -425,7 +425,7 @@ msgid ""
 "\\>何もしない"
 msgstr ""
 "\\>让它让开\n"
-"\\>给它饭吃\n"
+"\\>喂食\n"
 "\\>什么都不做"
 
 #. ID 58, Page 4, Line 42, Pos (29,1)
@@ -655,7 +655,7 @@ msgstr "依旧四处逃窜。"
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "相変わらず、"
-msgstr "依旧，"
+msgstr "依旧"
 
 #. ID 60, Page 2, Line 102, Pos (31,0)
 #. Contains choice at line 3 (2 options)
@@ -680,13 +680,13 @@ msgstr "时不时像在观察情况一样靠近过来。"
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "、様子をうか"
-msgstr "、像是在窥探"
+msgstr "像是在观察"
 
 #. ID 61, Page 2, Line 97, Pos (32,0)
 #. ChangeHeroName (Actor 102)
 msgctxt "actors.name"
 msgid "がうように"
-msgstr "一样地观察情况"
+msgstr "情况似的"
 
 #. ID 61, Page 2, Line 104, Pos (32,0)
 #. Contains choice at line 3 (2 options)

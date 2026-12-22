@@ -121,7 +121,7 @@ msgid ""
 "対戦相手　　パンジャンドラム\n"
 "対戦地形　　？？？"
 msgstr ""
-"对战对手　　潘贾德拉姆\n"
+"对战选手　　潘詹德拉姆\n"
 "对战地形　　？？？"
 
 #. ID 4, Page 1, Line 76, Pos (8,1)
@@ -277,7 +277,7 @@ msgstr "雪之微笑"
 
 #. ID 20, Page 1, Line 3, Pos (2,13)
 msgid "いなづまょぅι゛ょ"
-msgstr "闪电妖精"
+msgstr "闪电幼女"
 
 #. ID 21, Page 1, Line 3, Pos (4,14)
 msgid "イエロー・モルド"

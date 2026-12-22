@@ -34,7 +34,9 @@ msgstr "那家伙就是○梦貘人吗……"
 msgid ""
 "\n"
 "「……フヒッ」"
-msgstr "「……嘻」"
+msgstr ""
+"\n"
+"「……嘻」"
 
 #. ID 12, Page 1, Line 24, Pos (0,4)
 msgid ""
@@ -78,7 +80,7 @@ msgstr "身体怎么也无法向前迈出！"
 
 #. ID 13, Page 1, Line 27, Pos (0,6)
 msgid "フ…フヒヒ。あ…焦ったんだな……"
-msgstr "嘻…嘻嘻嘻。啊…你着急了呢……"
+msgstr "嘻…嘻嘻嘻。啊…吓死我了呢……"
 
 #. ID 13, Page 1, Line 28, Pos (0,6)
 #. ID 19, Page 1, Line 27, Pos (0,7)
@@ -155,7 +157,7 @@ msgstr ""
 
 #. ID 13, Page 1, Line 81, Pos (0,6)
 msgid "寝言を抜かせこの化け物がっ！"
-msgstr "别说梦话，你这怪物！"
+msgstr "少说梦话，你这怪物！"
 
 #. ID 13, Page 1, Line 100, Pos (0,6)
 msgid "くっ……！？"
@@ -258,11 +260,11 @@ msgstr ""
 #. ID 13, Page 1, Line 252, Pos (0,6)
 #. ID 19, Page 1, Line 187, Pos (0,7)
 msgid "えっ？まっ………"
-msgstr "诶？等、………"
+msgstr "诶？等………"
 
 #. ID 19, Page 1, Line 26, Pos (0,7)
 msgid "フ…フヒヒ。焦ったんだな……"
-msgstr "呵…呵呵呵。着急了吧……"
+msgstr "嘻…嘻嘻嘻。吓了我一跳……"
 
 #. ID 19, Page 1, Line 42, Pos (0,7)
 msgid ""
@@ -360,7 +362,7 @@ msgid ""
 "きっとそれがいい。そうしましょう。"
 msgstr ""
 "嗯。\n"
-"那样一定好。就这么办吧。"
+"那样最好不过了。就这么办吧。"
 
 #. ID 20, Page 1, Line 10, Pos (0,8)
 msgid "（ふうん？なにかやろうとしてるわね？）"

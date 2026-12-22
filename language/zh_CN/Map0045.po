@@ -27,7 +27,7 @@ msgstr "用蓄力攻击可以破坏更大范围的岩石。"
 #. ID 18, Page 2, Line 3, Pos (9,6)
 #. ID 18, Page 3, Line 3, Pos (9,6)
 msgid "返事が無い。ただの屍のようだ。"
-msgstr "没有回应。简直就像一具尸体。"
+msgstr "没有回应。似乎只是具尸体。"
 
 #. ID 18, Page 2, Line 4, Pos (9,6)
 #. ID 18, Page 3, Line 4, Pos (9,6)
@@ -51,7 +51,7 @@ msgid ""
 "　シナリオテキストも絶賛募集中！！\n"
 "　詳細はhttp://www13.atwiki.jp/ryonarpgまで』"
 msgstr ""
-"『半身像、活动插图、陷阱用切入图和\n"
+"『半身像、事件插图、陷阱用切入图和\n"
 "　剧情文本也正在火热募集中！！\n"
 "　详情请参见http://www13.atwiki.jp/ryonarpg』"
 

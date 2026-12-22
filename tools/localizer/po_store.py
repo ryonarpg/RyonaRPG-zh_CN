@@ -159,7 +159,8 @@ def rebuild_index():
         total = 0
         for path in po_files():
             fn = os.path.basename(path)
-            text = open(path, encoding='utf-8-sig', errors='replace').read()
+            with open(path, encoding='utf-8-sig', errors='replace') as f:
+                text = f.read()
             entries, _ = parse_entries(text)
             rows = []
             for e in entries:
@@ -459,9 +460,16 @@ def get_entry(file_name, block):
         con.close()
 
 
+def detect_po_encoding(path):
+    with open(path, 'rb') as f:
+        return 'utf-8-sig' if f.read(3) == b'\xef\xbb\xbf' else 'utf-8'
+
+
 def save_entry(file_name, block, new_msgstr):
     path = safe_file_path(file_name)
-    old_text = open(path, encoding='utf-8-sig', errors='replace').read()
+    encoding = detect_po_encoding(path)
+    with open(path, encoding='utf-8-sig', errors='replace') as f:
+        old_text = f.read()
     entries, parts = parse_entries(old_text)
     target = next((e for e in entries if e['seq'] == int(block)), None)
     if target is None:
@@ -480,7 +488,7 @@ def save_entry(file_name, block, new_msgstr):
         raise ValueError('msgstr block not found')
     chunk = chunk[:m.start()] + format_msgstr(new_msgstr.split('\n')) + chunk[m.end():]
     parts[target['part_index']] = chunk
-    with open(path, 'w', encoding='utf-8-sig', newline='\n') as f:
+    with open(path, 'w', encoding=encoding, newline='\n') as f:
         f.write(''.join(parts))
 
     con = connect()
