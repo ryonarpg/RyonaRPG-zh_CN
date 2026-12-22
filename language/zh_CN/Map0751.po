@@ -76,7 +76,7 @@ msgid ""
 "　\\v[257]コインを獲得！"
 msgstr ""
 "\\$\\>＊\\n[101]命中！\\<\n"
-"　\\v[257]获得硬币！"
+"　获得\\v[257]枚硬币！"
 
 #. ID 2, Page 4, Line 151, Pos (0,0)
 #. ChangeHeroName (Actor 101)

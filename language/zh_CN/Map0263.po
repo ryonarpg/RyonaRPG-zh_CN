@@ -130,7 +130,7 @@ msgstr "……。"
 
 #. ID 41, Page 4, Line 6, Pos (15,20)
 msgid "……、ここで彼女に一撃加えられれば……！"
-msgstr "……、如果在这里能给她一击的话……！"
+msgstr "……如果在这里能给她一击的话……！"
 
 #. ID 41, Page 4, Line 7, Pos (15,20)
 #. Contains choice at line 2 (2 options)

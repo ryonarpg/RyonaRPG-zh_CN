@@ -46,7 +46,7 @@ msgstr "附近某处好像发出了声音……"
 #. ID 61, Page 3, Line 3, Pos (55,28)
 #. ID 98, Page 3, Line 3, Pos (79,52)
 msgid "固定されて元に戻らないようだ。"
-msgstr "似乎被固定住了，无法复位。"
+msgstr "似乎被固定住了，拨不回去了。"
 
 #. ID 75, Page 2, Line 7, Pos (57,18)
 msgid "たいしたことないものを手に入れた。"

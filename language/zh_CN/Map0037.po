@@ -98,7 +98,7 @@ msgstr ""
 
 #. ID 4, Page 2, Line 20, Pos (18,11)
 msgid "所持金が足りないようですね。"
-msgstr "所持金钱好像不够呢。"
+msgstr "您手头的钱好像不够呢。"
 
 #. ID 5, Page 1, Line 4, Pos (17,3)
 #. Contains choice at line 2 (2 options)

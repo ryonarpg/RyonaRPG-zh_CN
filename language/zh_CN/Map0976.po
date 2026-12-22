@@ -18,8 +18,8 @@ msgid ""
 "鍵穴なども見当たらないようだ……。\n"
 "どこか近くにレバーやスイッチはないだろうか?"
 msgstr ""
-"门紧紧关闭着……也找不到钥匙孔之类……\n"
-"附近有没有杠杆或开关呢？"
+"门紧锁着……好像也找不到钥匙孔……\n"
+"附近有没有拉杆或开关呢？"
 
 #. ID 39, Page 2, Line 3, Pos (10,22)
 #. Contains choice at line 2 (2 options)
@@ -32,7 +32,7 @@ msgstr ""
 #. ID 107, Page 2, Line 9, Pos (8,78)
 #. Contains choice at line 2 (2 options)
 msgid "レバーを見つけた。操作しますか?"
-msgstr "发现了杠杆。要操作吗？"
+msgstr "发现了拉杆。要操作吗？"
 
 #. ID 39, Page 2, Line 4, Pos (10,22)
 #. Choice (2 options, embedded in a message)
@@ -57,7 +57,7 @@ msgstr ""
 #. ID 90, Page 3, Line 3, Pos (41,66)
 #. ID 107, Page 3, Line 3, Pos (8,78)
 msgid "固定されて元に戻らないようだ。"
-msgstr "似乎被固定住了，回不去。"
+msgstr "似乎被固定住了，拨不回去了。"
 
 #. ID 86, Page 2, Line 4, Pos (12,74)
 msgid ""
@@ -65,8 +65,8 @@ msgid ""
 "やはり鍵穴なども見当たらないようだ……。\n"
 "どこか近くにレバーやスイッチはないだろうか?"
 msgstr ""
-"这扇门也紧紧关闭着……果然也找不到钥匙孔之类……\n"
-"附近有没有杠杆或开关呢？"
+"这扇门也紧锁着……果然还是找不到钥匙孔……\n"
+"附近有没有拉杆或开关呢？"
 
 #. ID 86, Page 2, Line 9, Pos (12,74)
 msgid "扉は固く閉ざされている……。"
@@ -76,7 +76,7 @@ msgstr "门紧紧关闭着……。"
 msgid ""
 "この身体では\n"
 "レバーを動かすことは不可能だ……。"
-msgstr "以这具身体无法扳动杠杆……。"
+msgstr "以这具身体无法扳动拉杆……。"
 
 #. ID 112, Page 2, Line 4, Pos (9,76)
 msgid ""

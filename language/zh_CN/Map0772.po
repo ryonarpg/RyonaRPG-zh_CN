@@ -16,16 +16,18 @@ msgstr ""
 msgid ""
 "おめでとうございます！\n"
 "\\v[260]コインを獲得です！！"
-msgstr "恭喜您！\\v[260]获得硬币！！"
+msgstr ""
+"恭喜您！\n"
+"获得了\\v[260]枚硬币！！"
 
 #. ID 1, Page 1, Line 129, Pos (0,0)
 #. ID 1, Page 1, Line 135, Pos (0,0)
 msgid "\\v[260]コインを獲得！！"
-msgstr "\\v[260]获得硬币！！"
+msgstr "获得了\\v[260]枚硬币！！"
 
 #. ID 1, Page 1, Line 140, Pos (0,0)
 msgid "\\v[260]コインを獲得！"
-msgstr "\\v[260]获得硬币！"
+msgstr "获得了\\v[260]枚硬币！"
 
 #. ID 1, Page 1, Line 161, Pos (0,0)
 #. Contains choice at line 2 (2 options)

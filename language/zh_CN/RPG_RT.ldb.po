@@ -781,7 +781,7 @@ msgstr "素颜"
 #. ID 7
 msgctxt "skills.description"
 msgid "装備の制限なし。"
-msgstr "装备限制无。"
+msgstr "无装备限制。"
 
 #. ID 8
 msgctxt "skills.name"
@@ -863,7 +863,7 @@ msgstr "链式左轮"
 #. ID 16
 msgctxt "skills.description"
 msgid "攻撃中20%の確率で攻撃を回避　コンボ発生の機会"
-msgstr "攻击中20%概率回避攻击　连击发生机会"
+msgstr "攻击时有20%概率闪避敌人的攻击，有机会连击"
 
 #. ID 17
 msgctxt "skills.name"
@@ -1003,7 +1003,7 @@ msgstr "超能力者"
 #. ID 30
 msgctxt "skills.description"
 msgid "装備中の武器タイプによって成長率が変化"
-msgstr "根据装备中的武器类型成长率变化"
+msgstr "成长率随装备的武器类型变化"
 
 #. ID 31
 msgctxt "skills.name"
@@ -1023,7 +1023,7 @@ msgstr "重击"
 #. ID 32
 msgctxt "skills.description"
 msgid "魔法使用時にもクリティカル 連続攻撃が発生する"
-msgstr "使用魔法时也会发生暴击 连续攻击"
+msgstr "使用魔法时也会触发暴击与连续攻击"
 
 #. ID 33
 msgctxt "skills.name"
@@ -1154,7 +1154,7 @@ msgstr "有概率抑制药水 以太 万能药的消耗"
 #. ID 50
 msgctxt "skills.description"
 msgid "装備の制限なし"
-msgstr "装备限制无"
+msgstr "无装备限制"
 
 #. ID 51
 msgctxt "skills.name"
@@ -1923,7 +1923,7 @@ msgstr "连续魔法(3)　　OFF"
 #. ID 187
 msgctxt "skills.name"
 msgid "しらはどり(1)　　ON"
-msgstr "白刃取(1)　　ON"
+msgstr "空手夺白刃(1)　　ON"
 
 #. ID 187
 #. ID 188
@@ -1934,7 +1934,7 @@ msgstr "Lv1 以10%的概率使普通攻击无效"
 #. ID 188
 msgctxt "skills.name"
 msgid "しらはどり(1)　　OFF"
-msgstr "白刃取(1)　　OFF"
+msgstr "空手夺白刃(1)　　OFF"
 
 #. ID 189
 msgctxt "skills.name"
@@ -2051,7 +2051,7 @@ msgstr "忍耐(2)　　　　OFF"
 #. ID 205
 msgctxt "skills.name"
 msgid "底力(1) 　　　　 ON"
-msgstr "底力（1） 　　　　 ON"
+msgstr "底力(1) 　　　　 ON"
 
 #. ID 205
 #. ID 206
@@ -2062,12 +2062,12 @@ msgstr "Lv1 以1/5的概率回避战斗不能"
 #. ID 206
 msgctxt "skills.name"
 msgid "底力(1) 　　　　 OFF"
-msgstr "底力（1） 　　　　 OFF"
+msgstr "底力(1) 　　　　 OFF"
 
 #. ID 207
 msgctxt "skills.name"
 msgid "底力(2) 　　　　 ON"
-msgstr "底力（2） 　　　　 ON"
+msgstr "底力(2) 　　　　 ON"
 
 #. ID 207
 #. ID 208
@@ -2078,12 +2078,12 @@ msgstr "Lv2 以2/5的概率回避战斗不能"
 #. ID 208
 msgctxt "skills.name"
 msgid "底力(2) 　　　　 OFF"
-msgstr "底力（2） 　　　　 OFF"
+msgstr "底力(2) 　　　　 OFF"
 
 #. ID 209
 msgctxt "skills.name"
 msgid "底力(3) 　　　　 ON"
-msgstr "底力（3） 　　　　 ON"
+msgstr "底力(3) 　　　　 ON"
 
 #. ID 209
 #. ID 210
@@ -2094,7 +2094,7 @@ msgstr "Lv3 以3/5的概率回避战斗不能"
 #. ID 210
 msgctxt "skills.name"
 msgid "底力(3) 　　　　 OFF"
-msgstr "底力（3） 　　　　 OFF"
+msgstr "底力(3) 　　　　 OFF"
 
 #. ID 211
 msgctxt "skills.name"
@@ -2141,7 +2141,7 @@ msgstr "偷窃(3)　　　　OFF"
 #. ID 217
 msgctxt "skills.name"
 msgid "けいかい(1)　　　ON"
-msgstr "警戒（1）　　　ON"
+msgstr "警戒(1)　　　ON"
 
 #. ID 217
 #. ID 218
@@ -2152,12 +2152,12 @@ msgstr "Lv1 以25%的概率回避陷阱"
 #. ID 218
 msgctxt "skills.name"
 msgid "けいかい(1)　　　OFF"
-msgstr "警戒（1）　　　OFF"
+msgstr "警戒(1)　　　OFF"
 
 #. ID 219
 msgctxt "skills.name"
 msgid "けいかい(2)　　　ON"
-msgstr "警戒（2）　　　ON"
+msgstr "警戒(2)　　　ON"
 
 #. ID 219
 #. ID 220
@@ -2168,12 +2168,12 @@ msgstr "Lv2 以50%的概率回避陷阱"
 #. ID 220
 msgctxt "skills.name"
 msgid "けいかい(2)　　　OFF"
-msgstr "警戒（2）　　　OFF"
+msgstr "警戒(2)　　　OFF"
 
 #. ID 221
 msgctxt "skills.name"
 msgid "けいかい(3)　　　ON"
-msgstr "警戒（3）　　　ON"
+msgstr "警戒(3)　　　ON"
 
 #. ID 221
 #. ID 222
@@ -2184,7 +2184,7 @@ msgstr "Lv3 以75%的概率回避陷阱"
 #. ID 222
 msgctxt "skills.name"
 msgid "けいかい(3)　　　OFF"
-msgstr "警戒（3）　　　OFF"
+msgstr "警戒(3)　　　OFF"
 
 #. ID 241
 msgctxt "skills.name"
@@ -2557,7 +2557,7 @@ msgstr "$A史莱姆扩散"
 #. ID 318
 msgctxt "skills.description"
 msgid "[通]粘液で敵の攻撃力を下げ、盲目にする。(消費MP:8)"
-msgstr "[通]用黏液降低敌人的攻击力，并使其失明。(消耗MP:8)"
+msgstr "[通]用黏液降低敌人攻击力并使其失明。(消耗MP:8)"
 
 #. ID 319
 msgctxt "skills.name"
@@ -3727,7 +3727,7 @@ msgstr "(胸)性奴的贞操带"
 #. ID 637
 msgctxt "skills.description"
 msgid "上半身の一生の快楽すべてを主人に捧げた証拠"
-msgstr "将上半身一生所有的快乐全部奉献给主人的证明"
+msgstr "将上半身一生的所有快感献给主人的证明"
 
 #. ID 638
 msgctxt "skills.name"
@@ -4294,7 +4294,7 @@ msgstr "太阳剑"
 #. ID 48
 msgctxt "items.description"
 msgid "[大剣]太陽の力を宿した輝く大剣。 聖,魔除,明星,○暗"
-msgstr "[大剑]宿有太阳之力的闪耀大剑。 圣，驱魔，明星，○暗"
+msgstr "[大剑]蕴含太阳之力的闪耀大剑。圣,驱魔,明星,○暗"
 
 #. ID 49
 msgctxt "items.name"
@@ -4469,7 +4469,7 @@ msgstr "[枪]兼具枪与斧特征的枪。"
 #. ID 66
 msgctxt "items.name"
 msgid "アラケスの魔槍"
-msgstr "阿拉克魔枪"
+msgstr "阿拉克斯魔枪"
 
 #. ID 66
 msgctxt "items.description"
@@ -4704,7 +4704,7 @@ msgstr "平民"
 #. ID 89
 msgctxt "items.description"
 msgid "[盾][超重]あらゆる攻撃を20%で無効化。(攻撃中無効）"
-msgstr "[盾][超重]以20%概率使所有攻击无效化。(攻击中无效）"
+msgstr "[盾][超重]有20%概率抵消任何攻击。攻击时不生效"
 
 #. ID 90
 msgctxt "items.name"
@@ -5184,7 +5184,7 @@ msgstr "平底布鞋。旋风脚强化"
 #. ID 138
 msgctxt "items.name"
 msgid "はぐれメダル"
-msgstr "离散金属"
+msgstr "离散奖章"
 
 #. ID 138
 msgctxt "items.description"
@@ -5359,7 +5359,7 @@ msgstr "保护"
 #. ID 155
 msgctxt "items.description"
 msgid "[補]物理ダメージを1/2に減少させる。(MP:最低5-5%)"
-msgstr "[補]使物理伤害减半。(MP:最低5-5%)"
+msgstr "[补]使物理伤害减半。(MP:最低5-5%)"
 
 #. ID 156
 msgctxt "items.name"
@@ -5369,7 +5369,7 @@ msgstr "魔法护盾"
 #. ID 156
 msgctxt "items.description"
 msgid "[補]魔法ダメージを1/2に減少させる。(MP:最低5-5%)"
-msgstr "[補]使魔法伤害减半。(MP:最低5-5%)"
+msgstr "[补]使魔法伤害减半。(MP:最低5-5%)"
 
 #. ID 157
 msgctxt "items.name"
@@ -5379,7 +5379,7 @@ msgstr "加速"
 #. ID 157
 msgctxt "items.description"
 msgid "[補]移動速度が上がる補助魔法。(MP:最低5-5%)"
-msgstr "[補]提高移动速度的辅助魔法。(MP:最低5-5%)"
+msgstr "[补]提高移动速度的辅助魔法。(MP:最低5-5%)"
 
 #. ID 158
 msgctxt "items.name"
@@ -5389,7 +5389,7 @@ msgstr "再生"
 #. ID 158
 msgctxt "items.description"
 msgid "[補]HPが徐々に回復する補助魔法。(MP:1)"
-msgstr "[補]使HP逐渐恢复的辅助魔法。(MP:1)"
+msgstr "[补]使HP逐渐恢复的辅助魔法。(MP:1)"
 
 #. ID 159
 msgctxt "items.name"
@@ -5399,7 +5399,7 @@ msgstr "快速"
 #. ID 159
 msgctxt "items.description"
 msgid "[補]溜め速度が向上する。(MP:10%)"
-msgstr "[補]蓄力速度提升。(MP:10%)"
+msgstr "[补]蓄力速度提升。(MP:10%)"
 
 #. ID 160
 msgctxt "items.name"
@@ -5809,7 +5809,7 @@ msgstr "自用蘑菇"
 #. ID 200
 msgctxt "items.description"
 msgid "[回復]じぶんでがんばって？？？状態をなおす。"
-msgstr "[回复]靠自己努力？？？来治好状态。"
+msgstr "[回复]靠自己的努力解除？？？状态。"
 
 #. ID 201
 msgctxt "items.name"
@@ -5961,7 +5961,7 @@ msgstr "火焰"
 #. ID 218
 msgctxt "items.description"
 msgid "[通]画面上の敵全てに火炎属性ダメージ（消費MP:40）"
-msgstr "[通]对画面上所有敌人造成火炎属性伤害(消耗MP:40)"
+msgstr "[通]对画面内所有敌人造成火炎属性伤害(消耗MP:40)"
 
 #. ID 219
 msgctxt "items.name"
@@ -5971,7 +5971,7 @@ msgstr "冷气"
 #. ID 219
 msgctxt "items.description"
 msgid "[通]画面上の敵全てに冷気属性ダメージ（消費MP:40）"
-msgstr "[通]对画面上所有敌人造成冷气属性伤害(消耗MP:40)"
+msgstr "[通]对画面内所有敌人造成冷气属性伤害(消耗MP:40)"
 
 #. ID 220
 msgctxt "items.name"
@@ -6081,7 +6081,7 @@ msgstr "百合花束"
 #. ID 230
 msgctxt "items.description"
 msgid "ノンケでも食っちまえるようになる魔法の花束"
-msgstr "让连直男也能吃掉的魔法花束"
+msgstr "有了这束魔法百合，连异性恋也能勾搭上。"
 
 #. ID 231
 msgctxt "items.name"
@@ -6404,7 +6404,7 @@ msgstr "狂暴"
 #. ID 264
 msgctxt "items.description"
 msgid "[通]15秒間HP･ATK･速度が2倍になる終了後疲労(MP:15%)"
-msgstr "[通]15秒内HP･ATK･速度变为2倍，结束后疲劳(MP:15%)"
+msgstr "[通]HP、ATK和速度翻倍15秒，结束后疲劳(MP:15%)"
 
 #. ID 265
 msgctxt "items.name"
@@ -6495,7 +6495,7 @@ msgstr "律令死亡"
 #. ID 273
 msgctxt "items.description"
 msgid "[通]HP130以下の生命を持った敵を殺す。(消費MP:44)"
-msgstr "[通]杀死HP130以下的敌人。(消耗MP:44)"
+msgstr "[通]杀死HP不超过130的活体敌人。(消耗MP:44)"
 
 #. ID 274
 msgctxt "items.name"
@@ -6515,7 +6515,7 @@ msgstr "排斥"
 #. ID 275
 msgctxt "items.description"
 msgid "[通]１０秒間敵を消滅させる。(消費MP:50%)"
-msgstr "[通]10秒内使敌人消灭。(消耗MP:50%)"
+msgstr "[通]10秒内使敌人消失。(消耗MP:50%)"
 
 #. ID 276
 msgctxt "items.name"
@@ -6846,7 +6846,7 @@ msgstr "战争之躯"
 #. ID 309
 msgctxt "items.description"
 msgid "[補]プロテス 武器Dm+50% 被Dm-20 移動速度減(MP:30)"
-msgstr "[補]保护 武器Dm+50% 被Dm-20 移动速度降低(MP:30)"
+msgstr "[补]保护 武器伤害+50% 受伤害-20 移速降低(MP:30)"
 
 #. ID 310
 msgctxt "items.name"
@@ -6906,7 +6906,7 @@ msgstr "护身咒"
 #. ID 315
 msgctxt "items.description"
 msgid "[補]アイテム出現率２倍(MP:2)"
-msgstr "[補]道具出现率2倍(MP:2)"
+msgstr "[补]道具出现率翻倍(MP:2)"
 
 #. ID 316
 msgctxt "items.name"
@@ -6936,7 +6936,7 @@ msgstr "命运回旋"
 #. ID 318
 msgctxt "items.description"
 msgid "[補]乱数の結果が常に最良の数値となる(MP:33%)"
-msgstr "[補]随机数的结果始终为最佳数值(MP:33%)"
+msgstr "[补]随机结果始终取最优值(MP:33%)"
 
 #. ID 319
 msgctxt "items.name"
@@ -6966,7 +6966,7 @@ msgstr "龙鳞"
 #. ID 321
 msgctxt "items.description"
 msgid "[補]プロテス＋シェル＋レジストエレメンツ(MP:30%)"
-msgstr "[補]保护＋魔法护盾＋元素抗性(MP:30%)"
+msgstr "[补]保护＋魔法护盾＋元素抗性(MP:30%)"
 
 #. ID 322
 msgctxt "items.name"
@@ -6976,7 +6976,7 @@ msgstr "C领域"
 #. ID 322
 msgctxt "items.description"
 msgid "[補]倒した敵の能力値を一時的に奪う。(MP:10%)"
-msgstr "[補]暂时夺取被击败敌人的能力值。(MP:10%)"
+msgstr "[补]暂时夺取被击败敌人的能力值。(MP:10%)"
 
 #. ID 323
 msgctxt "items.name"
@@ -7026,7 +7026,7 @@ msgstr "特拉玛纳"
 #. ID 327
 msgctxt "items.description"
 msgid "[補]ダメージ床を無効化する。(MP:4)"
-msgstr "[補]使伤害地板无效化。(MP:4)"
+msgstr "[补]免疫地板伤害。(MP:4)"
 
 #. ID 328
 msgctxt "items.name"
@@ -7036,7 +7036,7 @@ msgstr "D锚"
 #. ID 328
 msgctxt "items.description"
 msgid "[補]テレポートを阻害する。"
-msgstr "[補]阻碍传送。"
+msgstr "[补]阻碍传送。"
 
 #. ID 329
 msgctxt "items.name"
@@ -7096,7 +7096,7 @@ msgstr "逆转击"
 #. ID 334
 msgctxt "items.description"
 msgid "武器攻撃の威力が現ＨＰに半比例して増加。"
-msgstr "武器攻击的威力随当前HP成半比例增加。"
+msgstr "HP低于一半时，剩余HP越少，武器攻击越强。"
 
 #. ID 335
 msgctxt "items.name"
@@ -7156,7 +7156,7 @@ msgstr "无明剑"
 #. ID 340
 msgctxt "items.description"
 msgid "暗闇状態時、武器攻撃のダメージが４．７倍になる。"
-msgstr "处于黑暗状态时，武器攻击的伤害变为4．7倍。"
+msgstr "处于黑暗状态时，武器攻击的伤害变为4.7倍。"
 
 #. ID 341
 msgctxt "items.name"
@@ -7241,7 +7241,7 @@ msgstr "隶姬手枷"
 #. ID 349
 msgctxt "items.description"
 msgid "[格闘]着用者の手首を戒める頑丈な枷。"
-msgstr "[格闘]束缚佩戴者手腕的坚固枷锁。"
+msgstr "[格斗]束缚佩戴者手腕的坚固枷锁。"
 
 #. ID 350
 msgctxt "items.name"
@@ -7261,7 +7261,7 @@ msgstr "魔术师戒指"
 #. ID 351
 msgctxt "items.description"
 msgid "[格闘]MPを消費して魔法の弾丸を発射する指輪。"
-msgstr "[格闘]消耗MP发射魔法弹丸的戒指。"
+msgstr "[格斗]消耗MP发射魔法弹丸的戒指。"
 
 #. ID 352
 msgctxt "items.name"
@@ -7299,7 +7299,7 @@ msgstr "十全大魔液"
 #. ID 356
 msgctxt "items.description"
 msgid "使用者のHPを恒久的に増加(消費)"
-msgstr "永久增加使用者的HP(消费)"
+msgstr "永久增加使用者的最大HP(消耗)"
 
 #. ID 357
 msgctxt "items.name"
@@ -7309,7 +7309,7 @@ msgstr "魔法之源"
 #. ID 357
 msgctxt "items.description"
 msgid "使用者のMPを恒久的に増加(消費)"
-msgstr "永久增加使用者的MP(消费)"
+msgstr "永久增加使用者的最大MP(消耗)"
 
 #. ID 358
 msgctxt "items.name"
@@ -7458,7 +7458,7 @@ msgstr "火焰铁屐"
 #. ID 372
 msgctxt "items.description"
 msgid "[格闘][重]男を磨く為の由緒正しい履き物。女も磨ける"
-msgstr "[格斗][重]为锻炼男人而由来正统的鞋履。女人也能锻炼"
+msgstr "[格斗][重]磨炼男子气概的传统鞋履。女人也能练"
 
 #. ID 373
 msgctxt "items.name"
@@ -7493,7 +7493,7 @@ msgstr "[格斗]由变幻自如的物质制成的小手。以弱点属性攻击"
 #. ID 376
 msgctxt "items.name"
 msgid "シルバータスク"
-msgstr "银之任务"
+msgstr "白银獠牙"
 
 #. ID 376
 msgctxt "items.description"
@@ -7768,7 +7768,7 @@ msgstr "未雨绸缪之杖"
 #. ID 405
 msgctxt "items.description"
 msgid "[杖]気絶しても一度だけ生き返ることができる。"
-msgstr "[杖]即使昏厥也能仅一次复活。"
+msgstr "[杖]即使昏厥也能复活一次。"
 
 #. ID 406
 msgctxt "items.name"
@@ -7888,7 +7888,7 @@ msgstr "愤怒之杖"
 #. ID 417
 msgctxt "items.description"
 msgid "[杖]ｴﾚﾒﾝﾄへの防御と引き換えに大魔力を与える杖"
-msgstr "[杖]以对元素防御为代价，赋予强大魔力的杖"
+msgstr "[杖]以牺牲元素防御为代价，赋予强大魔力的杖"
 
 #. ID 418
 msgctxt "items.description"
@@ -8301,7 +8301,7 @@ msgstr "究极超级剑"
 #. ID 460
 msgctxt "items.description"
 msgid "[剣]剣の２倍の攻撃力を持つ剣の２倍の攻撃力を持つ剣"
-msgstr "[剑]拥有剑的两倍攻击力的剑拥有剑的两倍攻击力的剑"
+msgstr "[剑]攻击力是「攻击力为普通剑2倍的剑」的2倍"
 
 #. ID 461
 msgctxt "items.name"
@@ -8801,7 +8801,7 @@ msgstr "魔法剑"
 #. ID 510
 msgctxt "items.description"
 msgid "[大剣]予め付加した魔法を発動することができる大剣"
-msgstr "[大剑]能够发动预先附加魔法的的大剑"
+msgstr "[大剑]能够发动预先附加魔法的大剑"
 
 #. ID 511
 msgctxt "items.name"
@@ -9259,7 +9259,7 @@ msgstr "双枪"
 #. ID 557
 msgctxt "items.description"
 msgid "[槍]石突にもう一本の刃が装着された槍。HIT+1"
-msgstr "[枪]在石突上又安装了一把刃的枪。HIT+1"
+msgstr "[枪]枪尾也装有刀刃的双头枪。HIT+1"
 
 #. ID 558
 msgctxt "items.name"
@@ -9459,7 +9459,7 @@ msgstr "[弓]能发射魔法火球的特殊弓。无需弹药"
 #. ID 578
 msgctxt "items.name"
 msgid "タコスミランチャー"
-msgstr "塔可发射器"
+msgstr "章鱼墨发射器"
 
 #. ID 578
 msgctxt "items.description"
@@ -9594,7 +9594,7 @@ msgstr "重型铠甲"
 #. ID 591
 msgctxt "items.description"
 msgid "全身を絶対領域以外完璧に保護する重厚な鎧。超重"
-msgstr "完美保护全身除绝对领域以外的厚重铠甲。超重"
+msgstr "厚重的铠甲，除了绝对领域，全身防护严密。超重"
 
 #. ID 592
 msgctxt "items.name"
@@ -9769,7 +9769,7 @@ msgstr "减轻物理攻击33%。超重 (攻击动作中无效)"
 #. ID 609
 msgctxt "items.name"
 msgid "ブレードゾウジルシ´"
-msgstr "刀刃圆盘´"
+msgstr "刀刃象印´"
 
 #. ID 609
 msgctxt "items.description"
@@ -10009,7 +10009,7 @@ msgstr "冲击抑制"
 #. ID 634
 msgctxt "items.description"
 msgid "吹き飛びを防止する魔法の服。　　　　　　　　防転Ｋ"
-msgstr "防止被击飞的魔法服装。　　　　　　　　防転K"
+msgstr "防止被击飞的魔法服装。　　　　　　　　防倒K"
 
 #. ID 635
 msgctxt "items.name"
@@ -10034,7 +10034,7 @@ msgstr "具有高性吸引力的铠甲。"
 #. ID 637
 msgctxt "items.name"
 msgid "すけーるアーマー"
-msgstr "鳞装铠甲"
+msgstr "透视鳞甲"
 
 #. ID 637
 msgctxt "items.description"
@@ -10394,7 +10394,7 @@ msgstr "将女神头发编入其中织成的美丽斗篷。"
 #. ID 673
 msgctxt "items.name"
 msgid "ディスプレイサローブ"
-msgstr "展示长袍"
+msgstr "移位长袍"
 
 #. ID 673
 msgctxt "items.description"
@@ -10519,7 +10519,7 @@ msgstr "神乐舞衣"
 #. ID 685
 msgctxt "items.description"
 msgid "東方の舞踏で用いられる衣服。　　　　　　 ○呪,防黙"
-msgstr "东方舞蹈中使用的衣服。　　　　　　 ○咒，防沉默"
+msgstr "东方舞蹈中使用的服装。　　　　　　 ○咒，防沉默"
 
 #. ID 686
 msgctxt "items.name"
@@ -11134,7 +11134,7 @@ msgstr "头环"
 #. ID 754
 msgctxt "items.description"
 msgid "魔力を高める術師用の額飾り。　　　　　 抗黙怖凍？8"
-msgstr "提高魔力的术师用额饰。　　　　　 抗默怖冻？8"
+msgstr "提高魔力的术师用额饰。　　　　　　　 抗默怖冻？8"
 
 #. ID 755
 msgctxt "items.name"
@@ -11349,7 +11349,7 @@ msgstr "提升自然回复力的饰品。水耐性，治愈2"
 #. ID 776
 msgctxt "items.name"
 msgid "メロウリング"
-msgstr "柔美戒指"
+msgstr "梅洛戒指"
 
 #. ID 776
 msgctxt "items.description"
@@ -11504,7 +11504,7 @@ msgstr "水之披肩"
 #. ID 791
 msgctxt "items.description"
 msgid "水の精霊の力を宿した薄布。炎を退ける。"
-msgstr "寄宿水精灵之力的薄布。可退散火焰。"
+msgstr "寄宿水精灵之力的薄布。可抵御火焰。"
 
 #. ID 792
 msgctxt "items.name"
@@ -11524,7 +11524,7 @@ msgstr "银勋章"
 #. ID 793
 msgctxt "items.description"
 msgid "銀製のメダル。魔除けの効果がある。"
-msgstr "银制奖章。具有驱魔效果。"
+msgstr "银制勋章。具有驱魔效果。"
 
 #. ID 794
 msgctxt "items.name"
@@ -11554,7 +11554,7 @@ msgstr "山羊玩偶"
 #. ID 796
 msgctxt "items.description"
 msgid "装備していると、死亡時に一度だけ復活できる。"
-msgstr "装备后，死亡时可仅复活一次。"
+msgstr "装备后，死亡时仅可复活一次。"
 
 #. ID 797
 msgctxt "items.name"
@@ -11664,7 +11664,7 @@ msgstr "青铜勋章"
 #. ID 807
 msgctxt "items.description"
 msgid "青銅製のメダル。特に効果はない。"
-msgstr "青铜制奖章。没有特别效果。"
+msgstr "青铜制勋章。没有特别效果。"
 
 #. ID 808
 #. ID 860
@@ -11895,7 +11895,7 @@ msgstr "莉可花发饰"
 #. ID 830
 msgctxt "items.description"
 msgid "着用者を一度だけ危険から守ってくれる。"
-msgstr "仅一次保护佩戴者免受危险。"
+msgstr "能帮佩戴者化解一次危机。"
 
 #. ID 831
 msgctxt "items.name"
@@ -11966,7 +11966,7 @@ msgstr "脏鞋"
 #. ID 838
 msgctxt "items.name"
 msgid "でばっくつーるあるは"
-msgstr "调试工具Alpha"
+msgstr "调试工具阿尔法"
 
 #. ID 838
 msgctxt "items.description"
@@ -11976,7 +11976,7 @@ msgstr "敌人必定会掉落物品哦！"
 #. ID 839
 msgctxt "items.name"
 msgid "でばっくつーるべーた"
-msgstr "调试工具测试版"
+msgstr "调试工具贝塔"
 
 #. ID 839
 msgctxt "items.description"
@@ -11996,7 +11996,7 @@ msgstr "卑鄙！卑鄙！"
 #. ID 841
 msgctxt "items.name"
 msgid "水神のたび"
-msgstr "水神之旅"
+msgstr "水神足袋"
 
 #. ID 841
 msgctxt "items.description"
@@ -12042,7 +12042,7 @@ msgstr "净光头冠"
 #. ID 846
 msgctxt "items.name"
 msgid "いだてんのたび"
-msgstr "韦驮天旅鞋"
+msgstr "韦驮天足袋"
 
 #. ID 846
 msgctxt "items.description"
@@ -12252,7 +12252,7 @@ msgstr "牛奶"
 #. ID 868
 msgctxt "items.description"
 msgid "リンクと違って一回で飲みきります。MP50％HP15％回復"
-msgstr "与Link不同，一次就能喝完。MP50％HP15％回复"
+msgstr "与林克不同，一次就能喝完。回复50%MP和15%HP"
 
 #. ID 869
 msgctxt "items.name"
@@ -12557,7 +12557,7 @@ msgstr "900"
 #. ID 901
 msgctxt "items.name"
 msgid "カードキー"
-msgstr "卡钥匙"
+msgstr "钥匙卡"
 
 #. ID 901
 msgctxt "items.description"
@@ -12848,7 +12848,7 @@ msgstr "盗贼毛"
 #. ID 931
 msgctxt "items.description"
 msgid "[換金]退治した野盗からむしりとった毛。"
-msgstr "[换金]从击退的土匪身上扯下的毛。"
+msgstr "[换金]从击退的盗贼身上扯下的毛。"
 
 #. ID 932
 msgctxt "items.name"
@@ -13160,7 +13160,7 @@ msgstr "刺客小刀"
 #. ID 984
 msgctxt "items.description"
 msgid "[短剣]暗殺用。クリティカル率が高く、稀に即死効果"
-msgstr "[短剑]暗杀用。暴击率高，稀有地带有即死效果"
+msgstr "[短剑]暗杀用。暴击率高，偶尔附带即死效果"
 
 #. ID 985
 msgctxt "items.name"
@@ -13370,7 +13370,7 @@ msgstr "冥府魔符"
 #. ID 1009
 msgctxt "items.description"
 msgid "死者に仮初の肉体と魂を与え、意のままに操る装飾具"
-msgstr "赋予死者暂假的肉体与灵魂，并将其随意操纵的装饰具"
+msgstr "赋予死者临时的肉体与灵魂，任意操纵死者的饰品"
 
 #. ID 1010
 msgctxt "items.name"
@@ -13733,7 +13733,7 @@ msgstr "飞龙"
 #. ID 1049
 msgctxt "items.description"
 msgid "[剣]高い威力を誇るが、使い手の体力を奪う     消耗9"
-msgstr "[剑]以高威力为傲，但会夺取使用者的体力     消耗9"
+msgstr "[剑]威力出众，但会夺取使用者的体力     消耗9"
 
 #. ID 1050
 msgctxt "items.name"
@@ -13763,7 +13763,7 @@ msgstr "施泰因梅尔茨"
 #. ID 1052
 msgctxt "items.description"
 msgid "[剣]ある王家の者のみが扱える、意思を持つ剣   消耗5"
-msgstr "[剑]唯有某王家之人才能驾驭的、拥有意志之剑   消耗5"
+msgstr "[剑]拥有自我意志，只有某国王室能驾驭。消耗5"
 
 #. ID 1053
 msgctxt "items.name"
@@ -14708,7 +14708,7 @@ msgstr "[槌]"
 #. ID 1201
 msgctxt "items.name"
 msgid "ビートスティック"
-msgstr "节拍棍"
+msgstr "敲击棍"
 
 #. ID 1201
 msgctxt "items.description"
@@ -15066,7 +15066,7 @@ msgstr "桶盔·闪耀"
 #. ID 1282
 msgctxt "items.description"
 msgid "光の力を宿す魔法の兜。　　　　　　　　 ○呪,防暗痺"
-msgstr "寄宿光之力的魔法头盔。　　　　　　　　 ○咒，防暗麻"
+msgstr "寄宿光之力的魔法头盔。　　　　　　　 ○咒，防暗麻"
 
 #. ID 1283
 msgctxt "items.name"
@@ -15221,7 +15221,7 @@ msgstr "变异长枪"
 #. ID 1301
 msgctxt "items.description"
 msgid "[槍]魔法金属を蒸着塗布して破壊力を高めた魔法の槍"
-msgstr "[槍]蒸镀涂覆魔法金属以提高破坏力的魔法长枪"
+msgstr "[枪]表面蒸镀了魔法金属，破坏力更强的魔枪"
 
 #. ID 1302
 msgctxt "items.name"
@@ -15231,7 +15231,7 @@ msgstr "标枪"
 #. ID 1302
 msgctxt "items.description"
 msgid "[槍]主に投射用に用いる軽くて短い槍。溜め速度+1"
-msgstr "[槍]主要用于投掷的轻而短的长枪。蓄力速度+1"
+msgstr "[枪]轻巧的短枪，主要用于投掷。蓄力速度+1"
 
 #. ID 1303
 msgctxt "items.name"
@@ -15241,7 +15241,7 @@ msgstr "国境之枪"
 #. ID 1303
 msgctxt "items.description"
 msgid "[槍]ボーダーデビルの魔力が宿る槍。 溜変化 リジェネ"
-msgstr "[槍]寄宿边境恶魔魔力的长枪。 蓄力变化 再生"
+msgstr "[枪]寄宿边境恶魔魔力的长枪。 蓄力变化 再生"
 
 #. ID 1320
 msgctxt "items.name"
@@ -15487,7 +15487,7 @@ msgstr "大地项链"
 #. ID 1362
 msgctxt "items.description"
 msgid "身に付けた者を地の霊力で守る精霊の首飾り。　　防転"
-msgstr "以地之灵力保护佩戴者的精灵项链。　　防转"
+msgstr "以地之灵力保护佩戴者的精灵项链。　　防倒"
 
 #. ID 1363
 msgctxt "items.name"
@@ -15673,7 +15673,7 @@ msgstr "吞入女性并行动的机器人。可自我进化・自我再生"
 #. ID 1389
 msgctxt "items.name"
 msgid "テンタクラーロッド"
-msgstr "触手者之臂"
+msgstr "触手者之杖"
 
 #. ID 1389
 msgctxt "items.description"
@@ -15923,7 +15923,7 @@ msgstr "[其他]银制赌场筹码。1枚相当于100枚筹码。"
 #. ID 1423
 msgctxt "items.name"
 msgid "ゴールドカジノコイン"
-msgstr "金币赌场筹码"
+msgstr "金赌场筹码"
 
 #. ID 1423
 msgctxt "items.description"
@@ -16053,7 +16053,7 @@ msgstr "无限弹仓"
 #. ID 1466
 msgctxt "items.description"
 msgid "[弾]弾数6/威力75　リロードしても減らない不思議な弾"
-msgstr "[弹]弹数6/威力75　即使重新装填也不会减少的神奇子弹"
+msgstr "[弹]弹数6/威力75　重新装填也不会消耗的神奇子弹"
 
 #. ID 1467
 msgctxt "items.name"
@@ -16268,7 +16268,7 @@ msgstr "废铁枪"
 #. ID 1504
 msgctxt "items.description"
 msgid "[銃]装弾数6 鉄屑を集めて作られた拳銃。弾威力低下"
-msgstr "[枪]装弹数6 用收集来的铁屑制成的手枪。弹药威力降低"
+msgstr "[枪]装弹数6 收集铁屑制成的手枪。弹药威力降低"
 
 #. ID 1505
 msgctxt "items.name"
@@ -16791,7 +16791,7 @@ msgstr "美妙手杖"
 #. ID 1593
 msgctxt "items.description"
 msgid "見た目の衣装を変える不思議ステッキ。雨のみ使用可能"
-msgstr "能改变外观服装的神奇手杖。仅雨天可使用"
+msgstr "能改变服装外观的神奇手杖。仅限「雨」使用"
 
 #. ID 1595
 msgctxt "items.name"
@@ -17166,12 +17166,12 @@ msgstr "漂亮玳瑁色镜框的眼镜。　　　　　　　　防暗粘"
 #. ID 1694
 msgctxt "items.name"
 msgid "メカクレ"
-msgstr "机械眼罩"
+msgstr "遮眼刘海"
 
 #. ID 1694
 msgctxt "items.description"
 msgid "装備するとメカクレになる？　　　　　　　　　　防暗"
-msgstr "装备后会变成机械眼罩？　　　　　　　　　　防暗"
+msgstr "装备后刘海会遮住眼睛？　　　　　　　　　　防暗"
 
 #. ID 1695
 msgctxt "items.name"
@@ -17511,7 +17511,7 @@ msgstr "[素]靠死者之念成长的魔草之花"
 #. ID 1741
 msgctxt "items.name"
 msgid "魔令嬢の銀細工"
-msgstr "魔千金的银细工"
+msgstr "魔千金的银饰"
 
 #. ID 1741
 msgctxt "items.description"
@@ -17521,7 +17521,7 @@ msgstr "[素]某位魔族千金佩戴的银制装饰品"
 #. ID 1742
 msgctxt "items.name"
 msgid "魔令嬢の白金細工"
-msgstr "魔千金的白金细工"
+msgstr "魔千金的白金饰品"
 
 #. ID 1742
 msgctxt "items.description"
@@ -18751,7 +18751,7 @@ msgstr "要保存到哪个编号？"
 
 msgctxt "terms.load_game_message"
 msgid "どの仔猫ﾁｬﾝをチョメチョメ$kしますか？"
-msgstr "要对哪只小猫酱做哔哔$k吗？"
+msgstr "要对哪只小猫酱做哔哔$k呢？"
 
 msgctxt "terms.file"
 msgid "No."
@@ -18873,7 +18873,7 @@ msgstr "圣石碎片"
 #. 0961
 msgctxt "items.description"
 msgid "[格闘]古代の悪魔をその身に呼び降ろす。アルテマ専用"
-msgstr "[格斗]将古代恶魔降临己身。阿尔蒂玛专用"
+msgstr "[格斗]让古代恶魔降临己身。阿尔蒂玛专用"
 
 #. 0962
 msgctxt "items.name"
@@ -18883,7 +18883,7 @@ msgstr "褪色圣石"
 #. 0962
 msgctxt "items.description"
 msgid "[格闘]異界の悪魔をその身に呼び降ろす。アルテマ専用"
-msgstr "[格斗]将异界恶魔降临己身。阿尔蒂玛专用"
+msgstr "[格斗]让异界恶魔降临己身。阿尔蒂玛专用"
 
 #. 0963
 msgctxt "items.name"
@@ -18893,7 +18893,7 @@ msgstr "圣石碎片【魔杖】"
 #. 0963
 msgctxt "items.description"
 msgid "[杖]古代の悪魔をその身に呼び降ろす。アルテマ専用"
-msgstr "[杖]将古代恶魔降临己身。阿尔蒂玛专用"
+msgstr "[杖]让古代恶魔降临己身。阿尔蒂玛专用"
 
 #. 0964
 msgctxt "items.name"
@@ -18903,7 +18903,7 @@ msgstr "褪色圣石【魔杖】"
 #. 0964
 msgctxt "items.description"
 msgid "[杖]異界の悪魔をその身に呼び降ろす。アルテマ専用"
-msgstr "[杖]将异界恶魔降临己身。阿尔蒂玛专用"
+msgstr "[杖]让异界恶魔降临己身。阿尔蒂玛专用"
 
 #. 1090
 msgctxt "items.name"
@@ -19243,7 +19243,7 @@ msgstr "水遁"
 #. 1962
 msgctxt "items.description"
 msgid "[補]水上、水中のペナルティ無効(MP:5%)"
-msgstr "[补]无效化水上、水中惩罚(MP:5%)"
+msgstr "[补]水上、水中惩罚无效(MP:5%)"
 
 #. 1963
 msgctxt "items.name"
@@ -19553,7 +19553,7 @@ msgstr "内衣目录1"
 #. 2023
 msgctxt "items.description"
 msgid "部屋でゆったり過ごすための下着のカタログ"
-msgstr "适合在房间悠闲度过的内衣目录"
+msgstr "居家休闲内衣目录"
 
 #. 2024
 msgctxt "items.name"

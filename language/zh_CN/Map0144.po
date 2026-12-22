@@ -14,4 +14,4 @@ msgstr ""
 
 #. ID 34, Page 2, Line 4, Pos (31,3)
 msgid "すけーるアーマーを手に入れた！"
-msgstr "获得了鳞装铠甲！"
+msgstr "获得了透视鳞甲！"

@@ -34,7 +34,7 @@ msgid ""
 "いいえ"
 msgstr ""
 "听\n"
-"不"
+"不用了"
 
 #. ID 12, Page 2, Line 10, Pos (16,7)
 msgid ""
@@ -177,7 +177,7 @@ msgstr "……"
 msgid ""
 "黒イ石ガ１ツアマッテオルノダガ、\n"
 "1000Gデ買ワヌカ？"
-msgstr "黑色矿石有一个，1000G买不买？"
+msgstr "黑色矿石多出一块，1000G买不买？"
 
 #. ID 34, Page 3, Line 7, Pos (32,11)
 msgid "金が足りない。"
