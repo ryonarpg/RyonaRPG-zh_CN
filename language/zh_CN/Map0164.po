@@ -123,19 +123,19 @@ msgstr "了过来！"
 #. ChangeHeroName (Actor 102)
 msgctxt "actors.name"
 msgid "き、衣服の中"
-msgstr "来，往衣服里"
+msgstr "过来，又往"
 
 #. ID 58, Page 2, Line 35, Pos (29,1)
 #. ChangeHeroName (Actor 103)
 msgctxt "actors.name"
 msgid "に入り込んで"
-msgstr "钻进"
+msgstr "衣服里"
 
 #. ID 58, Page 2, Line 36, Pos (29,1)
 #. ChangeHeroName (Actor 104)
 msgctxt "actors.name"
 msgid "くる！"
-msgstr "来！"
+msgstr "钻！"
 
 #. ID 58, Page 2, Line 39, Pos (29,1)
 #. Contains choice at line 3 (2 options)
@@ -350,7 +350,7 @@ msgid ""
 "\\>ミルクをあげる　　　x \\v[786]\n"
 "\\>そっと剥がす"
 msgstr ""
-"\\>就这样让他吸\n"
+"\\>就这样让它吸\n"
 "\\>喂牛奶　　　x \\v[786]\n"
 "\\>轻轻拉开"
 
@@ -424,7 +424,7 @@ msgid ""
 "\\>ご飯をあげる\n"
 "\\>何もしない"
 msgstr ""
-"\\>请他让开\n"
+"\\>让它让开\n"
 "\\>喂食\n"
 "\\>什么都不做"
 
@@ -680,13 +680,13 @@ msgstr "时不时像在观察情况一样靠近过来。"
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "、様子をうか"
-msgstr "像是窥探情"
+msgstr "像是在观察"
 
 #. ID 61, Page 2, Line 97, Pos (32,0)
 #. ChangeHeroName (Actor 102)
 msgctxt "actors.name"
 msgid "がうように"
-msgstr "况一样"
+msgstr "情况似的"
 
 #. ID 61, Page 2, Line 104, Pos (32,0)
 #. Contains choice at line 3 (2 options)

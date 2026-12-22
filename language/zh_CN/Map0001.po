@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -2834,7 +2834,7 @@ msgid ""
 "　人間タイプの敵へのダメージが増える。"
 msgstr ""
 "　装备中的武器为格斗类型时，\n"
-"　对人类类型敌人的伤害增加。"
+"　对人类敌人的伤害增加。"
 
 #. ID 61, Page 3, Line 24, Pos (16,8)
 msgid ""

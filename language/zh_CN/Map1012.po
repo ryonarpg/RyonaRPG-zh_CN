@@ -104,9 +104,7 @@ msgstr ""
 
 #. ID 489, Page 1, Line 55, Pos (0,4)
 msgid "その後、\\n[\\v[6]]の姿を見たものはいない………"
-msgstr ""
-"那之后，\\n[\\v[6]]的身影\n"
-"再也没有人见过………"
+msgstr "那之后，再也没人见过\\n[\\v[6]]的身影………"
 
 #. ID 492, Page 3, Line 4, Pos (44,9)
 #. Contains choice at line 3 (2 options)

@@ -203,19 +203,19 @@ msgstr "了过来！"
 #. ChangeHeroName (Actor 102)
 msgctxt "actors.name"
 msgid "き、衣服の中"
-msgstr "来，往衣服里"
+msgstr "过来，又往"
 
 #. ID 58, Page 2, Line 35, Pos (51,1)
 #. ChangeHeroName (Actor 103)
 msgctxt "actors.name"
 msgid "に入り込んで"
-msgstr "钻进"
+msgstr "衣服里"
 
 #. ID 58, Page 2, Line 36, Pos (51,1)
 #. ChangeHeroName (Actor 104)
 msgctxt "actors.name"
 msgid "くる！"
-msgstr "来！"
+msgstr "钻！"
 
 #. ID 58, Page 2, Line 39, Pos (51,1)
 #. Contains choice at line 3 (2 options)
@@ -320,13 +320,13 @@ msgstr ""
 #. ID 58, Page 2, Line 127, Pos (51,1)
 #. ID 58, Page 3, Line 61, Pos (51,1)
 msgid "今の状態では吸わせることができない。"
-msgstr "现在这个状态没法让他吸。"
+msgstr "现在这个状态没法让它吸。"
 
 #. ID 58, Page 2, Line 158, Pos (51,1)
 #. ID 58, Page 3, Line 99, Pos (51,1)
 #. ID 58, Page 4, Line 126, Pos (51,1)
 msgid "気の済むまで吸わせよう。"
-msgstr "让他吸到满足为止吧。"
+msgstr "让它吸到满足为止吧。"
 
 #. ID 58, Page 2, Line 186, Pos (51,1)
 #. ID 58, Page 3, Line 194, Pos (51,1)
@@ -357,13 +357,13 @@ msgstr "……似乎还不满足。"
 #. ID 58, Page 3, Line 294, Pos (51,1)
 #. ID 58, Page 4, Line 324, Pos (51,1)
 msgid "どうやら満足したらしい。"
-msgstr "看来他满足了。"
+msgstr "看来它满足了。"
 
 #. ID 58, Page 2, Line 325, Pos (51,1)
 #. ID 58, Page 3, Line 297, Pos (51,1)
 #. ID 58, Page 4, Line 327, Pos (51,1)
 msgid "どうやら気が済んだらしい。"
-msgstr "看来他总算满意了。"
+msgstr "看来它总算满意了。"
 
 #. ID 58, Page 2, Line 328, Pos (51,1)
 #. Contains choice at line 3 (2 options)
@@ -404,7 +404,7 @@ msgid ""
 "怒らせてしまったようだ。\\!\n"
 "直に他のランドレイも攻撃してくるだろう。"
 msgstr ""
-"似乎惹他生气了。\\!\n"
+"似乎惹它生气了。\\!\n"
 "其他兰德雷也会立刻攻击过来吧。"
 
 #. ID 58, Page 3, Line 27, Pos (51,1)
@@ -430,7 +430,7 @@ msgid ""
 "\\>ミルクをあげる　　　x \\v[786]\n"
 "\\>そっと剥がす"
 msgstr ""
-"\\>就这样让他吸\n"
+"\\>就这样让它吸\n"
 "\\>喂牛奶　　　x \\v[786]\n"
 "\\>轻轻拉开"
 
@@ -501,7 +501,7 @@ msgid ""
 "\\>ご飯をあげる\n"
 "\\>何もしない"
 msgstr ""
-"\\>请他让开\n"
+"\\>让它让开\n"
 "\\>喂食\n"
 "\\>什么都不做"
 
@@ -510,7 +510,7 @@ msgstr ""
 #. ID 58, Page 5, Line 49, Pos (51,1)
 #. Contains choice at line 3 (2 options)
 msgid "どっちをあげる？\n"
-msgstr "要给他哪个？"
+msgstr "要给它哪个？"
 
 #. ID 58, Page 4, Line 44, Pos (51,1)
 #. Choice (2 options, embedded in a message)
@@ -544,7 +544,7 @@ msgstr "\\n[\\v[6]]察觉到了自己内心的母性！\\|\\.\\^"
 msgid ""
 "この子のお腹が空いたら、\n"
 "またあげよう。"
-msgstr "这孩子饿了的话，再给他吧。"
+msgstr "这孩子饿了的话，再给它吧。"
 
 #. ID 58, Page 4, Line 367, Pos (51,1)
 msgid "また来よう。"
@@ -552,7 +552,7 @@ msgstr "再来吧。"
 
 #. ID 58, Page 5, Line 32, Pos (51,1)
 msgid "お腹を空かせているのだろう。"
-msgstr "他饿着肚子吧。"
+msgstr "它饿着肚子吧。"
 
 #. ID 58, Page 5, Line 35, Pos (51,1)
 msgid "……\\!この子もお腹を空かせているのだろうか。"
@@ -592,7 +592,7 @@ msgid ""
 "またあげよう。"
 msgstr ""
 "似乎吃饱了。\\!\n"
-"这孩子饿了的话，再给他吧。"
+"这孩子饿了的话，再给它吧。"
 
 #. ID 58, Page 5, Line 375, Pos (51,1)
 msgid "諦めてしまったようだ。"
@@ -619,7 +619,7 @@ msgid ""
 "\\>撫でる\n"
 "\\>何もしない"
 msgstr ""
-"\\>请他让开\n"
+"\\>请它让开\n"
 "\\>抚摸\n"
 "\\>什么都不做"
 
@@ -677,7 +677,7 @@ msgid ""
 "\\>どいてもらう\n"
 "\\>何もしない"
 msgstr ""
-"\\>请他让开\n"
+"\\>请它让开\n"
 "\\>什么都不做"
 
 #. ID 59, Page 2, Line 81, Pos (52,0)
@@ -747,13 +747,13 @@ msgstr "有时像是观察情况一样靠近过来。"
 #. ChangeHeroName (Actor 101)
 msgctxt "actors.name"
 msgid "、様子をうか"
-msgstr "像是窥探情"
+msgstr "像是在观察"
 
 #. ID 61, Page 2, Line 97, Pos (54,0)
 #. ChangeHeroName (Actor 102)
 msgctxt "actors.name"
 msgid "がうように"
-msgstr "况一样"
+msgstr "情况似的"
 
 #. ID 61, Page 2, Line 104, Pos (54,0)
 #. Contains choice at line 3 (2 options)
@@ -791,8 +791,8 @@ msgid ""
 "\\>身を委ねる\n"
 "\\>気をつけよう"
 msgstr ""
-"\\>请他让开\n"
-"\\>委身于他\n"
+"\\>请它让开\n"
+"\\>委身于它\n"
 "\\>小心点吧"
 
 #. ID 64, Page 2, Line 24, Pos (52,1)
@@ -907,7 +907,7 @@ msgid ""
 "\\>交尾する\n"
 "\\>何もしない"
 msgstr ""
-"\\>请他让开\n"
+"\\>请它让开\n"
 "\\>交尾\n"
 "\\>什么都不做"
 

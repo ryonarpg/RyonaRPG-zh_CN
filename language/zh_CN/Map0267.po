@@ -56,7 +56,7 @@ msgstr "「这药是！」"
 
 #. ID 64, Page 2, Line 14, Pos (39,31)
 msgid "「……、正気に戻ったようですね。」"
-msgstr "「……看来你恢复神智了。」"
+msgstr "「……看来你恢复神志了。」"
 
 #. ID 64, Page 2, Line 15, Pos (39,31)
 msgid ""

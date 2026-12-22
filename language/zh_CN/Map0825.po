@@ -175,8 +175,9 @@ msgid ""
 "反抗的な思考を　発見しました\n"
 "この回答は本心ではなく　嘘です　"
 msgstr ""
-"\\S[2]SYSTEM　发现了　反抗性思考\n"
-"此回答并非本心　是谎言"
+"\\S[2]SYSTEM\n"
+"检测到反抗念头\n"
+"此回答并非真心话，判定为谎言"
 
 #. ID 4, Page 1, Line 125, Pos (19,0)
 msgid ""
@@ -288,8 +289,9 @@ msgid ""
 "意識の　混濁を　確認\n"
 "効果音による　教育を平行します"
 msgstr ""
-"\\S[2]SYSTEM　确认到意识混浊\n"
-"并行进行利用效果音的教育"
+"\\S[2]SYSTEM\n"
+"确认意识模糊\n"
+"将同步进行音效教育"
 
 #. ID 4, Page 1, Line 389, Pos (19,0)
 #. Contains choice at line 3 (2 options)

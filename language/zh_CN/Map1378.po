@@ -22,7 +22,7 @@ msgstr ""
 
 #. ID 29, Page 2, Line 6, Pos (6,6)
 msgid "ｼｮｳﾌﾞﾀﾞ!"
-msgstr "一决胜负吧!"
+msgstr "一决胜负吧！"
 
 #. ID 29, Page 2, Line 7, Pos (6,6)
 #. Contains choice at line 3 (2 options)

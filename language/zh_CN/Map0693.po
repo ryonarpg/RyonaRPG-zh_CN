@@ -309,7 +309,7 @@ msgid ""
 msgstr ""
 "＊……看来，还有气息\n"
 "　不过如果放着不管，\n"
-"　就会就这样断气吧。"
+"　就会断气吧。"
 
 #. ID 68, Page 5, Line 12, Pos (19,22)
 #. Contains choice at line 3 (2 options)

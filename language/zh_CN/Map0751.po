@@ -377,7 +377,7 @@ msgstr ""
 
 #. ID 2, Page 5, Line 430, Pos (0,0)
 msgid "\\$＊\\v[241]コインをベットした。"
-msgstr "\\$＊\\v[241]硬币已下注。"
+msgstr "\\$＊已下注\\v[241]枚硬币。"
 
 #. ID 2, Page 5, Line 443, Pos (0,0)
 #. Contains choice at line 2 (2 options)

@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -66,7 +66,7 @@ msgid ""
 "どうか、あなたに……"
 msgstr ""
 "这是米隆德代代相传的剑……\n"
-"到我这里已经结束了，\n"
+"可惜传到我这一代就要断了，\n"
 "所以，请你收下……"
 
 #. ID 37, Page 2, Line 29, Pos (18,13)

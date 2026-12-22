@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -111,7 +111,7 @@ msgstr ""
 
 #. ID 15, Page 2, Line 3, Pos (18,23)
 msgid "サタナエルも死んじまったか……"
-msgstr "萨塔纳艾尔也死了吗……"
+msgstr "萨塔纳埃尔也死了吗……"
 
 #. ID 15, Page 2, Line 8, Pos (18,23)
 msgid ""
@@ -124,7 +124,7 @@ msgid ""
 "サタナエルはいい奴だったよ\\!\n"
 "あの頃は平和だったなぁ"
 msgstr ""
-"萨塔纳艾尔是个好家伙啊\\!\n"
+"萨塔纳埃尔是个好家伙啊\\!\n"
 "那时候真和平啊"
 
 #. ID 16, Page 1, Line 3, Pos (37,7)

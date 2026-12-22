@@ -1,4 +1,4 @@
-﻿#
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: GAME_NAME 1.0\n"
@@ -306,9 +306,8 @@ msgid ""
 "\\S[3]ア゛ア゛ア゛ア゛ア゛ア゛ア゛ア゛$g$g$g\n"
 "$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g"
 msgstr ""
-"\\S[3]啊゛啊゛啊゛啊゛啊゛啊゛啊゛啊゛$g$g\n"
-"$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g\n"
-"$g$g"
+"\\S[3]啊啊啊啊啊啊啊啊$g$g$g$g\n"
+"$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g$g"
 
 #. ID 11, Page 3, Line 215, Pos (18,20)
 msgid "\\S[2]もう駄目、もう限界なのぉぉ$g$g$g$g"

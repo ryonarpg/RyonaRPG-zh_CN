@@ -118,7 +118,7 @@ msgstr "正好，把你也一起掳走。"
 
 #. ID 12, Page 1, Line 51, Pos (18,22)
 msgid "野郎共、やっちまえ。"
-msgstr "小子们，上，做了她。"
+msgstr "兄弟们，上，收拾她！"
 
 #. ID 12, Page 1, Line 57, Pos (18,22)
 #. ChangeHeroName (Actor 115)
